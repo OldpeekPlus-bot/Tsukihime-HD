@@ -1,0 +1,206 @@
+1.0.10-HD.8
+mCurrentFocus=Window{86c3312 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+START page Fri Dec 18 11:36:13 2026
+mCurrentFocus=Window{86c3312 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+b'OK\r\r\n'
+tap courtyard 1 [2.203, 9.672]
+tap courtyard 2 [11.672, 18.266]
+tap courtyard 3 [20.266, 26.922]
+tap courtyard 4 [28.922, 36.078]
+tap courtyard 5 [38.094, 45.86]
+b'OK\r\r\n'
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+{'frames': 612, 'energy': [267.125, 161.211, 273.117], 'max_delta': 2.136, 'text_delta': 5.896, 'dips': []}
+FINISH page Fri Dec 18 11:37:13 2026
+START ui Fri Dec 18 11:37:13 2026
+hd-off
+hd-on
+toggle {'before-history': {'MAD': 0.0, 'energy': 112.3497, 'text_MAD': 0.0}, 'resumed': {'MAD': 0.0, 'energy': 112.3497, 'text_MAD': 0.5598}, 'hd-off': {'MAD': 4.6095, 'energy': 152.1009, 'text_MAD': 11.1726}, 'hd-on': {'MAD': 0.0, 'energy': 112.3497, 'text_MAD': 0.0}}
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+
+HD pictures disabled
+
+HD pictures enabled
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+FINISH ui Fri Dec 18 11:39:46 2026
+START quick Fri Dec 18 11:39:46 2026
+quick saved 39343 (11445, 0)
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+
+HD pictures disabled
+
+HD pictures enabled
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+quick exists True
+quick {'before-quick': {'MAD': 0.0, 'energy': 112.3497, 'text_MAD': 0.0}, 'quick-advanced': {'MAD': 0.0, 'energy': 112.3497, 'text_MAD': 3.216}, 'quick-reloaded': {'MAD': 0.0, 'energy': 112.3497, 'text_MAD': 8.7245}}
+FINISH quick Fri Dec 18 11:41:00 2026
+START entries Fri Dec 18 11:41:00 2026
+Two silent entries and one music transition entry prepared.
+FINISH entries Fri Dec 18 11:41:07 2026
+START sprite Fri Dec 18 11:41:07 2026
+mCurrentFocus=Window{47b5a u0 com.android.launcher3/com.android.launcher3.Launcher}
+Traceback (most recent call last):
+  File "V:\test\hd78\playtest.py", line 7, in playtest
+    fn()
+  File "V:\test\hd78\playtest.py", line 45, in <lambda>
+    playtest('sprite',lambda:(scenario(6,'sprite'),record_video('sprite',3,4)))
+                              ^^^^^^^^^^^^^^^^^^^^
+  File "V:\test\hd78\extended.py", line 137, in scenario
+    load(n,tag)
+  File "V:\test\hd78\device.py", line 130, in load
+    raise RuntimeError("Title missing")
+RuntimeError: Title missing
+HD pictures enabled
+
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+
+HD pictures enabled
+
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+
+Initialize GameController
+
+GameController found
+
+Initialize GameController
+
+GameController found
+START quake Fri Dec 18 11:42:03 2026
+mCurrentFocus=Window{f00275 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+HD pictures enabled
+
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+
+Initialize GameController
+
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/stk_e03.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+mCurrentFocus=Window{f00275 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+b'OK\r\r\n'
+tap quake 1 [2.203, 9.312]
+b'OK\r\r\n'
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/stk_e03.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+
+HD text 64 px, stroke 0, fallback 1
+FINISH quake Fri Dec 18 11:43:26 2026
+START prologue Fri Dec 18 11:43:26 2026
+mCurrentFocus=Window{efe2ced u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+HD pictures enabled
+
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+
+Initialize GameController
+
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/bg/cmo_01.png (2564 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+FINISH prologue Fri Dec 18 11:44:25 2026
+START state Fri Dec 18 11:44:25 2026
+mCurrentFocus=Window{efe2ced u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+Traceback (most recent call last):
+  File "V:\test\hd78\playtest.py", line 7, in playtest
+    fn()
+  File "V:\test\hd78\playtest.py", line 36, in appstate
+    assert not shell("cat",saves+"/stderr.txt").strip(),shell("cat",saves+"/stderr.txt")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Could not create window: EGL context already created
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/bg/cmo_01.png (2564 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+DONE

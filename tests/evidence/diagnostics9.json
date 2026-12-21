@@ -1,0 +1,22 @@
+{
+  "pid_by_case": {
+    "v9-cg-pid.log": [
+      "4867"
+    ],
+    "v9-double-pid.log": [
+      "4602"
+    ],
+    "v9-quake-pid.log": [
+      "4669"
+    ],
+    "v9-sprite-pid.log": [
+      "4445"
+    ],
+    "v9-triple-pid.log": [
+      "4602"
+    ]
+  },
+  "errors": [],
+  "version": "1.0.10-HD.9",
+  "original_save3_sha256": "cb282bf56002abae875bb87c0245fe4e68284a29529afa89f1a64622ce21f91f"
+}

@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Tsukihime Android Local Release
+Signer #1 certificate SHA-256 digest: 897d1af2ce020b6b6147cf04039a7a17730484f1730d309feca19936c7b7068d
+Signer #1 certificate SHA-1 digest: fa13f6aced5cef0d4156474aa81cc38b0eac2e0a
+Signer #1 certificate MD5 digest: e705fb9f2999be6707033a24a31cfed1
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: e7b283bc272303a0728c2043ccc05b7ec646d1e2e2956e17669d1ce5fd83f9df
+Signer #1 public key SHA-1 digest: d1b4630034af83617106548cca5d1f53bc2eea2b
+Signer #1 public key MD5 digest: d3581281ad86580dcc5f1f1f26716783

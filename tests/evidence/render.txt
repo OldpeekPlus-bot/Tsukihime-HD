@@ -1,0 +1,13 @@
+Mode 10: 7f8000 7f8000 7f8000
+Mode 15: 00ff00 00ff00 ff0000
+Mode 18: 00ff00 00ff00 fd0000
+Mode 16: ff0000 ff0000 ff0000
+Mode 17: 00ff00 00ff00 00ff00
+Mode 256: 000000 00ff00 00ff00
+Mode 257: 000000 00ff00 00ff00
+Mode 258: 000000 00ff00 00ff00
+RAM 3003 MiB
+Decoded hd/image/tachi/cel_t01a.png 1520 x 1920
+Decoded hd/image/event/stk_e03.png 2560 x 1920
+Decoded hd/image/bg/cmo_01.png 2564 x 1920
+PASS

@@ -1,0 +1,11 @@
+HD pictures enabled
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+Initialize GameController
+GameController found
+Display: 640 x 480 (32 bpp)
+Audio: 44100 Hz 16 bit stereo
+Open GameController 0
+HD viewport 1627 x 1220, game canvas 640 x 480
+HD text 51 px, stroke 0, fallback 0
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+HD text 64 px, stroke 0, fallback 0

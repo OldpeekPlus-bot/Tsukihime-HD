@@ -1,0 +1,7660 @@
+{
+  "edition": "Tsukihime 1.0.10 HD art with playback toggle",
+  "source_apk_sha256": "387ccb6e96e3928b56441d5898d2131600996bee268010b5b217d3da90b857bf",
+  "engine_revision": "08f744b31cc1907b66a15f0402e62321a131ed81",
+  "payload_bytes": 1836652469,
+  "payload": [
+    {
+      "file": "0.txt",
+      "size": 4115117,
+      "sha256": "099b7b2ba63de771e6ad79eb0779beeaa7a6c9ccd96ada87ebd3daeb6c673050"
+    },
+    {
+      "file": "arc.nsa",
+      "size": 105333861,
+      "sha256": "c6198b02fd7384d7f5ace683c604c058b7e01a97c49f96dccfc4fcd9a01070ba"
+    },
+    {
+      "file": "bgm/01.wav",
+      "size": 28005308,
+      "sha256": "4b74f48407e0be1b7b9f3b90ab871009cee62f9a4fcd2a847fd94cce50dcf1a2"
+    },
+    {
+      "file": "bgm/02.wav",
+      "size": 31328684,
+      "sha256": "b3171cf72571d2bd13133c22d3ce00adf262e7107ffb7725e821116efa0f327e"
+    },
+    {
+      "file": "bgm/03.wav",
+      "size": 23999852,
+      "sha256": "f571d272a1350872502e3a2532f39b6d18ea643530bc399ec772492b839ac64f"
+    },
+    {
+      "file": "bgm/04.wav",
+      "size": 30667772,
+      "sha256": "d07b5c95192471442618878908a8da5317d3e4c2bbdc0037f12f612bef7401e5"
+    },
+    {
+      "file": "bgm/05.wav",
+      "size": 28823804,
+      "sha256": "6f7bf33a93aecbc157985e84faa08719eb10e5738812a0c50cacd9140a23beb2"
+    },
+    {
+      "file": "bgm/06.wav",
+      "size": 22910876,
+      "sha256": "6b74aa215e4b10c8db0fdd7749554b3a913c27ce4ee2f8ad02044f3b62dcbbab"
+    },
+    {
+      "file": "bgm/07.wav",
+      "size": 26046092,
+      "sha256": "e630feebe7e0c49b9e55958d28c502fa7f64198989e266922917239e4b6d43d8"
+    },
+    {
+      "file": "bgm/08.wav",
+      "size": 34028780,
+      "sha256": "9c657dd7c11af90bc5c574ce1175ebc65cabb58f018d447a4c6e4995649ecf9d"
+    },
+    {
+      "file": "bgm/09.wav",
+      "size": 31349852,
+      "sha256": "46dffdb17549a1789f79740d77035a5398d5c5f497fb45f9fdd8c3686e81c54f"
+    },
+    {
+      "file": "bgm/10.wav",
+      "size": 19055948,
+      "sha256": "a9ef017e638de69108c197f9551d05197349719f4304a3c9e71c4bd68ecff530"
+    },
+    {
+      "file": "default.ttf",
+      "size": 4404508,
+      "sha256": "e5be610d56bc7448f775e45f68ad4ee455abd8bc1f45fe4773df5d64d9340f8f"
+    },
+    {
+      "file": "fallback.otf",
+      "size": 42904,
+      "sha256": "638b8d3676012af4131a2c0eac196bbe6d16927f6b88d248893cddc79619f935"
+    },
+    {
+      "file": "arc1.nsa",
+      "size": 1446539111,
+      "sha256": "e98aeae3d9e4695070b492c85bee48e5f8bf0a34807cd09d1480e3b30c1f4aee"
+    }
+  ],
+  "arc_nsa_members": [
+    {
+      "file": "icon/0.bmp",
+      "format": 1,
+      "archive_size": 21,
+      "original_size": 58
+    },
+    {
+      "file": "icon/cursor0.bmp",
+      "format": 2,
+      "archive_size": 882,
+      "original_size": 2806
+    },
+    {
+      "file": "icon/cursor1.bmp",
+      "format": 2,
+      "archive_size": 894,
+      "original_size": 2806
+    },
+    {
+      "file": "icon/doffcur.bmp",
+      "format": 2,
+      "archive_size": 753,
+      "original_size": 1654
+    },
+    {
+      "file": "icon/doncur.bmp",
+      "format": 2,
+      "archive_size": 753,
+      "original_size": 1654
+    },
+    {
+      "file": "icon/uoffcur.bmp",
+      "format": 2,
+      "archive_size": 757,
+      "original_size": 1654
+    },
+    {
+      "file": "icon/uoncur.bmp",
+      "format": 2,
+      "archive_size": 757,
+      "original_size": 1654
+    },
+    {
+      "file": "image/bg/bg_01a.jpg",
+      "format": 0,
+      "archive_size": 173725,
+      "original_size": 173725
+    },
+    {
+      "file": "image/bg/bg_01b.jpg",
+      "format": 0,
+      "archive_size": 196123,
+      "original_size": 196123
+    },
+    {
+      "file": "image/bg/bg_01c.jpg",
+      "format": 0,
+      "archive_size": 97040,
+      "original_size": 97040
+    },
+    {
+      "file": "image/bg/bg_01d.jpg",
+      "format": 0,
+      "archive_size": 111163,
+      "original_size": 111163
+    },
+    {
+      "file": "image/bg/bg_02a.jpg",
+      "format": 0,
+      "archive_size": 93556,
+      "original_size": 93556
+    },
+    {
+      "file": "image/bg/bg_02b.jpg",
+      "format": 0,
+      "archive_size": 105615,
+      "original_size": 105615
+    },
+    {
+      "file": "image/bg/bg_03a.jpg",
+      "format": 0,
+      "archive_size": 197237,
+      "original_size": 197237
+    },
+    {
+      "file": "image/bg/bg_03b.jpg",
+      "format": 0,
+      "archive_size": 243766,
+      "original_size": 243766
+    },
+    {
+      "file": "image/bg/bg_03c.jpg",
+      "format": 0,
+      "archive_size": 126825,
+      "original_size": 126825
+    },
+    {
+      "file": "image/bg/bg_04.jpg",
+      "format": 0,
+      "archive_size": 203178,
+      "original_size": 203178
+    },
+    {
+      "file": "image/bg/bg_05a.jpg",
+      "format": 0,
+      "archive_size": 161348,
+      "original_size": 161348
+    },
+    {
+      "file": "image/bg/bg_05b.jpg",
+      "format": 0,
+      "archive_size": 159681,
+      "original_size": 159681
+    },
+    {
+      "file": "image/bg/bg_06a.jpg",
+      "format": 0,
+      "archive_size": 182884,
+      "original_size": 182884
+    },
+    {
+      "file": "image/bg/bg_06b.jpg",
+      "format": 0,
+      "archive_size": 237782,
+      "original_size": 237782
+    },
+    {
+      "file": "image/bg/bg_06c.jpg",
+      "format": 0,
+      "archive_size": 146695,
+      "original_size": 146695
+    },
+    {
+      "file": "image/bg/bg_06d.jpg",
+      "format": 0,
+      "archive_size": 176360,
+      "original_size": 176360
+    },
+    {
+      "file": "image/bg/bg_06e.jpg",
+      "format": 0,
+      "archive_size": 241645,
+      "original_size": 241645
+    },
+    {
+      "file": "image/bg/bg_06f.jpg",
+      "format": 0,
+      "archive_size": 129633,
+      "original_size": 129633
+    },
+    {
+      "file": "image/bg/bg_06g.jpg",
+      "format": 0,
+      "archive_size": 159141,
+      "original_size": 159141
+    },
+    {
+      "file": "image/bg/bg_07a.jpg",
+      "format": 0,
+      "archive_size": 125468,
+      "original_size": 125468
+    },
+    {
+      "file": "image/bg/bg_07b.jpg",
+      "format": 0,
+      "archive_size": 121762,
+      "original_size": 121762
+    },
+    {
+      "file": "image/bg/bg_08a.jpg",
+      "format": 0,
+      "archive_size": 185531,
+      "original_size": 185531
+    },
+    {
+      "file": "image/bg/bg_08b.jpg",
+      "format": 0,
+      "archive_size": 136709,
+      "original_size": 136709
+    },
+    {
+      "file": "image/bg/bg_09a.jpg",
+      "format": 0,
+      "archive_size": 97778,
+      "original_size": 97778
+    },
+    {
+      "file": "image/bg/bg_09b.jpg",
+      "format": 0,
+      "archive_size": 70412,
+      "original_size": 70412
+    },
+    {
+      "file": "image/bg/bg_09c.jpg",
+      "format": 0,
+      "archive_size": 56854,
+      "original_size": 56854
+    },
+    {
+      "file": "image/bg/bg_10a.jpg",
+      "format": 0,
+      "archive_size": 154284,
+      "original_size": 154284
+    },
+    {
+      "file": "image/bg/bg_10b.jpg",
+      "format": 0,
+      "archive_size": 181430,
+      "original_size": 181430
+    },
+    {
+      "file": "image/bg/bg_10c.jpg",
+      "format": 0,
+      "archive_size": 131883,
+      "original_size": 131883
+    },
+    {
+      "file": "image/bg/bg_10d.jpg",
+      "format": 0,
+      "archive_size": 152247,
+      "original_size": 152247
+    },
+    {
+      "file": "image/bg/bg_10e.jpg",
+      "format": 0,
+      "archive_size": 183531,
+      "original_size": 183531
+    },
+    {
+      "file": "image/bg/bg_10f.jpg",
+      "format": 0,
+      "archive_size": 135221,
+      "original_size": 135221
+    },
+    {
+      "file": "image/bg/bg_11a.jpg",
+      "format": 0,
+      "archive_size": 148666,
+      "original_size": 148666
+    },
+    {
+      "file": "image/bg/bg_11b.jpg",
+      "format": 0,
+      "archive_size": 179042,
+      "original_size": 179042
+    },
+    {
+      "file": "image/bg/bg_11c.jpg",
+      "format": 0,
+      "archive_size": 110573,
+      "original_size": 110573
+    },
+    {
+      "file": "image/bg/bg_11d.jpg",
+      "format": 0,
+      "archive_size": 102131,
+      "original_size": 102131
+    },
+    {
+      "file": "image/bg/bg_11e.jpg",
+      "format": 0,
+      "archive_size": 183531,
+      "original_size": 183531
+    },
+    {
+      "file": "image/bg/bg_11f.jpg",
+      "format": 0,
+      "archive_size": 135221,
+      "original_size": 135221
+    },
+    {
+      "file": "image/bg/bg_12a.jpg",
+      "format": 0,
+      "archive_size": 209047,
+      "original_size": 209047
+    },
+    {
+      "file": "image/bg/bg_12b.jpg",
+      "format": 0,
+      "archive_size": 143863,
+      "original_size": 143863
+    },
+    {
+      "file": "image/bg/bg_13a.jpg",
+      "format": 0,
+      "archive_size": 176678,
+      "original_size": 176678
+    },
+    {
+      "file": "image/bg/bg_13b.jpg",
+      "format": 0,
+      "archive_size": 121366,
+      "original_size": 121366
+    },
+    {
+      "file": "image/bg/bg_14a.jpg",
+      "format": 0,
+      "archive_size": 166012,
+      "original_size": 166012
+    },
+    {
+      "file": "image/bg/bg_14b.jpg",
+      "format": 0,
+      "archive_size": 158653,
+      "original_size": 158653
+    },
+    {
+      "file": "image/bg/bg_14c.jpg",
+      "format": 0,
+      "archive_size": 104466,
+      "original_size": 104466
+    },
+    {
+      "file": "image/bg/bg_14d.jpg",
+      "format": 0,
+      "archive_size": 162599,
+      "original_size": 162599
+    },
+    {
+      "file": "image/bg/bg_15a.jpg",
+      "format": 0,
+      "archive_size": 147341,
+      "original_size": 147341
+    },
+    {
+      "file": "image/bg/bg_15b.jpg",
+      "format": 0,
+      "archive_size": 138687,
+      "original_size": 138687
+    },
+    {
+      "file": "image/bg/bg_15c.jpg",
+      "format": 0,
+      "archive_size": 162430,
+      "original_size": 162430
+    },
+    {
+      "file": "image/bg/bg_16a.jpg",
+      "format": 0,
+      "archive_size": 130851,
+      "original_size": 130851
+    },
+    {
+      "file": "image/bg/bg_16b.jpg",
+      "format": 0,
+      "archive_size": 134398,
+      "original_size": 134398
+    },
+    {
+      "file": "image/bg/bg_17a.jpg",
+      "format": 0,
+      "archive_size": 129837,
+      "original_size": 129837
+    },
+    {
+      "file": "image/bg/bg_17b.jpg",
+      "format": 0,
+      "archive_size": 107607,
+      "original_size": 107607
+    },
+    {
+      "file": "image/bg/bg_18a.jpg",
+      "format": 0,
+      "archive_size": 161176,
+      "original_size": 161176
+    },
+    {
+      "file": "image/bg/bg_18b.jpg",
+      "format": 0,
+      "archive_size": 96360,
+      "original_size": 96360
+    },
+    {
+      "file": "image/bg/bg_18c.jpg",
+      "format": 0,
+      "archive_size": 150233,
+      "original_size": 150233
+    },
+    {
+      "file": "image/bg/bg_18e.jpg",
+      "format": 0,
+      "archive_size": 257804,
+      "original_size": 257804
+    },
+    {
+      "file": "image/bg/bg_19b.jpg",
+      "format": 0,
+      "archive_size": 93726,
+      "original_size": 93726
+    },
+    {
+      "file": "image/bg/bg_19c.jpg",
+      "format": 0,
+      "archive_size": 114641,
+      "original_size": 114641
+    },
+    {
+      "file": "image/bg/bg_19d.jpg",
+      "format": 0,
+      "archive_size": 90771,
+      "original_size": 90771
+    },
+    {
+      "file": "image/bg/bg_20a.jpg",
+      "format": 0,
+      "archive_size": 94595,
+      "original_size": 94595
+    },
+    {
+      "file": "image/bg/bg_20b.jpg",
+      "format": 0,
+      "archive_size": 126736,
+      "original_size": 126736
+    },
+    {
+      "file": "image/bg/bg_22a.jpg",
+      "format": 0,
+      "archive_size": 196892,
+      "original_size": 196892
+    },
+    {
+      "file": "image/bg/bg_22b.jpg",
+      "format": 0,
+      "archive_size": 188522,
+      "original_size": 188522
+    },
+    {
+      "file": "image/bg/bg_22c.jpg",
+      "format": 0,
+      "archive_size": 86773,
+      "original_size": 86773
+    },
+    {
+      "file": "image/bg/bg_23a.jpg",
+      "format": 0,
+      "archive_size": 208692,
+      "original_size": 208692
+    },
+    {
+      "file": "image/bg/bg_23b.jpg",
+      "format": 0,
+      "archive_size": 252778,
+      "original_size": 252778
+    },
+    {
+      "file": "image/bg/bg_24a.jpg",
+      "format": 0,
+      "archive_size": 137900,
+      "original_size": 137900
+    },
+    {
+      "file": "image/bg/bg_24b.jpg",
+      "format": 0,
+      "archive_size": 155513,
+      "original_size": 155513
+    },
+    {
+      "file": "image/bg/bg_24c.jpg",
+      "format": 0,
+      "archive_size": 77015,
+      "original_size": 77015
+    },
+    {
+      "file": "image/bg/bg_24d.jpg",
+      "format": 0,
+      "archive_size": 203227,
+      "original_size": 203227
+    },
+    {
+      "file": "image/bg/bg_25a.jpg",
+      "format": 0,
+      "archive_size": 109379,
+      "original_size": 109379
+    },
+    {
+      "file": "image/bg/bg_25b.jpg",
+      "format": 0,
+      "archive_size": 120941,
+      "original_size": 120941
+    },
+    {
+      "file": "image/bg/bg_26a.jpg",
+      "format": 0,
+      "archive_size": 209637,
+      "original_size": 209637
+    },
+    {
+      "file": "image/bg/bg_27a.jpg",
+      "format": 0,
+      "archive_size": 264658,
+      "original_size": 264658
+    },
+    {
+      "file": "image/bg/bg_27b.jpg",
+      "format": 0,
+      "archive_size": 138849,
+      "original_size": 138849
+    },
+    {
+      "file": "image/bg/bg_28a.jpg",
+      "format": 0,
+      "archive_size": 230815,
+      "original_size": 230815
+    },
+    {
+      "file": "image/bg/bg_28b.jpg",
+      "format": 0,
+      "archive_size": 182590,
+      "original_size": 182590
+    },
+    {
+      "file": "image/bg/bg_29a.jpg",
+      "format": 0,
+      "archive_size": 225459,
+      "original_size": 225459
+    },
+    {
+      "file": "image/bg/bg_29b.jpg",
+      "format": 0,
+      "archive_size": 161269,
+      "original_size": 161269
+    },
+    {
+      "file": "image/bg/bg_29c.jpg",
+      "format": 0,
+      "archive_size": 174615,
+      "original_size": 174615
+    },
+    {
+      "file": "image/bg/bg_30a.jpg",
+      "format": 0,
+      "archive_size": 148547,
+      "original_size": 148547
+    },
+    {
+      "file": "image/bg/bg_30b.jpg",
+      "format": 0,
+      "archive_size": 145433,
+      "original_size": 145433
+    },
+    {
+      "file": "image/bg/bg_31a.jpg",
+      "format": 0,
+      "archive_size": 142959,
+      "original_size": 142959
+    },
+    {
+      "file": "image/bg/bg_31b.jpg",
+      "format": 0,
+      "archive_size": 122138,
+      "original_size": 122138
+    },
+    {
+      "file": "image/bg/bg_32a.jpg",
+      "format": 0,
+      "archive_size": 244322,
+      "original_size": 244322
+    },
+    {
+      "file": "image/bg/bg_32b.jpg",
+      "format": 0,
+      "archive_size": 251200,
+      "original_size": 251200
+    },
+    {
+      "file": "image/bg/bg_32c.jpg",
+      "format": 0,
+      "archive_size": 157193,
+      "original_size": 157193
+    },
+    {
+      "file": "image/bg/bg_32d.jpg",
+      "format": 0,
+      "archive_size": 114095,
+      "original_size": 114095
+    },
+    {
+      "file": "image/bg/bg_33a.jpg",
+      "format": 0,
+      "archive_size": 204936,
+      "original_size": 204936
+    },
+    {
+      "file": "image/bg/bg_33b.jpg",
+      "format": 0,
+      "archive_size": 221306,
+      "original_size": 221306
+    },
+    {
+      "file": "image/bg/bg_33c.jpg",
+      "format": 0,
+      "archive_size": 229660,
+      "original_size": 229660
+    },
+    {
+      "file": "image/bg/bg_33d.jpg",
+      "format": 0,
+      "archive_size": 130874,
+      "original_size": 130874
+    },
+    {
+      "file": "image/bg/bg_34a.jpg",
+      "format": 0,
+      "archive_size": 203519,
+      "original_size": 203519
+    },
+    {
+      "file": "image/bg/bg_34b.jpg",
+      "format": 0,
+      "archive_size": 167883,
+      "original_size": 167883
+    },
+    {
+      "file": "image/bg/bg_34c.jpg",
+      "format": 0,
+      "archive_size": 218236,
+      "original_size": 218236
+    },
+    {
+      "file": "image/bg/bg_35.jpg",
+      "format": 0,
+      "archive_size": 141665,
+      "original_size": 141665
+    },
+    {
+      "file": "image/bg/bg_36a.jpg",
+      "format": 0,
+      "archive_size": 167060,
+      "original_size": 167060
+    },
+    {
+      "file": "image/bg/bg_36b.jpg",
+      "format": 0,
+      "archive_size": 164257,
+      "original_size": 164257
+    },
+    {
+      "file": "image/bg/bg_36c.jpg",
+      "format": 0,
+      "archive_size": 216820,
+      "original_size": 216820
+    },
+    {
+      "file": "image/bg/bg_36d.jpg",
+      "format": 0,
+      "archive_size": 112521,
+      "original_size": 112521
+    },
+    {
+      "file": "image/bg/bg_37.jpg",
+      "format": 0,
+      "archive_size": 147206,
+      "original_size": 147206
+    },
+    {
+      "file": "image/bg/bg_39.jpg",
+      "format": 0,
+      "archive_size": 89803,
+      "original_size": 89803
+    },
+    {
+      "file": "image/bg/bg_40a.jpg",
+      "format": 0,
+      "archive_size": 145212,
+      "original_size": 145212
+    },
+    {
+      "file": "image/bg/bg_40b.jpg",
+      "format": 0,
+      "archive_size": 151271,
+      "original_size": 151271
+    },
+    {
+      "file": "image/bg/bg_40c.jpg",
+      "format": 0,
+      "archive_size": 145828,
+      "original_size": 145828
+    },
+    {
+      "file": "image/bg/bg_40d.jpg",
+      "format": 0,
+      "archive_size": 80818,
+      "original_size": 80818
+    },
+    {
+      "file": "image/bg/bg_40e.jpg",
+      "format": 0,
+      "archive_size": 166996,
+      "original_size": 166996
+    },
+    {
+      "file": "image/bg/bg_40f.jpg",
+      "format": 0,
+      "archive_size": 161552,
+      "original_size": 161552
+    },
+    {
+      "file": "image/bg/bg_41.jpg",
+      "format": 0,
+      "archive_size": 153628,
+      "original_size": 153628
+    },
+    {
+      "file": "image/bg/bg_42a.jpg",
+      "format": 0,
+      "archive_size": 281632,
+      "original_size": 281632
+    },
+    {
+      "file": "image/bg/bg_42b.jpg",
+      "format": 0,
+      "archive_size": 291773,
+      "original_size": 291773
+    },
+    {
+      "file": "image/bg/bg_42c.jpg",
+      "format": 0,
+      "archive_size": 142635,
+      "original_size": 142635
+    },
+    {
+      "file": "image/bg/bg_44a.jpg",
+      "format": 0,
+      "archive_size": 100337,
+      "original_size": 100337
+    },
+    {
+      "file": "image/bg/bg_44b.jpg",
+      "format": 0,
+      "archive_size": 73705,
+      "original_size": 73705
+    },
+    {
+      "file": "image/bg/bg_45a.jpg",
+      "format": 0,
+      "archive_size": 111623,
+      "original_size": 111623
+    },
+    {
+      "file": "image/bg/bg_45b.jpg",
+      "format": 0,
+      "archive_size": 139709,
+      "original_size": 139709
+    },
+    {
+      "file": "image/bg/bg_45c.jpg",
+      "format": 0,
+      "archive_size": 98631,
+      "original_size": 98631
+    },
+    {
+      "file": "image/bg/bg_45d.jpg",
+      "format": 0,
+      "archive_size": 92189,
+      "original_size": 92189
+    },
+    {
+      "file": "image/bg/bg_45e.jpg",
+      "format": 0,
+      "archive_size": 80444,
+      "original_size": 80444
+    },
+    {
+      "file": "image/bg/bg_46a.jpg",
+      "format": 0,
+      "archive_size": 141314,
+      "original_size": 141314
+    },
+    {
+      "file": "image/bg/bg_46b.jpg",
+      "format": 0,
+      "archive_size": 203496,
+      "original_size": 203496
+    },
+    {
+      "file": "image/bg/bg_46c.jpg",
+      "format": 0,
+      "archive_size": 123835,
+      "original_size": 123835
+    },
+    {
+      "file": "image/bg/bg_46d.jpg",
+      "format": 0,
+      "archive_size": 137838,
+      "original_size": 137838
+    },
+    {
+      "file": "image/bg/bg_47.jpg",
+      "format": 0,
+      "archive_size": 82301,
+      "original_size": 82301
+    },
+    {
+      "file": "image/bg/bg_48a.jpg",
+      "format": 0,
+      "archive_size": 247236,
+      "original_size": 247236
+    },
+    {
+      "file": "image/bg/bg_48b.jpg",
+      "format": 0,
+      "archive_size": 299471,
+      "original_size": 299471
+    },
+    {
+      "file": "image/bg/bg_48c.jpg",
+      "format": 0,
+      "archive_size": 178603,
+      "original_size": 178603
+    },
+    {
+      "file": "image/bg/bg_48d.jpg",
+      "format": 0,
+      "archive_size": 90281,
+      "original_size": 90281
+    },
+    {
+      "file": "image/bg/bg_49.jpg",
+      "format": 0,
+      "archive_size": 93901,
+      "original_size": 93901
+    },
+    {
+      "file": "image/bg/bg_49b.jpg",
+      "format": 0,
+      "archive_size": 109999,
+      "original_size": 109999
+    },
+    {
+      "file": "image/bg/bg_50.jpg",
+      "format": 0,
+      "archive_size": 102336,
+      "original_size": 102336
+    },
+    {
+      "file": "image/bg/bg_51.jpg",
+      "format": 0,
+      "archive_size": 158284,
+      "original_size": 158284
+    },
+    {
+      "file": "image/bg/bg_51b.jpg",
+      "format": 0,
+      "archive_size": 177390,
+      "original_size": 177390
+    },
+    {
+      "file": "image/bg/bg_52.jpg",
+      "format": 0,
+      "archive_size": 196002,
+      "original_size": 196002
+    },
+    {
+      "file": "image/bg/bg_53.jpg",
+      "format": 0,
+      "archive_size": 269796,
+      "original_size": 269796
+    },
+    {
+      "file": "image/bg/bg_53b.jpg",
+      "format": 0,
+      "archive_size": 230841,
+      "original_size": 230841
+    },
+    {
+      "file": "image/bg/bg_54a.jpg",
+      "format": 0,
+      "archive_size": 279751,
+      "original_size": 279751
+    },
+    {
+      "file": "image/bg/bg_54b.jpg",
+      "format": 0,
+      "archive_size": 231792,
+      "original_size": 231792
+    },
+    {
+      "file": "image/bg/bg_54c.jpg",
+      "format": 0,
+      "archive_size": 117113,
+      "original_size": 117113
+    },
+    {
+      "file": "image/bg/bg_54d.jpg",
+      "format": 0,
+      "archive_size": 117113,
+      "original_size": 117113
+    },
+    {
+      "file": "image/bg/bg_55.jpg",
+      "format": 0,
+      "archive_size": 173856,
+      "original_size": 173856
+    },
+    {
+      "file": "image/bg/bg_55b.jpg",
+      "format": 0,
+      "archive_size": 143855,
+      "original_size": 143855
+    },
+    {
+      "file": "image/bg/bg_56.jpg",
+      "format": 0,
+      "archive_size": 113392,
+      "original_size": 113392
+    },
+    {
+      "file": "image/bg/bg_57.jpg",
+      "format": 0,
+      "archive_size": 150197,
+      "original_size": 150197
+    },
+    {
+      "file": "image/bg/bg_58.jpg",
+      "format": 0,
+      "archive_size": 118164,
+      "original_size": 118164
+    },
+    {
+      "file": "image/bg/cmo_01.jpg",
+      "format": 0,
+      "archive_size": 151381,
+      "original_size": 151381
+    },
+    {
+      "file": "image/bg/cmo_02.jpg",
+      "format": 0,
+      "archive_size": 163821,
+      "original_size": 163821
+    },
+    {
+      "file": "image/bg/cmo_03.jpg",
+      "format": 0,
+      "archive_size": 151217,
+      "original_size": 151217
+    },
+    {
+      "file": "image/bg/cmo_04a.jpg",
+      "format": 0,
+      "archive_size": 133622,
+      "original_size": 133622
+    },
+    {
+      "file": "image/bg/cmo_04b.jpg",
+      "format": 0,
+      "archive_size": 167789,
+      "original_size": 167789
+    },
+    {
+      "file": "image/bg/cmo_05.jpg",
+      "format": 0,
+      "archive_size": 218876,
+      "original_size": 218876
+    },
+    {
+      "file": "image/bg/cmo_05b.jpg",
+      "format": 0,
+      "archive_size": 228870,
+      "original_size": 228870
+    },
+    {
+      "file": "image/bg/cmo_06.jpg",
+      "format": 0,
+      "archive_size": 144774,
+      "original_size": 144774
+    },
+    {
+      "file": "image/bg/cmo_06b.jpg",
+      "format": 0,
+      "archive_size": 162137,
+      "original_size": 162137
+    },
+    {
+      "file": "image/bg/cmo_07.jpg",
+      "format": 0,
+      "archive_size": 184295,
+      "original_size": 184295
+    },
+    {
+      "file": "image/bg/cmo_08.jpg",
+      "format": 0,
+      "archive_size": 109546,
+      "original_size": 109546
+    },
+    {
+      "file": "image/bg/cmo_09.jpg",
+      "format": 0,
+      "archive_size": 225867,
+      "original_size": 225867
+    },
+    {
+      "file": "image/bg/cmo_10.jpg",
+      "format": 0,
+      "archive_size": 121130,
+      "original_size": 121130
+    },
+    {
+      "file": "image/bg/cmo_11.jpg",
+      "format": 0,
+      "archive_size": 207372,
+      "original_size": 207372
+    },
+    {
+      "file": "image/bg/cmo_12.jpg",
+      "format": 0,
+      "archive_size": 245967,
+      "original_size": 245967
+    },
+    {
+      "file": "image/bg/cmo_13.jpg",
+      "format": 0,
+      "archive_size": 223552,
+      "original_size": 223552
+    },
+    {
+      "file": "image/bg/cmo_14.jpg",
+      "format": 0,
+      "archive_size": 99000,
+      "original_size": 99000
+    },
+    {
+      "file": "image/bg/cmo_15.jpg",
+      "format": 0,
+      "archive_size": 109468,
+      "original_size": 109468
+    },
+    {
+      "file": "image/bg/cmo_16.jpg",
+      "format": 0,
+      "archive_size": 102453,
+      "original_size": 102453
+    },
+    {
+      "file": "image/bg/cmo_17.jpg",
+      "format": 0,
+      "archive_size": 7427,
+      "original_size": 7427
+    },
+    {
+      "file": "image/bg/cmo_18.jpg",
+      "format": 0,
+      "archive_size": 10564,
+      "original_size": 10564
+    },
+    {
+      "file": "image/bg/cmo_19.jpg",
+      "format": 0,
+      "archive_size": 75076,
+      "original_size": 75076
+    },
+    {
+      "file": "image/bg/cmo_20.jpg",
+      "format": 0,
+      "archive_size": 171240,
+      "original_size": 171240
+    },
+    {
+      "file": "image/bg/ima_01.jpg",
+      "format": 0,
+      "archive_size": 58621,
+      "original_size": 58621
+    },
+    {
+      "file": "image/bg/ima_02.jpg",
+      "format": 0,
+      "archive_size": 89229,
+      "original_size": 89229
+    },
+    {
+      "file": "image/bg/ima_03.jpg",
+      "format": 0,
+      "archive_size": 116603,
+      "original_size": 116603
+    },
+    {
+      "file": "image/bg/ima_04.jpg",
+      "format": 0,
+      "archive_size": 120140,
+      "original_size": 120140
+    },
+    {
+      "file": "image/bg/ima_05.jpg",
+      "format": 0,
+      "archive_size": 104749,
+      "original_size": 104749
+    },
+    {
+      "file": "image/bg/ima_06.jpg",
+      "format": 0,
+      "archive_size": 98682,
+      "original_size": 98682
+    },
+    {
+      "file": "image/bg/ima_07.jpg",
+      "format": 0,
+      "archive_size": 114220,
+      "original_size": 114220
+    },
+    {
+      "file": "image/bg/ima_08.jpg",
+      "format": 0,
+      "archive_size": 125670,
+      "original_size": 125670
+    },
+    {
+      "file": "image/bg/ima_09.jpg",
+      "format": 0,
+      "archive_size": 185222,
+      "original_size": 185222
+    },
+    {
+      "file": "image/bg/ima_10.jpg",
+      "format": 0,
+      "archive_size": 22574,
+      "original_size": 22574
+    },
+    {
+      "file": "image/bg/ima_10b.jpg",
+      "format": 0,
+      "archive_size": 26786,
+      "original_size": 26786
+    },
+    {
+      "file": "image/bg/ima_11.jpg",
+      "format": 0,
+      "archive_size": 22514,
+      "original_size": 22514
+    },
+    {
+      "file": "image/bg/ima_11b.jpg",
+      "format": 0,
+      "archive_size": 5499,
+      "original_size": 5499
+    },
+    {
+      "file": "image/bg/ima_12.jpg",
+      "format": 0,
+      "archive_size": 176738,
+      "original_size": 176738
+    },
+    {
+      "file": "image/bg/ima_12b.jpg",
+      "format": 0,
+      "archive_size": 162387,
+      "original_size": 162387
+    },
+    {
+      "file": "image/bg/ima_13.jpg",
+      "format": 0,
+      "archive_size": 88965,
+      "original_size": 88965
+    },
+    {
+      "file": "image/bg/ima_13b.jpg",
+      "format": 0,
+      "archive_size": 95435,
+      "original_size": 95435
+    },
+    {
+      "file": "image/bg/ima_14.jpg",
+      "format": 0,
+      "archive_size": 57165,
+      "original_size": 57165
+    },
+    {
+      "file": "image/bg/ima_15.jpg",
+      "format": 0,
+      "archive_size": 129721,
+      "original_size": 129721
+    },
+    {
+      "file": "image/bg/ima_16.jpg",
+      "format": 0,
+      "archive_size": 246314,
+      "original_size": 246314
+    },
+    {
+      "file": "image/bg/ima_17.jpg",
+      "format": 0,
+      "archive_size": 302881,
+      "original_size": 302881
+    },
+    {
+      "file": "image/bg/ima_18.jpg",
+      "format": 0,
+      "archive_size": 69833,
+      "original_size": 69833
+    },
+    {
+      "file": "image/bg/ima_19.jpg",
+      "format": 0,
+      "archive_size": 92780,
+      "original_size": 92780
+    },
+    {
+      "file": "image/bg/ima_20.jpg",
+      "format": 0,
+      "archive_size": 74138,
+      "original_size": 74138
+    },
+    {
+      "file": "image/bg/ima_21.jpg",
+      "format": 0,
+      "archive_size": 106230,
+      "original_size": 106230
+    },
+    {
+      "file": "image/debug/0.jpg",
+      "format": 0,
+      "archive_size": 703,
+      "original_size": 703
+    },
+    {
+      "file": "image/debug/1.jpg",
+      "format": 0,
+      "archive_size": 695,
+      "original_size": 695
+    },
+    {
+      "file": "image/debug/10.jpg",
+      "format": 0,
+      "archive_size": 763,
+      "original_size": 763
+    },
+    {
+      "file": "image/debug/11.jpg",
+      "format": 0,
+      "archive_size": 753,
+      "original_size": 753
+    },
+    {
+      "file": "image/debug/12.jpg",
+      "format": 0,
+      "archive_size": 763,
+      "original_size": 763
+    },
+    {
+      "file": "image/debug/13.jpg",
+      "format": 0,
+      "archive_size": 764,
+      "original_size": 764
+    },
+    {
+      "file": "image/debug/14.jpg",
+      "format": 0,
+      "archive_size": 761,
+      "original_size": 761
+    },
+    {
+      "file": "image/debug/15.jpg",
+      "format": 0,
+      "archive_size": 762,
+      "original_size": 762
+    },
+    {
+      "file": "image/debug/16.jpg",
+      "format": 0,
+      "archive_size": 767,
+      "original_size": 767
+    },
+    {
+      "file": "image/debug/17.jpg",
+      "format": 0,
+      "archive_size": 754,
+      "original_size": 754
+    },
+    {
+      "file": "image/debug/18.jpg",
+      "format": 0,
+      "archive_size": 762,
+      "original_size": 762
+    },
+    {
+      "file": "image/debug/19.jpg",
+      "format": 0,
+      "archive_size": 762,
+      "original_size": 762
+    },
+    {
+      "file": "image/debug/2.jpg",
+      "format": 0,
+      "archive_size": 702,
+      "original_size": 702
+    },
+    {
+      "file": "image/debug/20.jpg",
+      "format": 0,
+      "archive_size": 770,
+      "original_size": 770
+    },
+    {
+      "file": "image/debug/3.jpg",
+      "format": 0,
+      "archive_size": 704,
+      "original_size": 704
+    },
+    {
+      "file": "image/debug/4.jpg",
+      "format": 0,
+      "archive_size": 703,
+      "original_size": 703
+    },
+    {
+      "file": "image/debug/5.jpg",
+      "format": 0,
+      "archive_size": 702,
+      "original_size": 702
+    },
+    {
+      "file": "image/debug/6.jpg",
+      "format": 0,
+      "archive_size": 709,
+      "original_size": 709
+    },
+    {
+      "file": "image/debug/7.jpg",
+      "format": 0,
+      "archive_size": 694,
+      "original_size": 694
+    },
+    {
+      "file": "image/debug/8.jpg",
+      "format": 0,
+      "archive_size": 702,
+      "original_size": 702
+    },
+    {
+      "file": "image/debug/9.jpg",
+      "format": 0,
+      "archive_size": 702,
+      "original_size": 702
+    },
+    {
+      "file": "image/debug/aki.jpg",
+      "format": 0,
+      "archive_size": 9024,
+      "original_size": 9024
+    },
+    {
+      "file": "image/debug/ark.jpg",
+      "format": 0,
+      "archive_size": 10372,
+      "original_size": 10372
+    },
+    {
+      "file": "image/debug/ciel.jpg",
+      "format": 0,
+      "archive_size": 8802,
+      "original_size": 8802
+    },
+    {
+      "file": "image/debug/hisui.jpg",
+      "format": 0,
+      "archive_size": 8591,
+      "original_size": 8591
+    },
+    {
+      "file": "image/debug/koha.jpg",
+      "format": 0,
+      "archive_size": 8633,
+      "original_size": 8633
+    },
+    {
+      "file": "image/endinglist/akihagood.jpg",
+      "format": 0,
+      "archive_size": 22723,
+      "original_size": 22723
+    },
+    {
+      "file": "image/endinglist/akihatrue.jpg",
+      "format": 0,
+      "archive_size": 25776,
+      "original_size": 25776
+    },
+    {
+      "file": "image/endinglist/arkgood.jpg",
+      "format": 0,
+      "archive_size": 24357,
+      "original_size": 24357
+    },
+    {
+      "file": "image/endinglist/arktrue.jpg",
+      "format": 0,
+      "archive_size": 23849,
+      "original_size": 23849
+    },
+    {
+      "file": "image/endinglist/cielgood.jpg",
+      "format": 0,
+      "archive_size": 20306,
+      "original_size": 20306
+    },
+    {
+      "file": "image/endinglist/cieltrue.jpg",
+      "format": 0,
+      "archive_size": 23643,
+      "original_size": 23643
+    },
+    {
+      "file": "image/endinglist/hisuigood.jpg",
+      "format": 0,
+      "archive_size": 22591,
+      "original_size": 22591
+    },
+    {
+      "file": "image/endinglist/hisuitrue.jpg",
+      "format": 0,
+      "archive_size": 23000,
+      "original_size": 23000
+    },
+    {
+      "file": "image/endinglist/kohakutrue.jpg",
+      "format": 0,
+      "archive_size": 23767,
+      "original_size": 23767
+    },
+    {
+      "file": "image/endinglist/return.jpg",
+      "format": 0,
+      "archive_size": 9868,
+      "original_size": 9868
+    },
+    {
+      "file": "image/endlist/akihagood.jpg",
+      "format": 0,
+      "archive_size": 22723,
+      "original_size": 22723
+    },
+    {
+      "file": "image/endlist/akihatrue.jpg",
+      "format": 0,
+      "archive_size": 25776,
+      "original_size": 25776
+    },
+    {
+      "file": "image/endlist/arkgood.jpg",
+      "format": 0,
+      "archive_size": 24357,
+      "original_size": 24357
+    },
+    {
+      "file": "image/endlist/arktrue.jpg",
+      "format": 0,
+      "archive_size": 23849,
+      "original_size": 23849
+    },
+    {
+      "file": "image/endlist/cielgood.jpg",
+      "format": 0,
+      "archive_size": 20306,
+      "original_size": 20306
+    },
+    {
+      "file": "image/endlist/cieltrue.jpg",
+      "format": 0,
+      "archive_size": 23643,
+      "original_size": 23643
+    },
+    {
+      "file": "image/endlist/endlist.jpg",
+      "format": 0,
+      "archive_size": 194467,
+      "original_size": 194467
+    },
+    {
+      "file": "image/endlist/hisuigood.jpg",
+      "format": 0,
+      "archive_size": 22591,
+      "original_size": 22591
+    },
+    {
+      "file": "image/endlist/hisuitrue.jpg",
+      "format": 0,
+      "archive_size": 23000,
+      "original_size": 23000
+    },
+    {
+      "file": "image/endlist/kohakutrue.jpg",
+      "format": 0,
+      "archive_size": 23767,
+      "original_size": 23767
+    },
+    {
+      "file": "image/endlist/return.jpg",
+      "format": 0,
+      "archive_size": 9868,
+      "original_size": 9868
+    },
+    {
+      "file": "image/event/aki_e01.jpg",
+      "format": 0,
+      "archive_size": 116377,
+      "original_size": 116377
+    },
+    {
+      "file": "image/event/aki_e01b.jpg",
+      "format": 0,
+      "archive_size": 122646,
+      "original_size": 122646
+    },
+    {
+      "file": "image/event/aki_e02.jpg",
+      "format": 0,
+      "archive_size": 141922,
+      "original_size": 141922
+    },
+    {
+      "file": "image/event/aki_e03.jpg",
+      "format": 0,
+      "archive_size": 235230,
+      "original_size": 235230
+    },
+    {
+      "file": "image/event/aki_e04.jpg",
+      "format": 0,
+      "archive_size": 119214,
+      "original_size": 119214
+    },
+    {
+      "file": "image/event/aki_e04b.jpg",
+      "format": 0,
+      "archive_size": 107211,
+      "original_size": 107211
+    },
+    {
+      "file": "image/event/aki_e05a.jpg",
+      "format": 0,
+      "archive_size": 175043,
+      "original_size": 175043
+    },
+    {
+      "file": "image/event/aki_e05b.jpg",
+      "format": 0,
+      "archive_size": 175262,
+      "original_size": 175262
+    },
+    {
+      "file": "image/event/aki_e06.jpg",
+      "format": 0,
+      "archive_size": 183699,
+      "original_size": 183699
+    },
+    {
+      "file": "image/event/aki_e07a.jpg",
+      "format": 0,
+      "archive_size": 165153,
+      "original_size": 165153
+    },
+    {
+      "file": "image/event/aki_e07b.jpg",
+      "format": 0,
+      "archive_size": 163830,
+      "original_size": 163830
+    },
+    {
+      "file": "image/event/aki_e08.jpg",
+      "format": 0,
+      "archive_size": 154213,
+      "original_size": 154213
+    },
+    {
+      "file": "image/event/aki_e09.jpg",
+      "format": 0,
+      "archive_size": 163841,
+      "original_size": 163841
+    },
+    {
+      "file": "image/event/aki_f01.jpg",
+      "format": 0,
+      "archive_size": 234993,
+      "original_size": 234993
+    },
+    {
+      "file": "image/event/aki_f02.jpg",
+      "format": 0,
+      "archive_size": 183776,
+      "original_size": 183776
+    },
+    {
+      "file": "image/event/aki_h01.jpg",
+      "format": 0,
+      "archive_size": 183968,
+      "original_size": 183968
+    },
+    {
+      "file": "image/event/aki_h02.jpg",
+      "format": 0,
+      "archive_size": 146895,
+      "original_size": 146895
+    },
+    {
+      "file": "image/event/aki_h03.jpg",
+      "format": 0,
+      "archive_size": 153965,
+      "original_size": 153965
+    },
+    {
+      "file": "image/event/aki_h04.jpg",
+      "format": 0,
+      "archive_size": 158916,
+      "original_size": 158916
+    },
+    {
+      "file": "image/event/aki_h05.jpg",
+      "format": 0,
+      "archive_size": 168505,
+      "original_size": 168505
+    },
+    {
+      "file": "image/event/aki_h06.jpg",
+      "format": 0,
+      "archive_size": 209959,
+      "original_size": 209959
+    },
+    {
+      "file": "image/event/aki_h07.jpg",
+      "format": 0,
+      "archive_size": 135636,
+      "original_size": 135636
+    },
+    {
+      "file": "image/event/aki_h08.jpg",
+      "format": 0,
+      "archive_size": 165936,
+      "original_size": 165936
+    },
+    {
+      "file": "image/event/aki_h09.jpg",
+      "format": 0,
+      "archive_size": 127134,
+      "original_size": 127134
+    },
+    {
+      "file": "image/event/aki_h10.jpg",
+      "format": 0,
+      "archive_size": 159698,
+      "original_size": 159698
+    },
+    {
+      "file": "image/event/aki_h11.jpg",
+      "format": 0,
+      "archive_size": 152277,
+      "original_size": 152277
+    },
+    {
+      "file": "image/event/aki_h12.jpg",
+      "format": 0,
+      "archive_size": 177035,
+      "original_size": 177035
+    },
+    {
+      "file": "image/event/aki_h13.jpg",
+      "format": 0,
+      "archive_size": 202819,
+      "original_size": 202819
+    },
+    {
+      "file": "image/event/aki_h14.jpg",
+      "format": 0,
+      "archive_size": 105308,
+      "original_size": 105308
+    },
+    {
+      "file": "image/event/aki_h15.jpg",
+      "format": 0,
+      "archive_size": 159975,
+      "original_size": 159975
+    },
+    {
+      "file": "image/event/ao_01.jpg",
+      "format": 0,
+      "archive_size": 143040,
+      "original_size": 143040
+    },
+    {
+      "file": "image/event/ao_02.jpg",
+      "format": 0,
+      "archive_size": 129271,
+      "original_size": 129271
+    },
+    {
+      "file": "image/event/ark_e01.jpg",
+      "format": 0,
+      "archive_size": 233495,
+      "original_size": 233495
+    },
+    {
+      "file": "image/event/ark_e02.jpg",
+      "format": 0,
+      "archive_size": 219868,
+      "original_size": 219868
+    },
+    {
+      "file": "image/event/ark_e03.jpg",
+      "format": 0,
+      "archive_size": 324894,
+      "original_size": 324894
+    },
+    {
+      "file": "image/event/ark_e04.jpg",
+      "format": 0,
+      "archive_size": 158836,
+      "original_size": 158836
+    },
+    {
+      "file": "image/event/ark_e04b.jpg",
+      "format": 0,
+      "archive_size": 159946,
+      "original_size": 159946
+    },
+    {
+      "file": "image/event/ark_e05a.jpg",
+      "format": 0,
+      "archive_size": 217370,
+      "original_size": 217370
+    },
+    {
+      "file": "image/event/ark_e05b.jpg",
+      "format": 0,
+      "archive_size": 225144,
+      "original_size": 225144
+    },
+    {
+      "file": "image/event/ark_e06a.jpg",
+      "format": 0,
+      "archive_size": 161737,
+      "original_size": 161737
+    },
+    {
+      "file": "image/event/ark_e06b.jpg",
+      "format": 0,
+      "archive_size": 141842,
+      "original_size": 141842
+    },
+    {
+      "file": "image/event/ark_e07.jpg",
+      "format": 0,
+      "archive_size": 211528,
+      "original_size": 211528
+    },
+    {
+      "file": "image/event/ark_e08.jpg",
+      "format": 0,
+      "archive_size": 175732,
+      "original_size": 175732
+    },
+    {
+      "file": "image/event/ark_e09.jpg",
+      "format": 0,
+      "archive_size": 116747,
+      "original_size": 116747
+    },
+    {
+      "file": "image/event/ark_e10.jpg",
+      "format": 0,
+      "archive_size": 157809,
+      "original_size": 157809
+    },
+    {
+      "file": "image/event/ark_f01.jpg",
+      "format": 0,
+      "archive_size": 191602,
+      "original_size": 191602
+    },
+    {
+      "file": "image/event/ark_f02.jpg",
+      "format": 0,
+      "archive_size": 191179,
+      "original_size": 191179
+    },
+    {
+      "file": "image/event/ark_f03.jpg",
+      "format": 0,
+      "archive_size": 239178,
+      "original_size": 239178
+    },
+    {
+      "file": "image/event/ark_h01.jpg",
+      "format": 0,
+      "archive_size": 197944,
+      "original_size": 197944
+    },
+    {
+      "file": "image/event/ark_h02.jpg",
+      "format": 0,
+      "archive_size": 235346,
+      "original_size": 235346
+    },
+    {
+      "file": "image/event/ark_h03.jpg",
+      "format": 0,
+      "archive_size": 223195,
+      "original_size": 223195
+    },
+    {
+      "file": "image/event/ark_h04.jpg",
+      "format": 0,
+      "archive_size": 216866,
+      "original_size": 216866
+    },
+    {
+      "file": "image/event/ark_h05.jpg",
+      "format": 0,
+      "archive_size": 200501,
+      "original_size": 200501
+    },
+    {
+      "file": "image/event/ark_h06.jpg",
+      "format": 0,
+      "archive_size": 228412,
+      "original_size": 228412
+    },
+    {
+      "file": "image/event/ark_h07.jpg",
+      "format": 0,
+      "archive_size": 206207,
+      "original_size": 206207
+    },
+    {
+      "file": "image/event/ark_h08.jpg",
+      "format": 0,
+      "archive_size": 210214,
+      "original_size": 210214
+    },
+    {
+      "file": "image/event/ark_h09.jpg",
+      "format": 0,
+      "archive_size": 174121,
+      "original_size": 174121
+    },
+    {
+      "file": "image/event/ark_h10.jpg",
+      "format": 0,
+      "archive_size": 185984,
+      "original_size": 185984
+    },
+    {
+      "file": "image/event/ark_h10b.jpg",
+      "format": 0,
+      "archive_size": 190361,
+      "original_size": 190361
+    },
+    {
+      "file": "image/event/ark_h11.jpg",
+      "format": 0,
+      "archive_size": 216610,
+      "original_size": 216610
+    },
+    {
+      "file": "image/event/ark_h12.jpg",
+      "format": 0,
+      "archive_size": 213470,
+      "original_size": 213470
+    },
+    {
+      "file": "image/event/ark_h13.jpg",
+      "format": 0,
+      "archive_size": 203996,
+      "original_size": 203996
+    },
+    {
+      "file": "image/event/cel_e01.jpg",
+      "format": 0,
+      "archive_size": 313867,
+      "original_size": 313867
+    },
+    {
+      "file": "image/event/cel_e02a.jpg",
+      "format": 0,
+      "archive_size": 173289,
+      "original_size": 173289
+    },
+    {
+      "file": "image/event/cel_e02b.jpg",
+      "format": 0,
+      "archive_size": 164378,
+      "original_size": 164378
+    },
+    {
+      "file": "image/event/cel_e03a.jpg",
+      "format": 0,
+      "archive_size": 165961,
+      "original_size": 165961
+    },
+    {
+      "file": "image/event/cel_e03b.jpg",
+      "format": 0,
+      "archive_size": 171997,
+      "original_size": 171997
+    },
+    {
+      "file": "image/event/cel_e04.jpg",
+      "format": 0,
+      "archive_size": 181341,
+      "original_size": 181341
+    },
+    {
+      "file": "image/event/cel_e05a.jpg",
+      "format": 0,
+      "archive_size": 199491,
+      "original_size": 199491
+    },
+    {
+      "file": "image/event/cel_e05b.jpg",
+      "format": 0,
+      "archive_size": 175170,
+      "original_size": 175170
+    },
+    {
+      "file": "image/event/cel_e06a.jpg",
+      "format": 0,
+      "archive_size": 129873,
+      "original_size": 129873
+    },
+    {
+      "file": "image/event/cel_e06b.jpg",
+      "format": 0,
+      "archive_size": 157960,
+      "original_size": 157960
+    },
+    {
+      "file": "image/event/cel_e07a.jpg",
+      "format": 0,
+      "archive_size": 224425,
+      "original_size": 224425
+    },
+    {
+      "file": "image/event/cel_e07b.jpg",
+      "format": 0,
+      "archive_size": 218716,
+      "original_size": 218716
+    },
+    {
+      "file": "image/event/cel_e07c.jpg",
+      "format": 0,
+      "archive_size": 223818,
+      "original_size": 223818
+    },
+    {
+      "file": "image/event/cel_e08.jpg",
+      "format": 0,
+      "archive_size": 190470,
+      "original_size": 190470
+    },
+    {
+      "file": "image/event/cel_e09.jpg",
+      "format": 0,
+      "archive_size": 228747,
+      "original_size": 228747
+    },
+    {
+      "file": "image/event/cel_f01.jpg",
+      "format": 0,
+      "archive_size": 224875,
+      "original_size": 224875
+    },
+    {
+      "file": "image/event/cel_f01b.jpg",
+      "format": 0,
+      "archive_size": 155750,
+      "original_size": 155750
+    },
+    {
+      "file": "image/event/cel_f02.jpg",
+      "format": 0,
+      "archive_size": 220049,
+      "original_size": 220049
+    },
+    {
+      "file": "image/event/cel_h01.jpg",
+      "format": 0,
+      "archive_size": 131003,
+      "original_size": 131003
+    },
+    {
+      "file": "image/event/cel_h02.jpg",
+      "format": 0,
+      "archive_size": 190092,
+      "original_size": 190092
+    },
+    {
+      "file": "image/event/cel_h03a.jpg",
+      "format": 0,
+      "archive_size": 176708,
+      "original_size": 176708
+    },
+    {
+      "file": "image/event/cel_h03b.jpg",
+      "format": 0,
+      "archive_size": 134939,
+      "original_size": 134939
+    },
+    {
+      "file": "image/event/cel_h04a.jpg",
+      "format": 0,
+      "archive_size": 224488,
+      "original_size": 224488
+    },
+    {
+      "file": "image/event/cel_h04b.jpg",
+      "format": 0,
+      "archive_size": 221038,
+      "original_size": 221038
+    },
+    {
+      "file": "image/event/cel_h05a.jpg",
+      "format": 0,
+      "archive_size": 203410,
+      "original_size": 203410
+    },
+    {
+      "file": "image/event/cel_h05b.jpg",
+      "format": 0,
+      "archive_size": 154274,
+      "original_size": 154274
+    },
+    {
+      "file": "image/event/cel_h06a.jpg",
+      "format": 0,
+      "archive_size": 201860,
+      "original_size": 201860
+    },
+    {
+      "file": "image/event/cel_h06b.jpg",
+      "format": 0,
+      "archive_size": 149952,
+      "original_size": 149952
+    },
+    {
+      "file": "image/event/cel_h07a.jpg",
+      "format": 0,
+      "archive_size": 160363,
+      "original_size": 160363
+    },
+    {
+      "file": "image/event/cel_h07b.jpg",
+      "format": 0,
+      "archive_size": 124299,
+      "original_size": 124299
+    },
+    {
+      "file": "image/event/cel_h08a.jpg",
+      "format": 0,
+      "archive_size": 188220,
+      "original_size": 188220
+    },
+    {
+      "file": "image/event/cel_h08b.jpg",
+      "format": 0,
+      "archive_size": 180570,
+      "original_size": 180570
+    },
+    {
+      "file": "image/event/cel_h09a.jpg",
+      "format": 0,
+      "archive_size": 218692,
+      "original_size": 218692
+    },
+    {
+      "file": "image/event/cel_h09b.jpg",
+      "format": 0,
+      "archive_size": 164672,
+      "original_size": 164672
+    },
+    {
+      "file": "image/event/cel_h10.jpg",
+      "format": 0,
+      "archive_size": 219927,
+      "original_size": 219927
+    },
+    {
+      "file": "image/event/cel_h11a.jpg",
+      "format": 0,
+      "archive_size": 106922,
+      "original_size": 106922
+    },
+    {
+      "file": "image/event/cel_h11b.jpg",
+      "format": 0,
+      "archive_size": 107491,
+      "original_size": 107491
+    },
+    {
+      "file": "image/event/hal_e01.jpg",
+      "format": 0,
+      "archive_size": 194013,
+      "original_size": 194013
+    },
+    {
+      "file": "image/event/his_e01.jpg",
+      "format": 0,
+      "archive_size": 133894,
+      "original_size": 133894
+    },
+    {
+      "file": "image/event/his_e01b.jpg",
+      "format": 0,
+      "archive_size": 119278,
+      "original_size": 119278
+    },
+    {
+      "file": "image/event/his_e02.jpg",
+      "format": 0,
+      "archive_size": 121755,
+      "original_size": 121755
+    },
+    {
+      "file": "image/event/his_e02b.jpg",
+      "format": 0,
+      "archive_size": 123302,
+      "original_size": 123302
+    },
+    {
+      "file": "image/event/his_e02b2.jpg",
+      "format": 0,
+      "archive_size": 125097,
+      "original_size": 125097
+    },
+    {
+      "file": "image/event/his_e03.jpg",
+      "format": 0,
+      "archive_size": 158374,
+      "original_size": 158374
+    },
+    {
+      "file": "image/event/his_e04.jpg",
+      "format": 0,
+      "archive_size": 130597,
+      "original_size": 130597
+    },
+    {
+      "file": "image/event/his_e05.jpg",
+      "format": 0,
+      "archive_size": 162591,
+      "original_size": 162591
+    },
+    {
+      "file": "image/event/his_e06.jpg",
+      "format": 0,
+      "archive_size": 179238,
+      "original_size": 179238
+    },
+    {
+      "file": "image/event/his_e07a.jpg",
+      "format": 0,
+      "archive_size": 108567,
+      "original_size": 108567
+    },
+    {
+      "file": "image/event/his_e07b.jpg",
+      "format": 0,
+      "archive_size": 107590,
+      "original_size": 107590
+    },
+    {
+      "file": "image/event/his_e08.jpg",
+      "format": 0,
+      "archive_size": 147909,
+      "original_size": 147909
+    },
+    {
+      "file": "image/event/his_e09.jpg",
+      "format": 0,
+      "archive_size": 142882,
+      "original_size": 142882
+    },
+    {
+      "file": "image/event/his_f01.jpg",
+      "format": 0,
+      "archive_size": 152462,
+      "original_size": 152462
+    },
+    {
+      "file": "image/event/his_f02.jpg",
+      "format": 0,
+      "archive_size": 168124,
+      "original_size": 168124
+    },
+    {
+      "file": "image/event/his_f03.jpg",
+      "format": 0,
+      "archive_size": 127796,
+      "original_size": 127796
+    },
+    {
+      "file": "image/event/his_h01.jpg",
+      "format": 0,
+      "archive_size": 172621,
+      "original_size": 172621
+    },
+    {
+      "file": "image/event/his_h02.jpg",
+      "format": 0,
+      "archive_size": 182130,
+      "original_size": 182130
+    },
+    {
+      "file": "image/event/his_h03.jpg",
+      "format": 0,
+      "archive_size": 144266,
+      "original_size": 144266
+    },
+    {
+      "file": "image/event/his_h04a.jpg",
+      "format": 0,
+      "archive_size": 155743,
+      "original_size": 155743
+    },
+    {
+      "file": "image/event/his_h04b.jpg",
+      "format": 0,
+      "archive_size": 159660,
+      "original_size": 159660
+    },
+    {
+      "file": "image/event/his_h05.jpg",
+      "format": 0,
+      "archive_size": 157038,
+      "original_size": 157038
+    },
+    {
+      "file": "image/event/his_h06.jpg",
+      "format": 0,
+      "archive_size": 163773,
+      "original_size": 163773
+    },
+    {
+      "file": "image/event/his_h06b.jpg",
+      "format": 0,
+      "archive_size": 169364,
+      "original_size": 169364
+    },
+    {
+      "file": "image/event/his_h07.jpg",
+      "format": 0,
+      "archive_size": 136451,
+      "original_size": 136451
+    },
+    {
+      "file": "image/event/his_h08.jpg",
+      "format": 0,
+      "archive_size": 168576,
+      "original_size": 168576
+    },
+    {
+      "file": "image/event/his_h09.jpg",
+      "format": 0,
+      "archive_size": 255535,
+      "original_size": 255535
+    },
+    {
+      "file": "image/event/his_h10.jpg",
+      "format": 0,
+      "archive_size": 146535,
+      "original_size": 146535
+    },
+    {
+      "file": "image/event/his_h11.jpg",
+      "format": 0,
+      "archive_size": 134183,
+      "original_size": 134183
+    },
+    {
+      "file": "image/event/his_h12.jpg",
+      "format": 0,
+      "archive_size": 107354,
+      "original_size": 107354
+    },
+    {
+      "file": "image/event/his_h13.jpg",
+      "format": 0,
+      "archive_size": 126581,
+      "original_size": 126581
+    },
+    {
+      "file": "image/event/his_h14.jpg",
+      "format": 0,
+      "archive_size": 131942,
+      "original_size": 131942
+    },
+    {
+      "file": "image/event/his_h15.jpg",
+      "format": 0,
+      "archive_size": 170763,
+      "original_size": 170763
+    },
+    {
+      "file": "image/event/his_h16.jpg",
+      "format": 0,
+      "archive_size": 142835,
+      "original_size": 142835
+    },
+    {
+      "file": "image/event/koha_e01a.jpg",
+      "format": 0,
+      "archive_size": 190894,
+      "original_size": 190894
+    },
+    {
+      "file": "image/event/koha_e01b.jpg",
+      "format": 0,
+      "archive_size": 190885,
+      "original_size": 190885
+    },
+    {
+      "file": "image/event/koha_e02.jpg",
+      "format": 0,
+      "archive_size": 144227,
+      "original_size": 144227
+    },
+    {
+      "file": "image/event/koha_e03.jpg",
+      "format": 0,
+      "archive_size": 134676,
+      "original_size": 134676
+    },
+    {
+      "file": "image/event/koha_e04.jpg",
+      "format": 0,
+      "archive_size": 189567,
+      "original_size": 189567
+    },
+    {
+      "file": "image/event/koha_e05.jpg",
+      "format": 0,
+      "archive_size": 162709,
+      "original_size": 162709
+    },
+    {
+      "file": "image/event/koha_e06.jpg",
+      "format": 0,
+      "archive_size": 130305,
+      "original_size": 130305
+    },
+    {
+      "file": "image/event/koha_e07.jpg",
+      "format": 0,
+      "archive_size": 135876,
+      "original_size": 135876
+    },
+    {
+      "file": "image/event/koha_e08.jpg",
+      "format": 0,
+      "archive_size": 143758,
+      "original_size": 143758
+    },
+    {
+      "file": "image/event/koha_f01.jpg",
+      "format": 0,
+      "archive_size": 249863,
+      "original_size": 249863
+    },
+    {
+      "file": "image/event/koha_f01b.jpg",
+      "format": 0,
+      "archive_size": 269913,
+      "original_size": 269913
+    },
+    {
+      "file": "image/event/koha_f02.jpg",
+      "format": 0,
+      "archive_size": 325179,
+      "original_size": 325179
+    },
+    {
+      "file": "image/event/koha_f03.jpg",
+      "format": 0,
+      "archive_size": 328443,
+      "original_size": 328443
+    },
+    {
+      "file": "image/event/koha_h01.jpg",
+      "format": 0,
+      "archive_size": 142909,
+      "original_size": 142909
+    },
+    {
+      "file": "image/event/koha_h02.jpg",
+      "format": 0,
+      "archive_size": 113784,
+      "original_size": 113784
+    },
+    {
+      "file": "image/event/koha_h03.jpg",
+      "format": 0,
+      "archive_size": 148514,
+      "original_size": 148514
+    },
+    {
+      "file": "image/event/koha_h04.jpg",
+      "format": 0,
+      "archive_size": 150438,
+      "original_size": 150438
+    },
+    {
+      "file": "image/event/koha_h05.jpg",
+      "format": 0,
+      "archive_size": 161870,
+      "original_size": 161870
+    },
+    {
+      "file": "image/event/koha_h06a.jpg",
+      "format": 0,
+      "archive_size": 112386,
+      "original_size": 112386
+    },
+    {
+      "file": "image/event/koha_h06b.jpg",
+      "format": 0,
+      "archive_size": 132211,
+      "original_size": 132211
+    },
+    {
+      "file": "image/event/koha_h07.jpg",
+      "format": 0,
+      "archive_size": 141890,
+      "original_size": 141890
+    },
+    {
+      "file": "image/event/koha_h08.jpg",
+      "format": 0,
+      "archive_size": 129147,
+      "original_size": 129147
+    },
+    {
+      "file": "image/event/koha_h10.jpg",
+      "format": 0,
+      "archive_size": 174880,
+      "original_size": 174880
+    },
+    {
+      "file": "image/event/koha_h10b.jpg",
+      "format": 0,
+      "archive_size": 139550,
+      "original_size": 139550
+    },
+    {
+      "file": "image/event/koha_h11.jpg",
+      "format": 0,
+      "archive_size": 144931,
+      "original_size": 144931
+    },
+    {
+      "file": "image/event/nero_e04.jpg",
+      "format": 0,
+      "archive_size": 147345,
+      "original_size": 147345
+    },
+    {
+      "file": "image/event/stk_e01a.jpg",
+      "format": 0,
+      "archive_size": 149998,
+      "original_size": 149998
+    },
+    {
+      "file": "image/event/stk_e01b.jpg",
+      "format": 0,
+      "archive_size": 152355,
+      "original_size": 152355
+    },
+    {
+      "file": "image/event/stk_e01c.jpg",
+      "format": 0,
+      "archive_size": 150135,
+      "original_size": 150135
+    },
+    {
+      "file": "image/event/stk_e01d.jpg",
+      "format": 0,
+      "archive_size": 150356,
+      "original_size": 150356
+    },
+    {
+      "file": "image/event/stk_e02.jpg",
+      "format": 0,
+      "archive_size": 136688,
+      "original_size": 136688
+    },
+    {
+      "file": "image/event/stk_e03.jpg",
+      "format": 0,
+      "archive_size": 139347,
+      "original_size": 139347
+    },
+    {
+      "file": "image/gallery/1-4p.jpg",
+      "format": 0,
+      "archive_size": 5277,
+      "original_size": 5277
+    },
+    {
+      "file": "image/gallery/2-4p.jpg",
+      "format": 0,
+      "archive_size": 5530,
+      "original_size": 5530
+    },
+    {
+      "file": "image/gallery/3-4p.jpg",
+      "format": 0,
+      "archive_size": 5547,
+      "original_size": 5547
+    },
+    {
+      "file": "image/gallery/4-4p.jpg",
+      "format": 0,
+      "archive_size": 5520,
+      "original_size": 5520
+    },
+    {
+      "file": "image/gallery/aki/aki1.jpg",
+      "format": 0,
+      "archive_size": 248079,
+      "original_size": 248079
+    },
+    {
+      "file": "image/gallery/aki/aki1btn.jpg",
+      "format": 0,
+      "archive_size": 218821,
+      "original_size": 218821
+    },
+    {
+      "file": "image/gallery/aki/aki2.jpg",
+      "format": 0,
+      "archive_size": 276041,
+      "original_size": 276041
+    },
+    {
+      "file": "image/gallery/aki/aki2btn.jpg",
+      "format": 0,
+      "archive_size": 259601,
+      "original_size": 259601
+    },
+    {
+      "file": "image/gallery/aki/aki3.jpg",
+      "format": 0,
+      "archive_size": 257629,
+      "original_size": 257629
+    },
+    {
+      "file": "image/gallery/aki/aki3btn.jpg",
+      "format": 0,
+      "archive_size": 236800,
+      "original_size": 236800
+    },
+    {
+      "file": "image/gallery/aki/aki4.jpg",
+      "format": 0,
+      "archive_size": 223148,
+      "original_size": 223148
+    },
+    {
+      "file": "image/gallery/aki/aki4btn.jpg",
+      "format": 0,
+      "archive_size": 237967,
+      "original_size": 237967
+    },
+    {
+      "file": "image/gallery/ark/ark1.jpg",
+      "format": 0,
+      "archive_size": 244755,
+      "original_size": 244755
+    },
+    {
+      "file": "image/gallery/ark/ark1btn.jpg",
+      "format": 0,
+      "archive_size": 242394,
+      "original_size": 242394
+    },
+    {
+      "file": "image/gallery/ark/ark2.jpg",
+      "format": 0,
+      "archive_size": 216586,
+      "original_size": 216586
+    },
+    {
+      "file": "image/gallery/ark/ark2btn.jpg",
+      "format": 0,
+      "archive_size": 200423,
+      "original_size": 200423
+    },
+    {
+      "file": "image/gallery/ark/ark3.jpg",
+      "format": 0,
+      "archive_size": 237739,
+      "original_size": 237739
+    },
+    {
+      "file": "image/gallery/ark/ark3btn.jpg",
+      "format": 0,
+      "archive_size": 233304,
+      "original_size": 233304
+    },
+    {
+      "file": "image/gallery/ark/ark4.jpg",
+      "format": 0,
+      "archive_size": 178125,
+      "original_size": 178125
+    },
+    {
+      "file": "image/gallery/ark/ark4btn.jpg",
+      "format": 0,
+      "archive_size": 116890,
+      "original_size": 116890
+    },
+    {
+      "file": "image/gallery/ciel/ciel1.jpg",
+      "format": 0,
+      "archive_size": 240625,
+      "original_size": 240625
+    },
+    {
+      "file": "image/gallery/ciel/ciel1btn.jpg",
+      "format": 0,
+      "archive_size": 224703,
+      "original_size": 224703
+    },
+    {
+      "file": "image/gallery/ciel/ciel2.jpg",
+      "format": 0,
+      "archive_size": 249318,
+      "original_size": 249318
+    },
+    {
+      "file": "image/gallery/ciel/ciel2btn.jpg",
+      "format": 0,
+      "archive_size": 238628,
+      "original_size": 238628
+    },
+    {
+      "file": "image/gallery/ciel/ciel3.jpg",
+      "format": 0,
+      "archive_size": 237565,
+      "original_size": 237565
+    },
+    {
+      "file": "image/gallery/ciel/ciel3btn.jpg",
+      "format": 0,
+      "archive_size": 216415,
+      "original_size": 216415
+    },
+    {
+      "file": "image/gallery/ciel/ciel4.jpg",
+      "format": 0,
+      "archive_size": 166898,
+      "original_size": 166898
+    },
+    {
+      "file": "image/gallery/ciel/ciel4btn.jpg",
+      "format": 0,
+      "archive_size": 79363,
+      "original_size": 79363
+    },
+    {
+      "file": "image/gallery/gallery1.jpg",
+      "format": 0,
+      "archive_size": 196533,
+      "original_size": 196533
+    },
+    {
+      "file": "image/gallery/gallery2.jpg",
+      "format": 0,
+      "archive_size": 193439,
+      "original_size": 193439
+    },
+    {
+      "file": "image/gallery/gallerybtn1.jpg",
+      "format": 0,
+      "archive_size": 198723,
+      "original_size": 198723
+    },
+    {
+      "file": "image/gallery/gallerybtn2.jpg",
+      "format": 0,
+      "archive_size": 216037,
+      "original_size": 216037
+    },
+    {
+      "file": "image/gallery/his/his1.jpg",
+      "format": 0,
+      "archive_size": 235005,
+      "original_size": 235005
+    },
+    {
+      "file": "image/gallery/his/his1btn.jpg",
+      "format": 0,
+      "archive_size": 217545,
+      "original_size": 217545
+    },
+    {
+      "file": "image/gallery/his/his2.jpg",
+      "format": 0,
+      "archive_size": 221526,
+      "original_size": 221526
+    },
+    {
+      "file": "image/gallery/his/his2btn.jpg",
+      "format": 0,
+      "archive_size": 180286,
+      "original_size": 180286
+    },
+    {
+      "file": "image/gallery/his/his3.jpg",
+      "format": 0,
+      "archive_size": 238304,
+      "original_size": 238304
+    },
+    {
+      "file": "image/gallery/his/his3btn.jpg",
+      "format": 0,
+      "archive_size": 219726,
+      "original_size": 219726
+    },
+    {
+      "file": "image/gallery/his/his4.jpg",
+      "format": 0,
+      "archive_size": 245161,
+      "original_size": 245161
+    },
+    {
+      "file": "image/gallery/his/his4btn.jpg",
+      "format": 0,
+      "archive_size": 228160,
+      "original_size": 228160
+    },
+    {
+      "file": "image/gallery/koha/koha1.jpg",
+      "format": 0,
+      "archive_size": 353447,
+      "original_size": 353447
+    },
+    {
+      "file": "image/gallery/koha/koha1btn.jpg",
+      "format": 0,
+      "archive_size": 242468,
+      "original_size": 242468
+    },
+    {
+      "file": "image/gallery/koha/koha2.jpg",
+      "format": 0,
+      "archive_size": 351725,
+      "original_size": 351725
+    },
+    {
+      "file": "image/gallery/koha/koha2btn.jpg",
+      "format": 0,
+      "archive_size": 104517,
+      "original_size": 104517
+    },
+    {
+      "file": "image/gallery/koha/koha3.jpg",
+      "format": 0,
+      "archive_size": 341529,
+      "original_size": 341529
+    },
+    {
+      "file": "image/gallery/koha/koha3btn.jpg",
+      "format": 0,
+      "archive_size": 217924,
+      "original_size": 217924
+    },
+    {
+      "file": "image/gallery/koha/koha4.jpg",
+      "format": 0,
+      "archive_size": 326518,
+      "original_size": 326518
+    },
+    {
+      "file": "image/gallery/koha/koha4btn.jpg",
+      "format": 0,
+      "archive_size": 48172,
+      "original_size": 48172
+    },
+    {
+      "file": "image/gallery/notreg.jpg",
+      "format": 0,
+      "archive_size": 7109,
+      "original_size": 7109
+    },
+    {
+      "file": "image/gameopt/effectok.jpg",
+      "format": 0,
+      "archive_size": 4220,
+      "original_size": 4220
+    },
+    {
+      "file": "image/gameopt/gameopt.jpg",
+      "format": 0,
+      "archive_size": 91606,
+      "original_size": 91606
+    },
+    {
+      "file": "image/gameopt/gameoptbtn.jpg",
+      "format": 0,
+      "archive_size": 36839,
+      "original_size": 36839
+    },
+    {
+      "file": "image/gameopt/sceneok.jpg",
+      "format": 0,
+      "archive_size": 4214,
+      "original_size": 4214
+    },
+    {
+      "file": "image/gamestart/gamestart.jpg",
+      "format": 0,
+      "archive_size": 129514,
+      "original_size": 129514
+    },
+    {
+      "file": "image/gamestart/gamestartbtn.jpg",
+      "format": 0,
+      "archive_size": 50339,
+      "original_size": 50339
+    },
+    {
+      "file": "image/gamestart/load.jpg",
+      "format": 0,
+      "archive_size": 207602,
+      "original_size": 207602
+    },
+    {
+      "file": "image/lfade.jpg",
+      "format": 0,
+      "archive_size": 1578,
+      "original_size": 1578
+    },
+    {
+      "file": "image/option/option.jpg",
+      "format": 0,
+      "archive_size": 99432,
+      "original_size": 99432
+    },
+    {
+      "file": "image/option/optionbtn.jpg",
+      "format": 0,
+      "archive_size": 48964,
+      "original_size": 48964
+    },
+    {
+      "file": "image/rfade.jpg",
+      "format": 0,
+      "archive_size": 1573,
+      "original_size": 1573
+    },
+    {
+      "file": "image/tachi/aki_t01a.jpg",
+      "format": 0,
+      "archive_size": 72472,
+      "original_size": 72472
+    },
+    {
+      "file": "image/tachi/aki_t01b.jpg",
+      "format": 0,
+      "archive_size": 77869,
+      "original_size": 77869
+    },
+    {
+      "file": "image/tachi/aki_t01c.jpg",
+      "format": 0,
+      "archive_size": 82760,
+      "original_size": 82760
+    },
+    {
+      "file": "image/tachi/aki_t02.jpg",
+      "format": 0,
+      "archive_size": 69038,
+      "original_size": 69038
+    },
+    {
+      "file": "image/tachi/aki_t02b.jpg",
+      "format": 0,
+      "archive_size": 74121,
+      "original_size": 74121
+    },
+    {
+      "file": "image/tachi/aki_t03a.jpg",
+      "format": 0,
+      "archive_size": 70710,
+      "original_size": 70710
+    },
+    {
+      "file": "image/tachi/aki_t03b.jpg",
+      "format": 0,
+      "archive_size": 71799,
+      "original_size": 71799
+    },
+    {
+      "file": "image/tachi/aki_t03c.jpg",
+      "format": 0,
+      "archive_size": 75421,
+      "original_size": 75421
+    },
+    {
+      "file": "image/tachi/aki_t04a.jpg",
+      "format": 0,
+      "archive_size": 74260,
+      "original_size": 74260
+    },
+    {
+      "file": "image/tachi/aki_t04b.jpg",
+      "format": 0,
+      "archive_size": 78004,
+      "original_size": 78004
+    },
+    {
+      "file": "image/tachi/aki_t05a.jpg",
+      "format": 0,
+      "archive_size": 95708,
+      "original_size": 95708
+    },
+    {
+      "file": "image/tachi/aki_t05b.jpg",
+      "format": 0,
+      "archive_size": 91048,
+      "original_size": 91048
+    },
+    {
+      "file": "image/tachi/aki_t06.jpg",
+      "format": 0,
+      "archive_size": 98944,
+      "original_size": 98944
+    },
+    {
+      "file": "image/tachi/aki_t06b.jpg",
+      "format": 0,
+      "archive_size": 102591,
+      "original_size": 102591
+    },
+    {
+      "file": "image/tachi/aki_t07.jpg",
+      "format": 0,
+      "archive_size": 70949,
+      "original_size": 70949
+    },
+    {
+      "file": "image/tachi/aki_t07b.jpg",
+      "format": 0,
+      "archive_size": 72368,
+      "original_size": 72368
+    },
+    {
+      "file": "image/tachi/aki_t08a.jpg",
+      "format": 0,
+      "archive_size": 93744,
+      "original_size": 93744
+    },
+    {
+      "file": "image/tachi/aki_t08b.jpg",
+      "format": 0,
+      "archive_size": 88402,
+      "original_size": 88402
+    },
+    {
+      "file": "image/tachi/aki_t09.jpg",
+      "format": 0,
+      "archive_size": 71730,
+      "original_size": 71730
+    },
+    {
+      "file": "image/tachi/aki_t09b.jpg",
+      "format": 0,
+      "archive_size": 71452,
+      "original_size": 71452
+    },
+    {
+      "file": "image/tachi/aki_t10.jpg",
+      "format": 0,
+      "archive_size": 77573,
+      "original_size": 77573
+    },
+    {
+      "file": "image/tachi/aki_t10b.jpg",
+      "format": 0,
+      "archive_size": 75608,
+      "original_size": 75608
+    },
+    {
+      "file": "image/tachi/aki_t11a.jpg",
+      "format": 0,
+      "archive_size": 75287,
+      "original_size": 75287
+    },
+    {
+      "file": "image/tachi/aki_t11b.jpg",
+      "format": 0,
+      "archive_size": 77997,
+      "original_size": 77997
+    },
+    {
+      "file": "image/tachi/aki_t11c.jpg",
+      "format": 0,
+      "archive_size": 81442,
+      "original_size": 81442
+    },
+    {
+      "file": "image/tachi/aki_t12a.jpg",
+      "format": 0,
+      "archive_size": 74303,
+      "original_size": 74303
+    },
+    {
+      "file": "image/tachi/aki_t12b.jpg",
+      "format": 0,
+      "archive_size": 77414,
+      "original_size": 77414
+    },
+    {
+      "file": "image/tachi/aki_t12c.jpg",
+      "format": 0,
+      "archive_size": 82725,
+      "original_size": 82725
+    },
+    {
+      "file": "image/tachi/aki_t13a.jpg",
+      "format": 0,
+      "archive_size": 69630,
+      "original_size": 69630
+    },
+    {
+      "file": "image/tachi/aki_t13b.jpg",
+      "format": 0,
+      "archive_size": 67733,
+      "original_size": 67733
+    },
+    {
+      "file": "image/tachi/aki_t13c.jpg",
+      "format": 0,
+      "archive_size": 71386,
+      "original_size": 71386
+    },
+    {
+      "file": "image/tachi/aki_t14.jpg",
+      "format": 0,
+      "archive_size": 99170,
+      "original_size": 99170
+    },
+    {
+      "file": "image/tachi/aki_t14b.jpg",
+      "format": 0,
+      "archive_size": 102829,
+      "original_size": 102829
+    },
+    {
+      "file": "image/tachi/aki_t15a.jpg",
+      "format": 0,
+      "archive_size": 76451,
+      "original_size": 76451
+    },
+    {
+      "file": "image/tachi/aki_t15b.jpg",
+      "format": 0,
+      "archive_size": 78385,
+      "original_size": 78385
+    },
+    {
+      "file": "image/tachi/aki_t15c.jpg",
+      "format": 0,
+      "archive_size": 81976,
+      "original_size": 81976
+    },
+    {
+      "file": "image/tachi/aki_t16a.jpg",
+      "format": 0,
+      "archive_size": 82810,
+      "original_size": 82810
+    },
+    {
+      "file": "image/tachi/aki_t16b.jpg",
+      "format": 0,
+      "archive_size": 79027,
+      "original_size": 79027
+    },
+    {
+      "file": "image/tachi/aki_t16c.jpg",
+      "format": 0,
+      "archive_size": 82426,
+      "original_size": 82426
+    },
+    {
+      "file": "image/tachi/aki_t17a.jpg",
+      "format": 0,
+      "archive_size": 70718,
+      "original_size": 70718
+    },
+    {
+      "file": "image/tachi/aki_t17b.jpg",
+      "format": 0,
+      "archive_size": 74873,
+      "original_size": 74873
+    },
+    {
+      "file": "image/tachi/aki_t18a.jpg",
+      "format": 0,
+      "archive_size": 70542,
+      "original_size": 70542
+    },
+    {
+      "file": "image/tachi/aki_t18b.jpg",
+      "format": 0,
+      "archive_size": 71528,
+      "original_size": 71528
+    },
+    {
+      "file": "image/tachi/aki_t18c.jpg",
+      "format": 0,
+      "archive_size": 75225,
+      "original_size": 75225
+    },
+    {
+      "file": "image/tachi/aki_t19.jpg",
+      "format": 0,
+      "archive_size": 71725,
+      "original_size": 71725
+    },
+    {
+      "file": "image/tachi/aki_t19b.jpg",
+      "format": 0,
+      "archive_size": 72599,
+      "original_size": 72599
+    },
+    {
+      "file": "image/tachi/aki_t19c.jpg",
+      "format": 0,
+      "archive_size": 72599,
+      "original_size": 72599
+    },
+    {
+      "file": "image/tachi/aki_t20.jpg",
+      "format": 0,
+      "archive_size": 88367,
+      "original_size": 88367
+    },
+    {
+      "file": "image/tachi/aki_t20b.jpg",
+      "format": 0,
+      "archive_size": 89553,
+      "original_size": 89553
+    },
+    {
+      "file": "image/tachi/aki_t21.jpg",
+      "format": 0,
+      "archive_size": 69083,
+      "original_size": 69083
+    },
+    {
+      "file": "image/tachi/aki_t21b.jpg",
+      "format": 0,
+      "archive_size": 68813,
+      "original_size": 68813
+    },
+    {
+      "file": "image/tachi/aki_t21c.jpg",
+      "format": 0,
+      "archive_size": 72241,
+      "original_size": 72241
+    },
+    {
+      "file": "image/tachi/aki_t22.jpg",
+      "format": 0,
+      "archive_size": 74028,
+      "original_size": 74028
+    },
+    {
+      "file": "image/tachi/aki_t23.jpg",
+      "format": 0,
+      "archive_size": 76155,
+      "original_size": 76155
+    },
+    {
+      "file": "image/tachi/aki_t23b.jpg",
+      "format": 0,
+      "archive_size": 77309,
+      "original_size": 77309
+    },
+    {
+      "file": "image/tachi/aki_t24.jpg",
+      "format": 0,
+      "archive_size": 80532,
+      "original_size": 80532
+    },
+    {
+      "file": "image/tachi/aki_t24c.jpg",
+      "format": 0,
+      "archive_size": 84477,
+      "original_size": 84477
+    },
+    {
+      "file": "image/tachi/aki_t25.jpg",
+      "format": 0,
+      "archive_size": 81351,
+      "original_size": 81351
+    },
+    {
+      "file": "image/tachi/aki_t26.jpg",
+      "format": 0,
+      "archive_size": 82042,
+      "original_size": 82042
+    },
+    {
+      "file": "image/tachi/aki_t27.jpg",
+      "format": 0,
+      "archive_size": 129607,
+      "original_size": 129607
+    },
+    {
+      "file": "image/tachi/aki_t28.jpg",
+      "format": 0,
+      "archive_size": 98144,
+      "original_size": 98144
+    },
+    {
+      "file": "image/tachi/aki_t29.jpg",
+      "format": 0,
+      "archive_size": 137451,
+      "original_size": 137451
+    },
+    {
+      "file": "image/tachi/aki_t30.jpg",
+      "format": 0,
+      "archive_size": 144706,
+      "original_size": 144706
+    },
+    {
+      "file": "image/tachi/aki_t31.jpg",
+      "format": 0,
+      "archive_size": 195387,
+      "original_size": 195387
+    },
+    {
+      "file": "image/tachi/ari_t01.jpg",
+      "format": 0,
+      "archive_size": 92002,
+      "original_size": 92002
+    },
+    {
+      "file": "image/tachi/ari_t02.jpg",
+      "format": 0,
+      "archive_size": 95629,
+      "original_size": 95629
+    },
+    {
+      "file": "image/tachi/ari_t03.jpg",
+      "format": 0,
+      "archive_size": 91865,
+      "original_size": 91865
+    },
+    {
+      "file": "image/tachi/ari_t04.jpg",
+      "format": 0,
+      "archive_size": 95042,
+      "original_size": 95042
+    },
+    {
+      "file": "image/tachi/ari_t05.jpg",
+      "format": 0,
+      "archive_size": 96026,
+      "original_size": 96026
+    },
+    {
+      "file": "image/tachi/ark_t01.jpg",
+      "format": 0,
+      "archive_size": 73937,
+      "original_size": 73937
+    },
+    {
+      "file": "image/tachi/ark_t01a.jpg",
+      "format": 0,
+      "archive_size": 73937,
+      "original_size": 73937
+    },
+    {
+      "file": "image/tachi/ark_t01b.jpg",
+      "format": 0,
+      "archive_size": 73904,
+      "original_size": 73904
+    },
+    {
+      "file": "image/tachi/ark_t02.jpg",
+      "format": 0,
+      "archive_size": 73395,
+      "original_size": 73395
+    },
+    {
+      "file": "image/tachi/ark_t03.jpg",
+      "format": 0,
+      "archive_size": 89488,
+      "original_size": 89488
+    },
+    {
+      "file": "image/tachi/ark_t04.jpg",
+      "format": 0,
+      "archive_size": 70012,
+      "original_size": 70012
+    },
+    {
+      "file": "image/tachi/ark_t05a.jpg",
+      "format": 0,
+      "archive_size": 75265,
+      "original_size": 75265
+    },
+    {
+      "file": "image/tachi/ark_t05b.jpg",
+      "format": 0,
+      "archive_size": 74818,
+      "original_size": 74818
+    },
+    {
+      "file": "image/tachi/ark_t05c.jpg",
+      "format": 0,
+      "archive_size": 68193,
+      "original_size": 68193
+    },
+    {
+      "file": "image/tachi/ark_t05d.jpg",
+      "format": 0,
+      "archive_size": 75006,
+      "original_size": 75006
+    },
+    {
+      "file": "image/tachi/ark_t06.jpg",
+      "format": 0,
+      "archive_size": 68050,
+      "original_size": 68050
+    },
+    {
+      "file": "image/tachi/ark_t07.jpg",
+      "format": 0,
+      "archive_size": 67819,
+      "original_size": 67819
+    },
+    {
+      "file": "image/tachi/ark_t08.jpg",
+      "format": 0,
+      "archive_size": 67326,
+      "original_size": 67326
+    },
+    {
+      "file": "image/tachi/ark_t09.jpg",
+      "format": 0,
+      "archive_size": 73543,
+      "original_size": 73543
+    },
+    {
+      "file": "image/tachi/ark_t10.jpg",
+      "format": 0,
+      "archive_size": 68316,
+      "original_size": 68316
+    },
+    {
+      "file": "image/tachi/ark_t11.jpg",
+      "format": 0,
+      "archive_size": 63424,
+      "original_size": 63424
+    },
+    {
+      "file": "image/tachi/ark_t12.jpg",
+      "format": 0,
+      "archive_size": 76044,
+      "original_size": 76044
+    },
+    {
+      "file": "image/tachi/ark_t13.jpg",
+      "format": 0,
+      "archive_size": 72428,
+      "original_size": 72428
+    },
+    {
+      "file": "image/tachi/ark_t14.jpg",
+      "format": 0,
+      "archive_size": 68179,
+      "original_size": 68179
+    },
+    {
+      "file": "image/tachi/ark_t15.jpg",
+      "format": 0,
+      "archive_size": 70688,
+      "original_size": 70688
+    },
+    {
+      "file": "image/tachi/ark_t16.jpg",
+      "format": 0,
+      "archive_size": 83710,
+      "original_size": 83710
+    },
+    {
+      "file": "image/tachi/ark_t17.jpg",
+      "format": 0,
+      "archive_size": 72518,
+      "original_size": 72518
+    },
+    {
+      "file": "image/tachi/ark_t18.jpg",
+      "format": 0,
+      "archive_size": 67790,
+      "original_size": 67790
+    },
+    {
+      "file": "image/tachi/ark_t20.jpg",
+      "format": 0,
+      "archive_size": 73040,
+      "original_size": 73040
+    },
+    {
+      "file": "image/tachi/ark_t20b.jpg",
+      "format": 0,
+      "archive_size": 73012,
+      "original_size": 73012
+    },
+    {
+      "file": "image/tachi/ark_t21.jpg",
+      "format": 0,
+      "archive_size": 82658,
+      "original_size": 82658
+    },
+    {
+      "file": "image/tachi/ark_t22.jpg",
+      "format": 0,
+      "archive_size": 63968,
+      "original_size": 63968
+    },
+    {
+      "file": "image/tachi/ark_t23.jpg",
+      "format": 0,
+      "archive_size": 73862,
+      "original_size": 73862
+    },
+    {
+      "file": "image/tachi/ark_t23b.jpg",
+      "format": 0,
+      "archive_size": 73839,
+      "original_size": 73839
+    },
+    {
+      "file": "image/tachi/ark_t30.jpg",
+      "format": 0,
+      "archive_size": 44242,
+      "original_size": 44242
+    },
+    {
+      "file": "image/tachi/ark_t31a.jpg",
+      "format": 0,
+      "archive_size": 52543,
+      "original_size": 52543
+    },
+    {
+      "file": "image/tachi/ark_t31b.jpg",
+      "format": 0,
+      "archive_size": 51337,
+      "original_size": 51337
+    },
+    {
+      "file": "image/tachi/cel_t01a.jpg",
+      "format": 0,
+      "archive_size": 73914,
+      "original_size": 73914
+    },
+    {
+      "file": "image/tachi/cel_t01b.jpg",
+      "format": 0,
+      "archive_size": 56689,
+      "original_size": 56689
+    },
+    {
+      "file": "image/tachi/cel_t01c.jpg",
+      "format": 0,
+      "archive_size": 62470,
+      "original_size": 62470
+    },
+    {
+      "file": "image/tachi/cel_t02.jpg",
+      "format": 0,
+      "archive_size": 78288,
+      "original_size": 78288
+    },
+    {
+      "file": "image/tachi/cel_t03.jpg",
+      "format": 0,
+      "archive_size": 76328,
+      "original_size": 76328
+    },
+    {
+      "file": "image/tachi/cel_t04.jpg",
+      "format": 0,
+      "archive_size": 72616,
+      "original_size": 72616
+    },
+    {
+      "file": "image/tachi/cel_t05.jpg",
+      "format": 0,
+      "archive_size": 76564,
+      "original_size": 76564
+    },
+    {
+      "file": "image/tachi/cel_t06a.jpg",
+      "format": 0,
+      "archive_size": 71151,
+      "original_size": 71151
+    },
+    {
+      "file": "image/tachi/cel_t06b.jpg",
+      "format": 0,
+      "archive_size": 58610,
+      "original_size": 58610
+    },
+    {
+      "file": "image/tachi/cel_t06c.jpg",
+      "format": 0,
+      "archive_size": 62322,
+      "original_size": 62322
+    },
+    {
+      "file": "image/tachi/cel_t07a.jpg",
+      "format": 0,
+      "archive_size": 74772,
+      "original_size": 74772
+    },
+    {
+      "file": "image/tachi/cel_t07b.jpg",
+      "format": 0,
+      "archive_size": 64024,
+      "original_size": 64024
+    },
+    {
+      "file": "image/tachi/cel_t07c.jpg",
+      "format": 0,
+      "archive_size": 66892,
+      "original_size": 66892
+    },
+    {
+      "file": "image/tachi/cel_t07d.jpg",
+      "format": 0,
+      "archive_size": 67069,
+      "original_size": 67069
+    },
+    {
+      "file": "image/tachi/cel_t08.jpg",
+      "format": 0,
+      "archive_size": 94759,
+      "original_size": 94759
+    },
+    {
+      "file": "image/tachi/cel_t08b.jpg",
+      "format": 0,
+      "archive_size": 128430,
+      "original_size": 128430
+    },
+    {
+      "file": "image/tachi/cel_t09.jpg",
+      "format": 0,
+      "archive_size": 74051,
+      "original_size": 74051
+    },
+    {
+      "file": "image/tachi/cel_t09b.jpg",
+      "format": 0,
+      "archive_size": 102481,
+      "original_size": 102481
+    },
+    {
+      "file": "image/tachi/cel_t10.jpg",
+      "format": 0,
+      "archive_size": 68914,
+      "original_size": 68914
+    },
+    {
+      "file": "image/tachi/cel_t10a.jpg",
+      "format": 0,
+      "archive_size": 75521,
+      "original_size": 75521
+    },
+    {
+      "file": "image/tachi/cel_t10b.jpg",
+      "format": 0,
+      "archive_size": 61109,
+      "original_size": 61109
+    },
+    {
+      "file": "image/tachi/cel_t10d.jpg",
+      "format": 0,
+      "archive_size": 104262,
+      "original_size": 104262
+    },
+    {
+      "file": "image/tachi/cel_t11.jpg",
+      "format": 0,
+      "archive_size": 73338,
+      "original_size": 73338
+    },
+    {
+      "file": "image/tachi/cel_t12.jpg",
+      "format": 0,
+      "archive_size": 94203,
+      "original_size": 94203
+    },
+    {
+      "file": "image/tachi/cel_t13.jpg",
+      "format": 0,
+      "archive_size": 102123,
+      "original_size": 102123
+    },
+    {
+      "file": "image/tachi/cel_t14.jpg",
+      "format": 0,
+      "archive_size": 71396,
+      "original_size": 71396
+    },
+    {
+      "file": "image/tachi/cel_t14b.jpg",
+      "format": 0,
+      "archive_size": 71365,
+      "original_size": 71365
+    },
+    {
+      "file": "image/tachi/cel_t15.jpg",
+      "format": 0,
+      "archive_size": 79183,
+      "original_size": 79183
+    },
+    {
+      "file": "image/tachi/cel_t16.jpg",
+      "format": 0,
+      "archive_size": 94221,
+      "original_size": 94221
+    },
+    {
+      "file": "image/tachi/cel_t20.jpg",
+      "format": 0,
+      "archive_size": 97943,
+      "original_size": 97943
+    },
+    {
+      "file": "image/tachi/hal_t01.jpg",
+      "format": 0,
+      "archive_size": 83549,
+      "original_size": 83549
+    },
+    {
+      "file": "image/tachi/hal_t02.jpg",
+      "format": 0,
+      "archive_size": 94359,
+      "original_size": 94359
+    },
+    {
+      "file": "image/tachi/hal_t03.jpg",
+      "format": 0,
+      "archive_size": 84838,
+      "original_size": 84838
+    },
+    {
+      "file": "image/tachi/hal_t04.jpg",
+      "format": 0,
+      "archive_size": 78625,
+      "original_size": 78625
+    },
+    {
+      "file": "image/tachi/hal_t05.jpg",
+      "format": 0,
+      "archive_size": 94464,
+      "original_size": 94464
+    },
+    {
+      "file": "image/tachi/his_t01.jpg",
+      "format": 0,
+      "archive_size": 64704,
+      "original_size": 64704
+    },
+    {
+      "file": "image/tachi/his_t01b.jpg",
+      "format": 0,
+      "archive_size": 64237,
+      "original_size": 64237
+    },
+    {
+      "file": "image/tachi/his_t01c.jpg",
+      "format": 0,
+      "archive_size": 65329,
+      "original_size": 65329
+    },
+    {
+      "file": "image/tachi/his_t02.jpg",
+      "format": 0,
+      "archive_size": 64717,
+      "original_size": 64717
+    },
+    {
+      "file": "image/tachi/his_t03.jpg",
+      "format": 0,
+      "archive_size": 64801,
+      "original_size": 64801
+    },
+    {
+      "file": "image/tachi/his_t04.jpg",
+      "format": 0,
+      "archive_size": 68450,
+      "original_size": 68450
+    },
+    {
+      "file": "image/tachi/his_t05.jpg",
+      "format": 0,
+      "archive_size": 67704,
+      "original_size": 67704
+    },
+    {
+      "file": "image/tachi/his_t07.jpg",
+      "format": 0,
+      "archive_size": 65944,
+      "original_size": 65944
+    },
+    {
+      "file": "image/tachi/his_t08.jpg",
+      "format": 0,
+      "archive_size": 66167,
+      "original_size": 66167
+    },
+    {
+      "file": "image/tachi/his_t09.jpg",
+      "format": 0,
+      "archive_size": 59489,
+      "original_size": 59489
+    },
+    {
+      "file": "image/tachi/his_t10.jpg",
+      "format": 0,
+      "archive_size": 68635,
+      "original_size": 68635
+    },
+    {
+      "file": "image/tachi/his_t11.jpg",
+      "format": 0,
+      "archive_size": 73124,
+      "original_size": 73124
+    },
+    {
+      "file": "image/tachi/his_t12.jpg",
+      "format": 0,
+      "archive_size": 67910,
+      "original_size": 67910
+    },
+    {
+      "file": "image/tachi/his_t13.jpg",
+      "format": 0,
+      "archive_size": 68114,
+      "original_size": 68114
+    },
+    {
+      "file": "image/tachi/his_t14.jpg",
+      "format": 0,
+      "archive_size": 58451,
+      "original_size": 58451
+    },
+    {
+      "file": "image/tachi/his_t15.jpg",
+      "format": 0,
+      "archive_size": 58801,
+      "original_size": 58801
+    },
+    {
+      "file": "image/tachi/his_t16.jpg",
+      "format": 0,
+      "archive_size": 58002,
+      "original_size": 58002
+    },
+    {
+      "file": "image/tachi/his_t16b.jpg",
+      "format": 0,
+      "archive_size": 58127,
+      "original_size": 58127
+    },
+    {
+      "file": "image/tachi/his_t17.jpg",
+      "format": 0,
+      "archive_size": 64803,
+      "original_size": 64803
+    },
+    {
+      "file": "image/tachi/his_t18.jpg",
+      "format": 0,
+      "archive_size": 64458,
+      "original_size": 64458
+    },
+    {
+      "file": "image/tachi/his_t19.jpg",
+      "format": 0,
+      "archive_size": 64600,
+      "original_size": 64600
+    },
+    {
+      "file": "image/tachi/his_t20.jpg",
+      "format": 0,
+      "archive_size": 67820,
+      "original_size": 67820
+    },
+    {
+      "file": "image/tachi/his_t21.jpg",
+      "format": 0,
+      "archive_size": 66312,
+      "original_size": 66312
+    },
+    {
+      "file": "image/tachi/his_t21b.jpg",
+      "format": 0,
+      "archive_size": 66490,
+      "original_size": 66490
+    },
+    {
+      "file": "image/tachi/his_t22.jpg",
+      "format": 0,
+      "archive_size": 68020,
+      "original_size": 68020
+    },
+    {
+      "file": "image/tachi/his_t23.jpg",
+      "format": 0,
+      "archive_size": 66563,
+      "original_size": 66563
+    },
+    {
+      "file": "image/tachi/his_t24.jpg",
+      "format": 0,
+      "archive_size": 68357,
+      "original_size": 68357
+    },
+    {
+      "file": "image/tachi/his_t25.jpg",
+      "format": 0,
+      "archive_size": 68753,
+      "original_size": 68753
+    },
+    {
+      "file": "image/tachi/his_t26.jpg",
+      "format": 0,
+      "archive_size": 103001,
+      "original_size": 103001
+    },
+    {
+      "file": "image/tachi/his_t28.jpg",
+      "format": 0,
+      "archive_size": 59363,
+      "original_size": 59363
+    },
+    {
+      "file": "image/tachi/his_t29.jpg",
+      "format": 0,
+      "archive_size": 69546,
+      "original_size": 69546
+    },
+    {
+      "file": "image/tachi/kemo_t01.jpg",
+      "format": 0,
+      "archive_size": 86561,
+      "original_size": 86561
+    },
+    {
+      "file": "image/tachi/kemo_t02.jpg",
+      "format": 0,
+      "archive_size": 128645,
+      "original_size": 128645
+    },
+    {
+      "file": "image/tachi/kemo_t03.jpg",
+      "format": 0,
+      "archive_size": 92539,
+      "original_size": 92539
+    },
+    {
+      "file": "image/tachi/kemo_t04.jpg",
+      "format": 0,
+      "archive_size": 123793,
+      "original_size": 123793
+    },
+    {
+      "file": "image/tachi/kemo_t05.jpg",
+      "format": 0,
+      "archive_size": 73217,
+      "original_size": 73217
+    },
+    {
+      "file": "image/tachi/koha_t01a.jpg",
+      "format": 0,
+      "archive_size": 72430,
+      "original_size": 72430
+    },
+    {
+      "file": "image/tachi/koha_t01b.jpg",
+      "format": 0,
+      "archive_size": 51787,
+      "original_size": 51787
+    },
+    {
+      "file": "image/tachi/koha_t01c.jpg",
+      "format": 0,
+      "archive_size": 56054,
+      "original_size": 56054
+    },
+    {
+      "file": "image/tachi/koha_t02.jpg",
+      "format": 0,
+      "archive_size": 72414,
+      "original_size": 72414
+    },
+    {
+      "file": "image/tachi/koha_t02b.jpg",
+      "format": 0,
+      "archive_size": 63606,
+      "original_size": 63606
+    },
+    {
+      "file": "image/tachi/koha_t03.jpg",
+      "format": 0,
+      "archive_size": 94673,
+      "original_size": 94673
+    },
+    {
+      "file": "image/tachi/koha_t03b.jpg",
+      "format": 0,
+      "archive_size": 65043,
+      "original_size": 65043
+    },
+    {
+      "file": "image/tachi/koha_t04.jpg",
+      "format": 0,
+      "archive_size": 80909,
+      "original_size": 80909
+    },
+    {
+      "file": "image/tachi/koha_t04b.jpg",
+      "format": 0,
+      "archive_size": 76763,
+      "original_size": 76763
+    },
+    {
+      "file": "image/tachi/koha_t05.jpg",
+      "format": 0,
+      "archive_size": 75150,
+      "original_size": 75150
+    },
+    {
+      "file": "image/tachi/koha_t05b.jpg",
+      "format": 0,
+      "archive_size": 69137,
+      "original_size": 69137
+    },
+    {
+      "file": "image/tachi/koha_t06.jpg",
+      "format": 0,
+      "archive_size": 89249,
+      "original_size": 89249
+    },
+    {
+      "file": "image/tachi/koha_t07.jpg",
+      "format": 0,
+      "archive_size": 79440,
+      "original_size": 79440
+    },
+    {
+      "file": "image/tachi/koha_t08.jpg",
+      "format": 0,
+      "archive_size": 64875,
+      "original_size": 64875
+    },
+    {
+      "file": "image/tachi/koha_t09.jpg",
+      "format": 0,
+      "archive_size": 72242,
+      "original_size": 72242
+    },
+    {
+      "file": "image/tachi/koha_t09b.jpg",
+      "format": 0,
+      "archive_size": 64887,
+      "original_size": 64887
+    },
+    {
+      "file": "image/tachi/koha_t10.jpg",
+      "format": 0,
+      "archive_size": 66710,
+      "original_size": 66710
+    },
+    {
+      "file": "image/tachi/koha_t11.jpg",
+      "format": 0,
+      "archive_size": 66725,
+      "original_size": 66725
+    },
+    {
+      "file": "image/tachi/koha_t12.jpg",
+      "format": 0,
+      "archive_size": 63974,
+      "original_size": 63974
+    },
+    {
+      "file": "image/tachi/koha_t13.jpg",
+      "format": 0,
+      "archive_size": 69864,
+      "original_size": 69864
+    },
+    {
+      "file": "image/tachi/koha_t14.jpg",
+      "format": 0,
+      "archive_size": 69995,
+      "original_size": 69995
+    },
+    {
+      "file": "image/tachi/koha_t15.jpg",
+      "format": 0,
+      "archive_size": 69630,
+      "original_size": 69630
+    },
+    {
+      "file": "image/tachi/koha_t16.jpg",
+      "format": 0,
+      "archive_size": 66453,
+      "original_size": 66453
+    },
+    {
+      "file": "image/tachi/koha_t17.jpg",
+      "format": 0,
+      "archive_size": 66462,
+      "original_size": 66462
+    },
+    {
+      "file": "image/tachi/koha_t17b.jpg",
+      "format": 0,
+      "archive_size": 65517,
+      "original_size": 65517
+    },
+    {
+      "file": "image/tachi/koha_t18.jpg",
+      "format": 0,
+      "archive_size": 72293,
+      "original_size": 72293
+    },
+    {
+      "file": "image/tachi/koha_t19.jpg",
+      "format": 0,
+      "archive_size": 65473,
+      "original_size": 65473
+    },
+    {
+      "file": "image/tachi/man_t01.jpg",
+      "format": 0,
+      "archive_size": 93152,
+      "original_size": 93152
+    },
+    {
+      "file": "image/tachi/man_t03.jpg",
+      "format": 0,
+      "archive_size": 101503,
+      "original_size": 101503
+    },
+    {
+      "file": "image/tachi/nero_t01a.jpg",
+      "format": 0,
+      "archive_size": 80107,
+      "original_size": 80107
+    },
+    {
+      "file": "image/tachi/nero_t01b.jpg",
+      "format": 0,
+      "archive_size": 80316,
+      "original_size": 80316
+    },
+    {
+      "file": "image/tachi/nero_t02a.jpg",
+      "format": 0,
+      "archive_size": 75681,
+      "original_size": 75681
+    },
+    {
+      "file": "image/tachi/nero_t02b.jpg",
+      "format": 0,
+      "archive_size": 72986,
+      "original_size": 72986
+    },
+    {
+      "file": "image/tachi/nero_t02c.jpg",
+      "format": 0,
+      "archive_size": 76008,
+      "original_size": 76008
+    },
+    {
+      "file": "image/tachi/nero_t02d.jpg",
+      "format": 0,
+      "archive_size": 72991,
+      "original_size": 72991
+    },
+    {
+      "file": "image/tachi/nero_t02e.jpg",
+      "format": 0,
+      "archive_size": 73130,
+      "original_size": 73130
+    },
+    {
+      "file": "image/tachi/nero_t02f.jpg",
+      "format": 0,
+      "archive_size": 90884,
+      "original_size": 90884
+    },
+    {
+      "file": "image/tachi/nero_t03.jpg",
+      "format": 0,
+      "archive_size": 75823,
+      "original_size": 75823
+    },
+    {
+      "file": "image/tachi/nero_t04.jpg",
+      "format": 0,
+      "archive_size": 96673,
+      "original_size": 96673
+    },
+    {
+      "file": "image/tachi/nero_t04b.jpg",
+      "format": 0,
+      "archive_size": 90722,
+      "original_size": 90722
+    },
+    {
+      "file": "image/tachi/osiete.jpg",
+      "format": 0,
+      "archive_size": 204553,
+      "original_size": 204553
+    },
+    {
+      "file": "image/tachi/roa_t01a.jpg",
+      "format": 0,
+      "archive_size": 94953,
+      "original_size": 94953
+    },
+    {
+      "file": "image/tachi/roa_t02a.jpg",
+      "format": 0,
+      "archive_size": 90248,
+      "original_size": 90248
+    },
+    {
+      "file": "image/tachi/roa_t03a.jpg",
+      "format": 0,
+      "archive_size": 103841,
+      "original_size": 103841
+    },
+    {
+      "file": "image/tachi/roa_t03c.jpg",
+      "format": 0,
+      "archive_size": 109861,
+      "original_size": 109861
+    },
+    {
+      "file": "image/tachi/roa_t04a.jpg",
+      "format": 0,
+      "archive_size": 87239,
+      "original_size": 87239
+    },
+    {
+      "file": "image/tachi/roa_t04c.jpg",
+      "format": 0,
+      "archive_size": 86999,
+      "original_size": 86999
+    },
+    {
+      "file": "image/tachi/roa_t05a.jpg",
+      "format": 0,
+      "archive_size": 82620,
+      "original_size": 82620
+    },
+    {
+      "file": "image/tachi/roa_t05c.jpg",
+      "format": 0,
+      "archive_size": 74480,
+      "original_size": 74480
+    },
+    {
+      "file": "image/tachi/roa_t07a.jpg",
+      "format": 0,
+      "archive_size": 94335,
+      "original_size": 94335
+    },
+    {
+      "file": "image/tachi/roa_t07b.jpg",
+      "format": 0,
+      "archive_size": 85898,
+      "original_size": 85898
+    },
+    {
+      "file": "image/tachi/roa_t07c.jpg",
+      "format": 0,
+      "archive_size": 74480,
+      "original_size": 74480
+    },
+    {
+      "file": "image/tachi/siki_t01.jpg",
+      "format": 0,
+      "archive_size": 68733,
+      "original_size": 68733
+    },
+    {
+      "file": "image/tachi/stk_t01.jpg",
+      "format": 0,
+      "archive_size": 83680,
+      "original_size": 83680
+    },
+    {
+      "file": "image/tachi/stk_t02.jpg",
+      "format": 0,
+      "archive_size": 87380,
+      "original_size": 87380
+    },
+    {
+      "file": "image/tachi/stk_t03.jpg",
+      "format": 0,
+      "archive_size": 77821,
+      "original_size": 77821
+    },
+    {
+      "file": "image/tachi/stk_t04.jpg",
+      "format": 0,
+      "archive_size": 87027,
+      "original_size": 87027
+    },
+    {
+      "file": "image/tachi/stk_t06.jpg",
+      "format": 0,
+      "archive_size": 90858,
+      "original_size": 90858
+    },
+    {
+      "file": "image/tachi/stk_t07.jpg",
+      "format": 0,
+      "archive_size": 81327,
+      "original_size": 81327
+    },
+    {
+      "file": "image/tachi/stk_t08.jpg",
+      "format": 0,
+      "archive_size": 85026,
+      "original_size": 85026
+    },
+    {
+      "file": "image/tachi/stk_t09.jpg",
+      "format": 0,
+      "archive_size": 84947,
+      "original_size": 84947
+    },
+    {
+      "file": "image/tachi/stk_t10.jpg",
+      "format": 0,
+      "archive_size": 84479,
+      "original_size": 84479
+    },
+    {
+      "file": "image/tachi/stk_t11.jpg",
+      "format": 0,
+      "archive_size": 89119,
+      "original_size": 89119
+    },
+    {
+      "file": "image/tachi/stk_t12.jpg",
+      "format": 0,
+      "archive_size": 102856,
+      "original_size": 102856
+    },
+    {
+      "file": "image/tachi/stk_t13.jpg",
+      "format": 0,
+      "archive_size": 83495,
+      "original_size": 83495
+    },
+    {
+      "file": "image/title/title1.jpg",
+      "format": 0,
+      "archive_size": 149533,
+      "original_size": 149533
+    },
+    {
+      "file": "image/title/title2.jpg",
+      "format": 0,
+      "archive_size": 145868,
+      "original_size": 145868
+    },
+    {
+      "file": "image/title/titlebtn1.jpg",
+      "format": 0,
+      "archive_size": 29717,
+      "original_size": 29717
+    },
+    {
+      "file": "image/title/titlebtn2.jpg",
+      "format": 0,
+      "archive_size": 27181,
+      "original_size": 27181
+    },
+    {
+      "file": "image/word/day_01.jpg",
+      "format": 0,
+      "archive_size": 11352,
+      "original_size": 11352
+    },
+    {
+      "file": "image/word/day_02.jpg",
+      "format": 0,
+      "archive_size": 11646,
+      "original_size": 11646
+    },
+    {
+      "file": "image/word/day_03.jpg",
+      "format": 0,
+      "archive_size": 11809,
+      "original_size": 11809
+    },
+    {
+      "file": "image/word/day_04.jpg",
+      "format": 0,
+      "archive_size": 11525,
+      "original_size": 11525
+    },
+    {
+      "file": "image/word/day_05.jpg",
+      "format": 0,
+      "archive_size": 11492,
+      "original_size": 11492
+    },
+    {
+      "file": "image/word/day_06.jpg",
+      "format": 0,
+      "archive_size": 11475,
+      "original_size": 11475
+    },
+    {
+      "file": "image/word/day_07.jpg",
+      "format": 0,
+      "archive_size": 11581,
+      "original_size": 11581
+    },
+    {
+      "file": "image/word/day_08.jpg",
+      "format": 0,
+      "archive_size": 11839,
+      "original_size": 11839
+    },
+    {
+      "file": "image/word/day_09.jpg",
+      "format": 0,
+      "archive_size": 11557,
+      "original_size": 11557
+    },
+    {
+      "file": "image/word/day_10.jpg",
+      "format": 0,
+      "archive_size": 12631,
+      "original_size": 12631
+    },
+    {
+      "file": "image/word/day_11.jpg",
+      "format": 0,
+      "archive_size": 12416,
+      "original_size": 12416
+    },
+    {
+      "file": "image/word/day_12.jpg",
+      "format": 0,
+      "archive_size": 12701,
+      "original_size": 12701
+    },
+    {
+      "file": "image/word/day_13.jpg",
+      "format": 0,
+      "archive_size": 17026,
+      "original_size": 17026
+    },
+    {
+      "file": "image/word/ed_01.jpg",
+      "format": 0,
+      "archive_size": 20356,
+      "original_size": 20356
+    },
+    {
+      "file": "image/word/ed_02.jpg",
+      "format": 0,
+      "archive_size": 23986,
+      "original_size": 23986
+    },
+    {
+      "file": "image/word/ed_03.jpg",
+      "format": 0,
+      "archive_size": 20188,
+      "original_size": 20188
+    },
+    {
+      "file": "image/word/ed_04.jpg",
+      "format": 0,
+      "archive_size": 22396,
+      "original_size": 22396
+    },
+    {
+      "file": "image/word/ed_05.jpg",
+      "format": 0,
+      "archive_size": 17163,
+      "original_size": 17163
+    },
+    {
+      "file": "image/word/ed_06.jpg",
+      "format": 0,
+      "archive_size": 19281,
+      "original_size": 19281
+    },
+    {
+      "file": "image/word/ed_07.jpg",
+      "format": 0,
+      "archive_size": 19977,
+      "original_size": 19977
+    },
+    {
+      "file": "image/word/ed_08.jpg",
+      "format": 0,
+      "archive_size": 24207,
+      "original_size": 24207
+    },
+    {
+      "file": "image/word/ed_09.jpg",
+      "format": 0,
+      "archive_size": 20841,
+      "original_size": 20841
+    },
+    {
+      "file": "image/word/ed_10.jpg",
+      "format": 0,
+      "archive_size": 28356,
+      "original_size": 28356
+    },
+    {
+      "file": "image/word/ed_11.jpg",
+      "format": 0,
+      "archive_size": 30778,
+      "original_size": 30778
+    },
+    {
+      "file": "image/word/ed_12.jpg",
+      "format": 0,
+      "archive_size": 27976,
+      "original_size": 27976
+    },
+    {
+      "file": "image/word/ed_13.jpg",
+      "format": 0,
+      "archive_size": 24099,
+      "original_size": 24099
+    },
+    {
+      "file": "image/word/ed_14.jpg",
+      "format": 0,
+      "archive_size": 19036,
+      "original_size": 19036
+    },
+    {
+      "file": "image/word/ed_15.jpg",
+      "format": 0,
+      "archive_size": 18889,
+      "original_size": 18889
+    },
+    {
+      "file": "image/word/ed_16.jpg",
+      "format": 0,
+      "archive_size": 18392,
+      "original_size": 18392
+    },
+    {
+      "file": "image/word/ed_17.jpg",
+      "format": 0,
+      "archive_size": 12045,
+      "original_size": 12045
+    },
+    {
+      "file": "image/word/end.jpg",
+      "format": 0,
+      "archive_size": 7428,
+      "original_size": 7428
+    },
+    {
+      "file": "image/word/epi.jpg",
+      "format": 0,
+      "archive_size": 5700,
+      "original_size": 5700
+    },
+    {
+      "file": "image/word/fin.jpg",
+      "format": 0,
+      "archive_size": 7029,
+      "original_size": 7029
+    },
+    {
+      "file": "image/word/paki_03a.jpg",
+      "format": 0,
+      "archive_size": 29889,
+      "original_size": 29889
+    },
+    {
+      "file": "image/word/paki_03b.jpg",
+      "format": 0,
+      "archive_size": 28957,
+      "original_size": 28957
+    },
+    {
+      "file": "image/word/paki_04a.jpg",
+      "format": 0,
+      "archive_size": 28985,
+      "original_size": 28985
+    },
+    {
+      "file": "image/word/paki_05a.jpg",
+      "format": 0,
+      "archive_size": 25684,
+      "original_size": 25684
+    },
+    {
+      "file": "image/word/paki_06a.jpg",
+      "format": 0,
+      "archive_size": 25533,
+      "original_size": 25533
+    },
+    {
+      "file": "image/word/paki_07a.jpg",
+      "format": 0,
+      "archive_size": 34293,
+      "original_size": 34293
+    },
+    {
+      "file": "image/word/paki_08a.jpg",
+      "format": 0,
+      "archive_size": 31502,
+      "original_size": 31502
+    },
+    {
+      "file": "image/word/paki_09a.jpg",
+      "format": 0,
+      "archive_size": 31353,
+      "original_size": 31353
+    },
+    {
+      "file": "image/word/paki_10a.jpg",
+      "format": 0,
+      "archive_size": 30732,
+      "original_size": 30732
+    },
+    {
+      "file": "image/word/paki_11a.jpg",
+      "format": 0,
+      "archive_size": 29535,
+      "original_size": 29535
+    },
+    {
+      "file": "image/word/paki_12a.jpg",
+      "format": 0,
+      "archive_size": 33102,
+      "original_size": 33102
+    },
+    {
+      "file": "image/word/paki_13a.jpg",
+      "format": 0,
+      "archive_size": 31770,
+      "original_size": 31770
+    },
+    {
+      "file": "image/word/paki_13b.jpg",
+      "format": 0,
+      "archive_size": 31158,
+      "original_size": 31158
+    },
+    {
+      "file": "image/word/park_01a.jpg",
+      "format": 0,
+      "archive_size": 27674,
+      "original_size": 27674
+    },
+    {
+      "file": "image/word/park_02a.jpg",
+      "format": 0,
+      "archive_size": 28874,
+      "original_size": 28874
+    },
+    {
+      "file": "image/word/park_03a.jpg",
+      "format": 0,
+      "archive_size": 25038,
+      "original_size": 25038
+    },
+    {
+      "file": "image/word/park_04a.jpg",
+      "format": 0,
+      "archive_size": 24753,
+      "original_size": 24753
+    },
+    {
+      "file": "image/word/park_05a.jpg",
+      "format": 0,
+      "archive_size": 27646,
+      "original_size": 27646
+    },
+    {
+      "file": "image/word/park_06a.jpg",
+      "format": 0,
+      "archive_size": 31822,
+      "original_size": 31822
+    },
+    {
+      "file": "image/word/park_07a.jpg",
+      "format": 0,
+      "archive_size": 31466,
+      "original_size": 31466
+    },
+    {
+      "file": "image/word/park_08a.jpg",
+      "format": 0,
+      "archive_size": 9909,
+      "original_size": 9909
+    },
+    {
+      "file": "image/word/park_09a.jpg",
+      "format": 0,
+      "archive_size": 31043,
+      "original_size": 31043
+    },
+    {
+      "file": "image/word/park_10a.jpg",
+      "format": 0,
+      "archive_size": 32087,
+      "original_size": 32087
+    },
+    {
+      "file": "image/word/park_11a.jpg",
+      "format": 0,
+      "archive_size": 24072,
+      "original_size": 24072
+    },
+    {
+      "file": "image/word/park_11b.jpg",
+      "format": 0,
+      "archive_size": 25154,
+      "original_size": 25154
+    },
+    {
+      "file": "image/word/park_12a.jpg",
+      "format": 0,
+      "archive_size": 25715,
+      "original_size": 25715
+    },
+    {
+      "file": "image/word/park_13a.jpg",
+      "format": 0,
+      "archive_size": 19481,
+      "original_size": 19481
+    },
+    {
+      "file": "image/word/park_13b.jpg",
+      "format": 0,
+      "archive_size": 27455,
+      "original_size": 27455
+    },
+    {
+      "file": "image/word/pcel_05a.jpg",
+      "format": 0,
+      "archive_size": 28571,
+      "original_size": 28571
+    },
+    {
+      "file": "image/word/pcel_06a.jpg",
+      "format": 0,
+      "archive_size": 28400,
+      "original_size": 28400
+    },
+    {
+      "file": "image/word/pcel_07a.jpg",
+      "format": 0,
+      "archive_size": 27934,
+      "original_size": 27934
+    },
+    {
+      "file": "image/word/pcel_08a.jpg",
+      "format": 0,
+      "archive_size": 11438,
+      "original_size": 11438
+    },
+    {
+      "file": "image/word/pcel_09a.jpg",
+      "format": 0,
+      "archive_size": 24174,
+      "original_size": 24174
+    },
+    {
+      "file": "image/word/pcel_09b.jpg",
+      "format": 0,
+      "archive_size": 27928,
+      "original_size": 27928
+    },
+    {
+      "file": "image/word/pcel_10a.jpg",
+      "format": 0,
+      "archive_size": 33912,
+      "original_size": 33912
+    },
+    {
+      "file": "image/word/pcel_11a.jpg",
+      "format": 0,
+      "archive_size": 35618,
+      "original_size": 35618
+    },
+    {
+      "file": "image/word/pcel_11b.jpg",
+      "format": 0,
+      "archive_size": 26901,
+      "original_size": 26901
+    },
+    {
+      "file": "image/word/pcel_12a.jpg",
+      "format": 0,
+      "archive_size": 30439,
+      "original_size": 30439
+    },
+    {
+      "file": "image/word/pcel_13a.jpg",
+      "format": 0,
+      "archive_size": 25163,
+      "original_size": 25163
+    },
+    {
+      "file": "image/word/pcel_13b.jpg",
+      "format": 0,
+      "archive_size": 19971,
+      "original_size": 19971
+    },
+    {
+      "file": "image/word/phis_04a.jpg",
+      "format": 0,
+      "archive_size": 27205,
+      "original_size": 27205
+    },
+    {
+      "file": "image/word/phis_05a.jpg",
+      "format": 0,
+      "archive_size": 28660,
+      "original_size": 28660
+    },
+    {
+      "file": "image/word/phis_06a.jpg",
+      "format": 0,
+      "archive_size": 30150,
+      "original_size": 30150
+    },
+    {
+      "file": "image/word/phis_07a.jpg",
+      "format": 0,
+      "archive_size": 32348,
+      "original_size": 32348
+    },
+    {
+      "file": "image/word/phis_07b.jpg",
+      "format": 0,
+      "archive_size": 27149,
+      "original_size": 27149
+    },
+    {
+      "file": "image/word/phis_08a.jpg",
+      "format": 0,
+      "archive_size": 12478,
+      "original_size": 12478
+    },
+    {
+      "file": "image/word/phis_09a.jpg",
+      "format": 0,
+      "archive_size": 29207,
+      "original_size": 29207
+    },
+    {
+      "file": "image/word/phis_10a.jpg",
+      "format": 0,
+      "archive_size": 31531,
+      "original_size": 31531
+    },
+    {
+      "file": "image/word/phis_11a.jpg",
+      "format": 0,
+      "archive_size": 31113,
+      "original_size": 31113
+    },
+    {
+      "file": "image/word/phis_12a.jpg",
+      "format": 0,
+      "archive_size": 28445,
+      "original_size": 28445
+    },
+    {
+      "file": "image/word/phis_13a.jpg",
+      "format": 0,
+      "archive_size": 33261,
+      "original_size": 33261
+    },
+    {
+      "file": "image/word/phis_14a.jpg",
+      "format": 0,
+      "archive_size": 25178,
+      "original_size": 25178
+    },
+    {
+      "file": "image/word/phis_14b.jpg",
+      "format": 0,
+      "archive_size": 25304,
+      "original_size": 25304
+    },
+    {
+      "file": "image/word/pkoha_05a.jpg",
+      "format": 0,
+      "archive_size": 26242,
+      "original_size": 26242
+    },
+    {
+      "file": "image/word/pkoha_06a.jpg",
+      "format": 0,
+      "archive_size": 26980,
+      "original_size": 26980
+    },
+    {
+      "file": "image/word/pkoha_06b.jpg",
+      "format": 0,
+      "archive_size": 34637,
+      "original_size": 34637
+    },
+    {
+      "file": "image/word/pkoha_07a.jpg",
+      "format": 0,
+      "archive_size": 34343,
+      "original_size": 34343
+    },
+    {
+      "file": "image/word/pkoha_08a.jpg",
+      "format": 0,
+      "archive_size": 35825,
+      "original_size": 35825
+    },
+    {
+      "file": "image/word/pkoha_09a.jpg",
+      "format": 0,
+      "archive_size": 25866,
+      "original_size": 25866
+    },
+    {
+      "file": "image/word/pkoha_10a.jpg",
+      "format": 0,
+      "archive_size": 28022,
+      "original_size": 28022
+    },
+    {
+      "file": "image/word/pkoha_11a.jpg",
+      "format": 0,
+      "archive_size": 23395,
+      "original_size": 23395
+    },
+    {
+      "file": "image/word/pkoha_12a.jpg",
+      "format": 0,
+      "archive_size": 24902,
+      "original_size": 24902
+    },
+    {
+      "file": "image/word/pro.jpg",
+      "format": 0,
+      "archive_size": 5735,
+      "original_size": 5735
+    },
+    {
+      "file": "image/word/sinomoon.jpg",
+      "format": 0,
+      "archive_size": 30380,
+      "original_size": 30380
+    },
+    {
+      "file": "image/word/type_moon.jpg",
+      "format": 0,
+      "archive_size": 11103,
+      "original_size": 11103
+    },
+    {
+      "file": "wave/se_01.wav",
+      "format": 0,
+      "archive_size": 176216,
+      "original_size": 176216
+    },
+    {
+      "file": "wave/se_02.wav",
+      "format": 0,
+      "archive_size": 5389452,
+      "original_size": 5389452
+    },
+    {
+      "file": "wave/se_03.wav",
+      "format": 0,
+      "archive_size": 2328888,
+      "original_size": 2328888
+    },
+    {
+      "file": "wave/se_04.wav",
+      "format": 0,
+      "archive_size": 147962,
+      "original_size": 147962
+    },
+    {
+      "file": "wave/se_05.wav",
+      "format": 0,
+      "archive_size": 67676,
+      "original_size": 67676
+    },
+    {
+      "file": "wave/se_06.wav",
+      "format": 0,
+      "archive_size": 63420,
+      "original_size": 63420
+    },
+    {
+      "file": "wave/se_07.wav",
+      "format": 0,
+      "archive_size": 271284,
+      "original_size": 271284
+    },
+    {
+      "file": "wave/se_08.wav",
+      "format": 0,
+      "archive_size": 214692,
+      "original_size": 214692
+    },
+    {
+      "file": "wave/se_09.wav",
+      "format": 0,
+      "archive_size": 268390,
+      "original_size": 268390
+    },
+    {
+      "file": "wave/se_09_2.wav",
+      "format": 0,
+      "archive_size": 282580,
+      "original_size": 282580
+    },
+    {
+      "file": "wave/se_10.wav",
+      "format": 0,
+      "archive_size": 98244,
+      "original_size": 98244
+    },
+    {
+      "file": "wave/se_11.wav",
+      "format": 0,
+      "archive_size": 5292068,
+      "original_size": 5292068
+    },
+    {
+      "file": "wave/se_12.wav",
+      "format": 0,
+      "archive_size": 113952,
+      "original_size": 113952
+    },
+    {
+      "file": "wave/se_13.wav",
+      "format": 0,
+      "archive_size": 99040,
+      "original_size": 99040
+    },
+    {
+      "file": "wave/se_14.wav",
+      "format": 0,
+      "archive_size": 228032,
+      "original_size": 228032
+    },
+    {
+      "file": "wave/se_15.wav",
+      "format": 0,
+      "archive_size": 153508,
+      "original_size": 153508
+    }
+  ],
+  "hd_arc_nsa_members": [
+    {
+      "file": "hd/image/event/aki_e01.png",
+      "format": 0,
+      "archive_size": 4761190,
+      "original_size": 4761190
+    },
+    {
+      "file": "hd/image/event/aki_e01b.png",
+      "format": 0,
+      "archive_size": 4750097,
+      "original_size": 4750097
+    },
+    {
+      "file": "hd/image/event/aki_e02.png",
+      "format": 0,
+      "archive_size": 5291298,
+      "original_size": 5291298
+    },
+    {
+      "file": "hd/image/event/aki_e03.png",
+      "format": 0,
+      "archive_size": 5965125,
+      "original_size": 5965125
+    },
+    {
+      "file": "hd/image/event/aki_e04.png",
+      "format": 0,
+      "archive_size": 5002057,
+      "original_size": 5002057
+    },
+    {
+      "file": "hd/image/event/aki_e04b.png",
+      "format": 0,
+      "archive_size": 4890391,
+      "original_size": 4890391
+    },
+    {
+      "file": "hd/image/event/aki_e05a.png",
+      "format": 0,
+      "archive_size": 5845426,
+      "original_size": 5845426
+    },
+    {
+      "file": "hd/image/event/aki_e05b.png",
+      "format": 0,
+      "archive_size": 5853936,
+      "original_size": 5853936
+    },
+    {
+      "file": "hd/image/event/aki_e06.png",
+      "format": 0,
+      "archive_size": 6409094,
+      "original_size": 6409094
+    },
+    {
+      "file": "hd/image/event/aki_e07a.png",
+      "format": 0,
+      "archive_size": 5807453,
+      "original_size": 5807453
+    },
+    {
+      "file": "hd/image/event/aki_e07b.png",
+      "format": 0,
+      "archive_size": 5754037,
+      "original_size": 5754037
+    },
+    {
+      "file": "hd/image/event/aki_e08.png",
+      "format": 0,
+      "archive_size": 5636617,
+      "original_size": 5636617
+    },
+    {
+      "file": "hd/image/event/aki_e09.png",
+      "format": 0,
+      "archive_size": 5390908,
+      "original_size": 5390908
+    },
+    {
+      "file": "hd/image/event/aki_f01.png",
+      "format": 0,
+      "archive_size": 6785966,
+      "original_size": 6785966
+    },
+    {
+      "file": "hd/image/event/aki_f02.png",
+      "format": 0,
+      "archive_size": 5809797,
+      "original_size": 5809797
+    },
+    {
+      "file": "hd/image/event/aki_h01.png",
+      "format": 0,
+      "archive_size": 5711532,
+      "original_size": 5711532
+    },
+    {
+      "file": "hd/image/event/aki_h02.png",
+      "format": 0,
+      "archive_size": 5427712,
+      "original_size": 5427712
+    },
+    {
+      "file": "hd/image/event/aki_h03.png",
+      "format": 0,
+      "archive_size": 5242582,
+      "original_size": 5242582
+    },
+    {
+      "file": "hd/image/event/aki_h04.png",
+      "format": 0,
+      "archive_size": 5487766,
+      "original_size": 5487766
+    },
+    {
+      "file": "hd/image/event/aki_h05.png",
+      "format": 0,
+      "archive_size": 5737561,
+      "original_size": 5737561
+    },
+    {
+      "file": "hd/image/event/aki_h06.png",
+      "format": 0,
+      "archive_size": 5527313,
+      "original_size": 5527313
+    },
+    {
+      "file": "hd/image/event/aki_h07.png",
+      "format": 0,
+      "archive_size": 5316077,
+      "original_size": 5316077
+    },
+    {
+      "file": "hd/image/event/aki_h08.png",
+      "format": 0,
+      "archive_size": 5724696,
+      "original_size": 5724696
+    },
+    {
+      "file": "hd/image/event/aki_h09.png",
+      "format": 0,
+      "archive_size": 4798906,
+      "original_size": 4798906
+    },
+    {
+      "file": "hd/image/event/aki_h10.png",
+      "format": 0,
+      "archive_size": 5457921,
+      "original_size": 5457921
+    },
+    {
+      "file": "hd/image/event/aki_h11.png",
+      "format": 0,
+      "archive_size": 5291939,
+      "original_size": 5291939
+    },
+    {
+      "file": "hd/image/event/aki_h12.png",
+      "format": 0,
+      "archive_size": 5937908,
+      "original_size": 5937908
+    },
+    {
+      "file": "hd/image/event/aki_h13.png",
+      "format": 0,
+      "archive_size": 5434421,
+      "original_size": 5434421
+    },
+    {
+      "file": "hd/image/event/aki_h14.png",
+      "format": 0,
+      "archive_size": 5046524,
+      "original_size": 5046524
+    },
+    {
+      "file": "hd/image/event/aki_h15.png",
+      "format": 0,
+      "archive_size": 5647936,
+      "original_size": 5647936
+    },
+    {
+      "file": "hd/image/event/ao_01.png",
+      "format": 0,
+      "archive_size": 5414671,
+      "original_size": 5414671
+    },
+    {
+      "file": "hd/image/event/ao_02.png",
+      "format": 0,
+      "archive_size": 4962710,
+      "original_size": 4962710
+    },
+    {
+      "file": "hd/image/event/ark_e01.png",
+      "format": 0,
+      "archive_size": 5989417,
+      "original_size": 5989417
+    },
+    {
+      "file": "hd/image/event/ark_e02.png",
+      "format": 0,
+      "archive_size": 5446726,
+      "original_size": 5446726
+    },
+    {
+      "file": "hd/image/event/ark_e03.png",
+      "format": 0,
+      "archive_size": 6854081,
+      "original_size": 6854081
+    },
+    {
+      "file": "hd/image/event/ark_e04.png",
+      "format": 0,
+      "archive_size": 4824213,
+      "original_size": 4824213
+    },
+    {
+      "file": "hd/image/event/ark_e04b.png",
+      "format": 0,
+      "archive_size": 5399808,
+      "original_size": 5399808
+    },
+    {
+      "file": "hd/image/event/ark_e05a.png",
+      "format": 0,
+      "archive_size": 5767587,
+      "original_size": 5767587
+    },
+    {
+      "file": "hd/image/event/ark_e05b.png",
+      "format": 0,
+      "archive_size": 5771720,
+      "original_size": 5771720
+    },
+    {
+      "file": "hd/image/event/ark_e06a.png",
+      "format": 0,
+      "archive_size": 5780054,
+      "original_size": 5780054
+    },
+    {
+      "file": "hd/image/event/ark_e06b.png",
+      "format": 0,
+      "archive_size": 5637473,
+      "original_size": 5637473
+    },
+    {
+      "file": "hd/image/event/ark_e07.png",
+      "format": 0,
+      "archive_size": 5733949,
+      "original_size": 5733949
+    },
+    {
+      "file": "hd/image/event/ark_e08.png",
+      "format": 0,
+      "archive_size": 5938302,
+      "original_size": 5938302
+    },
+    {
+      "file": "hd/image/event/ark_e09.png",
+      "format": 0,
+      "archive_size": 5039704,
+      "original_size": 5039704
+    },
+    {
+      "file": "hd/image/event/ark_e10.png",
+      "format": 0,
+      "archive_size": 5712827,
+      "original_size": 5712827
+    },
+    {
+      "file": "hd/image/event/ark_f01.png",
+      "format": 0,
+      "archive_size": 4747198,
+      "original_size": 4747198
+    },
+    {
+      "file": "hd/image/event/ark_f02.png",
+      "format": 0,
+      "archive_size": 4742831,
+      "original_size": 4742831
+    },
+    {
+      "file": "hd/image/event/ark_f03.png",
+      "format": 0,
+      "archive_size": 5385844,
+      "original_size": 5385844
+    },
+    {
+      "file": "hd/image/event/ark_h01.png",
+      "format": 0,
+      "archive_size": 5323698,
+      "original_size": 5323698
+    },
+    {
+      "file": "hd/image/event/ark_h02.png",
+      "format": 0,
+      "archive_size": 5633250,
+      "original_size": 5633250
+    },
+    {
+      "file": "hd/image/event/ark_h03.png",
+      "format": 0,
+      "archive_size": 5727807,
+      "original_size": 5727807
+    },
+    {
+      "file": "hd/image/event/ark_h04.png",
+      "format": 0,
+      "archive_size": 5630767,
+      "original_size": 5630767
+    },
+    {
+      "file": "hd/image/event/ark_h05.png",
+      "format": 0,
+      "archive_size": 5547582,
+      "original_size": 5547582
+    },
+    {
+      "file": "hd/image/event/ark_h06.png",
+      "format": 0,
+      "archive_size": 5895716,
+      "original_size": 5895716
+    },
+    {
+      "file": "hd/image/event/ark_h07.png",
+      "format": 0,
+      "archive_size": 5515814,
+      "original_size": 5515814
+    },
+    {
+      "file": "hd/image/event/ark_h08.png",
+      "format": 0,
+      "archive_size": 5639337,
+      "original_size": 5639337
+    },
+    {
+      "file": "hd/image/event/ark_h09.png",
+      "format": 0,
+      "archive_size": 5279846,
+      "original_size": 5279846
+    },
+    {
+      "file": "hd/image/event/ark_h10.png",
+      "format": 0,
+      "archive_size": 5324019,
+      "original_size": 5324019
+    },
+    {
+      "file": "hd/image/event/ark_h10b.png",
+      "format": 0,
+      "archive_size": 5483882,
+      "original_size": 5483882
+    },
+    {
+      "file": "hd/image/event/ark_h11.png",
+      "format": 0,
+      "archive_size": 5776991,
+      "original_size": 5776991
+    },
+    {
+      "file": "hd/image/event/ark_h12.png",
+      "format": 0,
+      "archive_size": 5666749,
+      "original_size": 5666749
+    },
+    {
+      "file": "hd/image/event/ark_h13.png",
+      "format": 0,
+      "archive_size": 5508939,
+      "original_size": 5508939
+    },
+    {
+      "file": "hd/image/event/cel_e01.png",
+      "format": 0,
+      "archive_size": 7025196,
+      "original_size": 7025196
+    },
+    {
+      "file": "hd/image/event/cel_e02a.png",
+      "format": 0,
+      "archive_size": 5274626,
+      "original_size": 5274626
+    },
+    {
+      "file": "hd/image/event/cel_e02b.png",
+      "format": 0,
+      "archive_size": 5283380,
+      "original_size": 5283380
+    },
+    {
+      "file": "hd/image/event/cel_e03a.png",
+      "format": 0,
+      "archive_size": 4815731,
+      "original_size": 4815731
+    },
+    {
+      "file": "hd/image/event/cel_e03b.png",
+      "format": 0,
+      "archive_size": 4983090,
+      "original_size": 4983090
+    },
+    {
+      "file": "hd/image/event/cel_e04.png",
+      "format": 0,
+      "archive_size": 5709260,
+      "original_size": 5709260
+    },
+    {
+      "file": "hd/image/event/cel_e05a.png",
+      "format": 0,
+      "archive_size": 5458805,
+      "original_size": 5458805
+    },
+    {
+      "file": "hd/image/event/cel_e05b.png",
+      "format": 0,
+      "archive_size": 5133040,
+      "original_size": 5133040
+    },
+    {
+      "file": "hd/image/event/cel_e06a.png",
+      "format": 0,
+      "archive_size": 4725169,
+      "original_size": 4725169
+    },
+    {
+      "file": "hd/image/event/cel_e06b.png",
+      "format": 0,
+      "archive_size": 5043570,
+      "original_size": 5043570
+    },
+    {
+      "file": "hd/image/event/cel_e07a.png",
+      "format": 0,
+      "archive_size": 5658881,
+      "original_size": 5658881
+    },
+    {
+      "file": "hd/image/event/cel_e07b.png",
+      "format": 0,
+      "archive_size": 5653040,
+      "original_size": 5653040
+    },
+    {
+      "file": "hd/image/event/cel_e07c.png",
+      "format": 0,
+      "archive_size": 5649930,
+      "original_size": 5649930
+    },
+    {
+      "file": "hd/image/event/cel_e08.png",
+      "format": 0,
+      "archive_size": 5484631,
+      "original_size": 5484631
+    },
+    {
+      "file": "hd/image/event/cel_e09.png",
+      "format": 0,
+      "archive_size": 5677920,
+      "original_size": 5677920
+    },
+    {
+      "file": "hd/image/event/cel_f01.png",
+      "format": 0,
+      "archive_size": 5648236,
+      "original_size": 5648236
+    },
+    {
+      "file": "hd/image/event/cel_f01b.png",
+      "format": 0,
+      "archive_size": 4594939,
+      "original_size": 4594939
+    },
+    {
+      "file": "hd/image/event/cel_f02.png",
+      "format": 0,
+      "archive_size": 5584771,
+      "original_size": 5584771
+    },
+    {
+      "file": "hd/image/event/cel_h01.png",
+      "format": 0,
+      "archive_size": 4481829,
+      "original_size": 4481829
+    },
+    {
+      "file": "hd/image/event/cel_h02.png",
+      "format": 0,
+      "archive_size": 5282598,
+      "original_size": 5282598
+    },
+    {
+      "file": "hd/image/event/cel_h03a.png",
+      "format": 0,
+      "archive_size": 5281971,
+      "original_size": 5281971
+    },
+    {
+      "file": "hd/image/event/cel_h03b.png",
+      "format": 0,
+      "archive_size": 5252300,
+      "original_size": 5252300
+    },
+    {
+      "file": "hd/image/event/cel_h04a.png",
+      "format": 0,
+      "archive_size": 5722011,
+      "original_size": 5722011
+    },
+    {
+      "file": "hd/image/event/cel_h04b.png",
+      "format": 0,
+      "archive_size": 5734009,
+      "original_size": 5734009
+    },
+    {
+      "file": "hd/image/event/cel_h05a.png",
+      "format": 0,
+      "archive_size": 5349148,
+      "original_size": 5349148
+    },
+    {
+      "file": "hd/image/event/cel_h05b.png",
+      "format": 0,
+      "archive_size": 5325418,
+      "original_size": 5325418
+    },
+    {
+      "file": "hd/image/event/cel_h06a.png",
+      "format": 0,
+      "archive_size": 5069463,
+      "original_size": 5069463
+    },
+    {
+      "file": "hd/image/event/cel_h06b.png",
+      "format": 0,
+      "archive_size": 5064903,
+      "original_size": 5064903
+    },
+    {
+      "file": "hd/image/event/cel_h07a.png",
+      "format": 0,
+      "archive_size": 4953463,
+      "original_size": 4953463
+    },
+    {
+      "file": "hd/image/event/cel_h07b.png",
+      "format": 0,
+      "archive_size": 4923911,
+      "original_size": 4923911
+    },
+    {
+      "file": "hd/image/event/cel_h08a.png",
+      "format": 0,
+      "archive_size": 5257556,
+      "original_size": 5257556
+    },
+    {
+      "file": "hd/image/event/cel_h08b.png",
+      "format": 0,
+      "archive_size": 5250256,
+      "original_size": 5250256
+    },
+    {
+      "file": "hd/image/event/cel_h09a.png",
+      "format": 0,
+      "archive_size": 5532201,
+      "original_size": 5532201
+    },
+    {
+      "file": "hd/image/event/cel_h09b.png",
+      "format": 0,
+      "archive_size": 5582640,
+      "original_size": 5582640
+    },
+    {
+      "file": "hd/image/event/cel_h10.png",
+      "format": 0,
+      "archive_size": 5584223,
+      "original_size": 5584223
+    },
+    {
+      "file": "hd/image/event/cel_h11a.png",
+      "format": 0,
+      "archive_size": 3980566,
+      "original_size": 3980566
+    },
+    {
+      "file": "hd/image/event/cel_h11b.png",
+      "format": 0,
+      "archive_size": 3990579,
+      "original_size": 3990579
+    },
+    {
+      "file": "hd/image/bg/cmo_01.png",
+      "format": 0,
+      "archive_size": 5190806,
+      "original_size": 5190806
+    },
+    {
+      "file": "hd/image/bg/cmo_02.png",
+      "format": 0,
+      "archive_size": 5287281,
+      "original_size": 5287281
+    },
+    {
+      "file": "hd/image/bg/cmo_03.png",
+      "format": 0,
+      "archive_size": 4930319,
+      "original_size": 4930319
+    },
+    {
+      "file": "hd/image/bg/cmo_04a.png",
+      "format": 0,
+      "archive_size": 5144629,
+      "original_size": 5144629
+    },
+    {
+      "file": "hd/image/bg/cmo_04b.png",
+      "format": 0,
+      "archive_size": 5291444,
+      "original_size": 5291444
+    },
+    {
+      "file": "hd/image/event/hal_e01.png",
+      "format": 0,
+      "archive_size": 6037182,
+      "original_size": 6037182
+    },
+    {
+      "file": "hd/image/event/his_e01.png",
+      "format": 0,
+      "archive_size": 5163126,
+      "original_size": 5163126
+    },
+    {
+      "file": "hd/image/event/his_e01b.png",
+      "format": 0,
+      "archive_size": 5038772,
+      "original_size": 5038772
+    },
+    {
+      "file": "hd/image/event/his_e02.png",
+      "format": 0,
+      "archive_size": 5299841,
+      "original_size": 5299841
+    },
+    {
+      "file": "hd/image/event/his_e02b.png",
+      "format": 0,
+      "archive_size": 5246311,
+      "original_size": 5246311
+    },
+    {
+      "file": "hd/image/event/his_e02b2.png",
+      "format": 0,
+      "archive_size": 5319246,
+      "original_size": 5319246
+    },
+    {
+      "file": "hd/image/event/his_e03.png",
+      "format": 0,
+      "archive_size": 5272792,
+      "original_size": 5272792
+    },
+    {
+      "file": "hd/image/event/his_e04.png",
+      "format": 0,
+      "archive_size": 4692344,
+      "original_size": 4692344
+    },
+    {
+      "file": "hd/image/event/his_e05.png",
+      "format": 0,
+      "archive_size": 5655067,
+      "original_size": 5655067
+    },
+    {
+      "file": "hd/image/event/his_e06.png",
+      "format": 0,
+      "archive_size": 5892792,
+      "original_size": 5892792
+    },
+    {
+      "file": "hd/image/event/his_e07a.png",
+      "format": 0,
+      "archive_size": 4661133,
+      "original_size": 4661133
+    },
+    {
+      "file": "hd/image/event/his_e07b.png",
+      "format": 0,
+      "archive_size": 4644792,
+      "original_size": 4644792
+    },
+    {
+      "file": "hd/image/event/his_e08.png",
+      "format": 0,
+      "archive_size": 5369228,
+      "original_size": 5369228
+    },
+    {
+      "file": "hd/image/event/his_e09.png",
+      "format": 0,
+      "archive_size": 5419154,
+      "original_size": 5419154
+    },
+    {
+      "file": "hd/image/event/his_f01.png",
+      "format": 0,
+      "archive_size": 5459478,
+      "original_size": 5459478
+    },
+    {
+      "file": "hd/image/event/his_f02.png",
+      "format": 0,
+      "archive_size": 5262651,
+      "original_size": 5262651
+    },
+    {
+      "file": "hd/image/event/his_f03.png",
+      "format": 0,
+      "archive_size": 4054589,
+      "original_size": 4054589
+    },
+    {
+      "file": "hd/image/event/his_h01.png",
+      "format": 0,
+      "archive_size": 5719801,
+      "original_size": 5719801
+    },
+    {
+      "file": "hd/image/event/his_h02.png",
+      "format": 0,
+      "archive_size": 5843026,
+      "original_size": 5843026
+    },
+    {
+      "file": "hd/image/event/his_h03.png",
+      "format": 0,
+      "archive_size": 5372340,
+      "original_size": 5372340
+    },
+    {
+      "file": "hd/image/event/his_h04a.png",
+      "format": 0,
+      "archive_size": 5393109,
+      "original_size": 5393109
+    },
+    {
+      "file": "hd/image/event/his_h04b.png",
+      "format": 0,
+      "archive_size": 5440109,
+      "original_size": 5440109
+    },
+    {
+      "file": "hd/image/event/his_h05.png",
+      "format": 0,
+      "archive_size": 5602977,
+      "original_size": 5602977
+    },
+    {
+      "file": "hd/image/event/his_h06.png",
+      "format": 0,
+      "archive_size": 5727293,
+      "original_size": 5727293
+    },
+    {
+      "file": "hd/image/event/his_h06b.png",
+      "format": 0,
+      "archive_size": 5791961,
+      "original_size": 5791961
+    },
+    {
+      "file": "hd/image/event/his_h07.png",
+      "format": 0,
+      "archive_size": 5343419,
+      "original_size": 5343419
+    },
+    {
+      "file": "hd/image/event/his_h08.png",
+      "format": 0,
+      "archive_size": 4992254,
+      "original_size": 4992254
+    },
+    {
+      "file": "hd/image/event/his_h09.png",
+      "format": 0,
+      "archive_size": 6116611,
+      "original_size": 6116611
+    },
+    {
+      "file": "hd/image/event/his_h10.png",
+      "format": 0,
+      "archive_size": 5268844,
+      "original_size": 5268844
+    },
+    {
+      "file": "hd/image/event/his_h11.png",
+      "format": 0,
+      "archive_size": 5053468,
+      "original_size": 5053468
+    },
+    {
+      "file": "hd/image/event/his_h12.png",
+      "format": 0,
+      "archive_size": 4918653,
+      "original_size": 4918653
+    },
+    {
+      "file": "hd/image/event/his_h13.png",
+      "format": 0,
+      "archive_size": 4870364,
+      "original_size": 4870364
+    },
+    {
+      "file": "hd/image/event/his_h14.png",
+      "format": 0,
+      "archive_size": 4844027,
+      "original_size": 4844027
+    },
+    {
+      "file": "hd/image/event/his_h15.png",
+      "format": 0,
+      "archive_size": 5443576,
+      "original_size": 5443576
+    },
+    {
+      "file": "hd/image/event/his_h16.png",
+      "format": 0,
+      "archive_size": 5184787,
+      "original_size": 5184787
+    },
+    {
+      "file": "hd/image/event/koha_e01a.png",
+      "format": 0,
+      "archive_size": 6332786,
+      "original_size": 6332786
+    },
+    {
+      "file": "hd/image/event/koha_e01b.png",
+      "format": 0,
+      "archive_size": 6333018,
+      "original_size": 6333018
+    },
+    {
+      "file": "hd/image/event/koha_e02.png",
+      "format": 0,
+      "archive_size": 5251558,
+      "original_size": 5251558
+    },
+    {
+      "file": "hd/image/event/koha_e03.png",
+      "format": 0,
+      "archive_size": 5361793,
+      "original_size": 5361793
+    },
+    {
+      "file": "hd/image/event/koha_e04.png",
+      "format": 0,
+      "archive_size": 6030488,
+      "original_size": 6030488
+    },
+    {
+      "file": "hd/image/event/koha_e05.png",
+      "format": 0,
+      "archive_size": 5645027,
+      "original_size": 5645027
+    },
+    {
+      "file": "hd/image/event/koha_e06.png",
+      "format": 0,
+      "archive_size": 5268245,
+      "original_size": 5268245
+    },
+    {
+      "file": "hd/image/event/koha_e07.png",
+      "format": 0,
+      "archive_size": 5296154,
+      "original_size": 5296154
+    },
+    {
+      "file": "hd/image/event/koha_e08.png",
+      "format": 0,
+      "archive_size": 4867603,
+      "original_size": 4867603
+    },
+    {
+      "file": "hd/image/event/koha_f01.png",
+      "format": 0,
+      "archive_size": 6853928,
+      "original_size": 6853928
+    },
+    {
+      "file": "hd/image/event/koha_f01b.png",
+      "format": 0,
+      "archive_size": 6589206,
+      "original_size": 6589206
+    },
+    {
+      "file": "hd/image/event/koha_f02.png",
+      "format": 0,
+      "archive_size": 6555477,
+      "original_size": 6555477
+    },
+    {
+      "file": "hd/image/event/koha_f03.png",
+      "format": 0,
+      "archive_size": 6355665,
+      "original_size": 6355665
+    },
+    {
+      "file": "hd/image/event/koha_h01.png",
+      "format": 0,
+      "archive_size": 5088986,
+      "original_size": 5088986
+    },
+    {
+      "file": "hd/image/event/koha_h02.png",
+      "format": 0,
+      "archive_size": 5065726,
+      "original_size": 5065726
+    },
+    {
+      "file": "hd/image/event/koha_h03.png",
+      "format": 0,
+      "archive_size": 5503542,
+      "original_size": 5503542
+    },
+    {
+      "file": "hd/image/event/koha_h04.png",
+      "format": 0,
+      "archive_size": 5370595,
+      "original_size": 5370595
+    },
+    {
+      "file": "hd/image/event/koha_h05.png",
+      "format": 0,
+      "archive_size": 5752765,
+      "original_size": 5752765
+    },
+    {
+      "file": "hd/image/event/koha_h06a.png",
+      "format": 0,
+      "archive_size": 4790775,
+      "original_size": 4790775
+    },
+    {
+      "file": "hd/image/event/koha_h06b.png",
+      "format": 0,
+      "archive_size": 5104923,
+      "original_size": 5104923
+    },
+    {
+      "file": "hd/image/event/koha_h07.png",
+      "format": 0,
+      "archive_size": 5033311,
+      "original_size": 5033311
+    },
+    {
+      "file": "hd/image/event/koha_h08.png",
+      "format": 0,
+      "archive_size": 4918194,
+      "original_size": 4918194
+    },
+    {
+      "file": "hd/image/event/koha_h10.png",
+      "format": 0,
+      "archive_size": 5817492,
+      "original_size": 5817492
+    },
+    {
+      "file": "hd/image/event/koha_h10b.png",
+      "format": 0,
+      "archive_size": 5123670,
+      "original_size": 5123670
+    },
+    {
+      "file": "hd/image/event/koha_h11.png",
+      "format": 0,
+      "archive_size": 5245584,
+      "original_size": 5245584
+    },
+    {
+      "file": "hd/image/event/nero_e04.png",
+      "format": 0,
+      "archive_size": 4984478,
+      "original_size": 4984478
+    },
+    {
+      "file": "hd/image/event/stk_e01a.png",
+      "format": 0,
+      "archive_size": 5118798,
+      "original_size": 5118798
+    },
+    {
+      "file": "hd/image/event/stk_e01b.png",
+      "format": 0,
+      "archive_size": 5169633,
+      "original_size": 5169633
+    },
+    {
+      "file": "hd/image/event/stk_e01c.png",
+      "format": 0,
+      "archive_size": 5126805,
+      "original_size": 5126805
+    },
+    {
+      "file": "hd/image/event/stk_e01d.png",
+      "format": 0,
+      "archive_size": 5126743,
+      "original_size": 5126743
+    },
+    {
+      "file": "hd/image/event/stk_e02.png",
+      "format": 0,
+      "archive_size": 5367849,
+      "original_size": 5367849
+    },
+    {
+      "file": "hd/image/event/stk_e03.png",
+      "format": 0,
+      "archive_size": 5479559,
+      "original_size": 5479559
+    },
+    {
+      "file": "hd/image/tachi/aki_t01a.png",
+      "format": 0,
+      "archive_size": 2064910,
+      "original_size": 2064910
+    },
+    {
+      "file": "hd/image/tachi/aki_t01b.png",
+      "format": 0,
+      "archive_size": 2355313,
+      "original_size": 2355313
+    },
+    {
+      "file": "hd/image/tachi/aki_t01c.png",
+      "format": 0,
+      "archive_size": 2415148,
+      "original_size": 2415148
+    },
+    {
+      "file": "hd/image/tachi/aki_t02.png",
+      "format": 0,
+      "archive_size": 1914523,
+      "original_size": 1914523
+    },
+    {
+      "file": "hd/image/tachi/aki_t02b.png",
+      "format": 0,
+      "archive_size": 2154879,
+      "original_size": 2154879
+    },
+    {
+      "file": "hd/image/tachi/aki_t03a.png",
+      "format": 0,
+      "archive_size": 1932260,
+      "original_size": 1932260
+    },
+    {
+      "file": "hd/image/tachi/aki_t03b.png",
+      "format": 0,
+      "archive_size": 2046090,
+      "original_size": 2046090
+    },
+    {
+      "file": "hd/image/tachi/aki_t03c.png",
+      "format": 0,
+      "archive_size": 2087725,
+      "original_size": 2087725
+    },
+    {
+      "file": "hd/image/tachi/aki_t04a.png",
+      "format": 0,
+      "archive_size": 2035610,
+      "original_size": 2035610
+    },
+    {
+      "file": "hd/image/tachi/aki_t04b.png",
+      "format": 0,
+      "archive_size": 2277889,
+      "original_size": 2277889
+    },
+    {
+      "file": "hd/image/tachi/aki_t05a.png",
+      "format": 0,
+      "archive_size": 2619723,
+      "original_size": 2619723
+    },
+    {
+      "file": "hd/image/tachi/aki_t05b.png",
+      "format": 0,
+      "archive_size": 2688984,
+      "original_size": 2688984
+    },
+    {
+      "file": "hd/image/tachi/aki_t06.png",
+      "format": 0,
+      "archive_size": 2617138,
+      "original_size": 2617138
+    },
+    {
+      "file": "hd/image/tachi/aki_t06b.png",
+      "format": 0,
+      "archive_size": 2870256,
+      "original_size": 2870256
+    },
+    {
+      "file": "hd/image/tachi/aki_t07.png",
+      "format": 0,
+      "archive_size": 1943657,
+      "original_size": 1943657
+    },
+    {
+      "file": "hd/image/tachi/aki_t07b.png",
+      "format": 0,
+      "archive_size": 2055697,
+      "original_size": 2055697
+    },
+    {
+      "file": "hd/image/tachi/aki_t08a.png",
+      "format": 0,
+      "archive_size": 2547623,
+      "original_size": 2547623
+    },
+    {
+      "file": "hd/image/tachi/aki_t08b.png",
+      "format": 0,
+      "archive_size": 2611350,
+      "original_size": 2611350
+    },
+    {
+      "file": "hd/image/tachi/aki_t09.png",
+      "format": 0,
+      "archive_size": 2030315,
+      "original_size": 2030315
+    },
+    {
+      "file": "hd/image/tachi/aki_t09b.png",
+      "format": 0,
+      "archive_size": 2160840,
+      "original_size": 2160840
+    },
+    {
+      "file": "hd/image/tachi/aki_t10.png",
+      "format": 0,
+      "archive_size": 2209589,
+      "original_size": 2209589
+    },
+    {
+      "file": "hd/image/tachi/aki_t10b.png",
+      "format": 0,
+      "archive_size": 2274918,
+      "original_size": 2274918
+    },
+    {
+      "file": "hd/image/tachi/aki_t11a.png",
+      "format": 0,
+      "archive_size": 2132196,
+      "original_size": 2132196
+    },
+    {
+      "file": "hd/image/tachi/aki_t11b.png",
+      "format": 0,
+      "archive_size": 2335421,
+      "original_size": 2335421
+    },
+    {
+      "file": "hd/image/tachi/aki_t11c.png",
+      "format": 0,
+      "archive_size": 2387567,
+      "original_size": 2387567
+    },
+    {
+      "file": "hd/image/tachi/aki_t12a.png",
+      "format": 0,
+      "archive_size": 2035816,
+      "original_size": 2035816
+    },
+    {
+      "file": "hd/image/tachi/aki_t12b.png",
+      "format": 0,
+      "archive_size": 2264773,
+      "original_size": 2264773
+    },
+    {
+      "file": "hd/image/tachi/aki_t12c.png",
+      "format": 0,
+      "archive_size": 2340271,
+      "original_size": 2340271
+    },
+    {
+      "file": "hd/image/tachi/aki_t13a.png",
+      "format": 0,
+      "archive_size": 2000789,
+      "original_size": 2000789
+    },
+    {
+      "file": "hd/image/tachi/aki_t13b.png",
+      "format": 0,
+      "archive_size": 2027559,
+      "original_size": 2027559
+    },
+    {
+      "file": "hd/image/tachi/aki_t13c.png",
+      "format": 0,
+      "archive_size": 2050067,
+      "original_size": 2050067
+    },
+    {
+      "file": "hd/image/tachi/aki_t14.png",
+      "format": 0,
+      "archive_size": 2623635,
+      "original_size": 2623635
+    },
+    {
+      "file": "hd/image/tachi/aki_t14b.png",
+      "format": 0,
+      "archive_size": 2878979,
+      "original_size": 2878979
+    },
+    {
+      "file": "hd/image/tachi/aki_t15a.png",
+      "format": 0,
+      "archive_size": 2135891,
+      "original_size": 2135891
+    },
+    {
+      "file": "hd/image/tachi/aki_t15b.png",
+      "format": 0,
+      "archive_size": 2333083,
+      "original_size": 2333083
+    },
+    {
+      "file": "hd/image/tachi/aki_t15c.png",
+      "format": 0,
+      "archive_size": 2387731,
+      "original_size": 2387731
+    },
+    {
+      "file": "hd/image/tachi/aki_t16a.png",
+      "format": 0,
+      "archive_size": 2252063,
+      "original_size": 2252063
+    },
+    {
+      "file": "hd/image/tachi/aki_t16b.png",
+      "format": 0,
+      "archive_size": 2336710,
+      "original_size": 2336710
+    },
+    {
+      "file": "hd/image/tachi/aki_t16c.png",
+      "format": 0,
+      "archive_size": 2366081,
+      "original_size": 2366081
+    },
+    {
+      "file": "hd/image/tachi/aki_t17a.png",
+      "format": 0,
+      "archive_size": 2022357,
+      "original_size": 2022357
+    },
+    {
+      "file": "hd/image/tachi/aki_t17b.png",
+      "format": 0,
+      "archive_size": 2234283,
+      "original_size": 2234283
+    },
+    {
+      "file": "hd/image/tachi/aki_t18a.png",
+      "format": 0,
+      "archive_size": 1925180,
+      "original_size": 1925180
+    },
+    {
+      "file": "hd/image/tachi/aki_t18b.png",
+      "format": 0,
+      "archive_size": 2041359,
+      "original_size": 2041359
+    },
+    {
+      "file": "hd/image/tachi/aki_t18c.png",
+      "format": 0,
+      "archive_size": 2083955,
+      "original_size": 2083955
+    },
+    {
+      "file": "hd/image/tachi/aki_t19.png",
+      "format": 0,
+      "archive_size": 2067954,
+      "original_size": 2067954
+    },
+    {
+      "file": "hd/image/tachi/aki_t19b.png",
+      "format": 0,
+      "archive_size": 2211415,
+      "original_size": 2211415
+    },
+    {
+      "file": "hd/image/tachi/aki_t19c.png",
+      "format": 0,
+      "archive_size": 2211415,
+      "original_size": 2211415
+    },
+    {
+      "file": "hd/image/tachi/aki_t20.png",
+      "format": 0,
+      "archive_size": 2395323,
+      "original_size": 2395323
+    },
+    {
+      "file": "hd/image/tachi/aki_t20b.png",
+      "format": 0,
+      "archive_size": 2600151,
+      "original_size": 2600151
+    },
+    {
+      "file": "hd/image/tachi/aki_t21.png",
+      "format": 0,
+      "archive_size": 1973241,
+      "original_size": 1973241
+    },
+    {
+      "file": "hd/image/tachi/aki_t21b.png",
+      "format": 0,
+      "archive_size": 2040300,
+      "original_size": 2040300
+    },
+    {
+      "file": "hd/image/tachi/aki_t21c.png",
+      "format": 0,
+      "archive_size": 2058537,
+      "original_size": 2058537
+    },
+    {
+      "file": "hd/image/tachi/aki_t22.png",
+      "format": 0,
+      "archive_size": 2069016,
+      "original_size": 2069016
+    },
+    {
+      "file": "hd/image/tachi/aki_t23.png",
+      "format": 0,
+      "archive_size": 2154076,
+      "original_size": 2154076
+    },
+    {
+      "file": "hd/image/tachi/aki_t23b.png",
+      "format": 0,
+      "archive_size": 2312857,
+      "original_size": 2312857
+    },
+    {
+      "file": "hd/image/tachi/aki_t24.png",
+      "format": 0,
+      "archive_size": 2426142,
+      "original_size": 2426142
+    },
+    {
+      "file": "hd/image/tachi/aki_t24c.png",
+      "format": 0,
+      "archive_size": 2478214,
+      "original_size": 2478214
+    },
+    {
+      "file": "hd/image/tachi/aki_t25.png",
+      "format": 0,
+      "archive_size": 2417103,
+      "original_size": 2417103
+    },
+    {
+      "file": "hd/image/tachi/aki_t26.png",
+      "format": 0,
+      "archive_size": 2375289,
+      "original_size": 2375289
+    },
+    {
+      "file": "hd/image/tachi/aki_t27.png",
+      "format": 0,
+      "archive_size": 3527922,
+      "original_size": 3527922
+    },
+    {
+      "file": "hd/image/tachi/aki_t28.png",
+      "format": 0,
+      "archive_size": 2838904,
+      "original_size": 2838904
+    },
+    {
+      "file": "hd/image/tachi/aki_t29.png",
+      "format": 0,
+      "archive_size": 3680493,
+      "original_size": 3680493
+    },
+    {
+      "file": "hd/image/tachi/aki_t30.png",
+      "format": 0,
+      "archive_size": 3775606,
+      "original_size": 3775606
+    },
+    {
+      "file": "hd/image/tachi/aki_t31.png",
+      "format": 0,
+      "archive_size": 5023441,
+      "original_size": 5023441
+    },
+    {
+      "file": "hd/image/tachi/ari_t01.png",
+      "format": 0,
+      "archive_size": 2274246,
+      "original_size": 2274246
+    },
+    {
+      "file": "hd/image/tachi/ari_t02.png",
+      "format": 0,
+      "archive_size": 2337380,
+      "original_size": 2337380
+    },
+    {
+      "file": "hd/image/tachi/ari_t03.png",
+      "format": 0,
+      "archive_size": 2270659,
+      "original_size": 2270659
+    },
+    {
+      "file": "hd/image/tachi/ari_t04.png",
+      "format": 0,
+      "archive_size": 2321502,
+      "original_size": 2321502
+    },
+    {
+      "file": "hd/image/tachi/ari_t05.png",
+      "format": 0,
+      "archive_size": 2335701,
+      "original_size": 2335701
+    },
+    {
+      "file": "hd/image/tachi/ark_t01.png",
+      "format": 0,
+      "archive_size": 1858526,
+      "original_size": 1858526
+    },
+    {
+      "file": "hd/image/tachi/ark_t01a.png",
+      "format": 0,
+      "archive_size": 1858526,
+      "original_size": 1858526
+    },
+    {
+      "file": "hd/image/tachi/ark_t01b.png",
+      "format": 0,
+      "archive_size": 1858080,
+      "original_size": 1858080
+    },
+    {
+      "file": "hd/image/tachi/ark_t02.png",
+      "format": 0,
+      "archive_size": 1866773,
+      "original_size": 1866773
+    },
+    {
+      "file": "hd/image/tachi/ark_t03.png",
+      "format": 0,
+      "archive_size": 2239937,
+      "original_size": 2239937
+    },
+    {
+      "file": "hd/image/tachi/ark_t04.png",
+      "format": 0,
+      "archive_size": 1800480,
+      "original_size": 1800480
+    },
+    {
+      "file": "hd/image/tachi/ark_t05a.png",
+      "format": 0,
+      "archive_size": 1905630,
+      "original_size": 1905630
+    },
+    {
+      "file": "hd/image/tachi/ark_t05b.png",
+      "format": 0,
+      "archive_size": 1899127,
+      "original_size": 1899127
+    },
+    {
+      "file": "hd/image/tachi/ark_t05c.png",
+      "format": 0,
+      "archive_size": 1800287,
+      "original_size": 1800287
+    },
+    {
+      "file": "hd/image/tachi/ark_t05d.png",
+      "format": 0,
+      "archive_size": 1899712,
+      "original_size": 1899712
+    },
+    {
+      "file": "hd/image/tachi/ark_t06.png",
+      "format": 0,
+      "archive_size": 1815766,
+      "original_size": 1815766
+    },
+    {
+      "file": "hd/image/tachi/ark_t07.png",
+      "format": 0,
+      "archive_size": 1812044,
+      "original_size": 1812044
+    },
+    {
+      "file": "hd/image/tachi/ark_t08.png",
+      "format": 0,
+      "archive_size": 1849281,
+      "original_size": 1849281
+    },
+    {
+      "file": "hd/image/tachi/ark_t09.png",
+      "format": 0,
+      "archive_size": 1856304,
+      "original_size": 1856304
+    },
+    {
+      "file": "hd/image/tachi/ark_t10.png",
+      "format": 0,
+      "archive_size": 1803100,
+      "original_size": 1803100
+    },
+    {
+      "file": "hd/image/tachi/ark_t11.png",
+      "format": 0,
+      "archive_size": 1737150,
+      "original_size": 1737150
+    },
+    {
+      "file": "hd/image/tachi/ark_t12.png",
+      "format": 0,
+      "archive_size": 1941961,
+      "original_size": 1941961
+    },
+    {
+      "file": "hd/image/tachi/ark_t13.png",
+      "format": 0,
+      "archive_size": 1899439,
+      "original_size": 1899439
+    },
+    {
+      "file": "hd/image/tachi/ark_t14.png",
+      "format": 0,
+      "archive_size": 1776698,
+      "original_size": 1776698
+    },
+    {
+      "file": "hd/image/tachi/ark_t15.png",
+      "format": 0,
+      "archive_size": 1831635,
+      "original_size": 1831635
+    },
+    {
+      "file": "hd/image/tachi/ark_t16.png",
+      "format": 0,
+      "archive_size": 2075047,
+      "original_size": 2075047
+    },
+    {
+      "file": "hd/image/tachi/ark_t17.png",
+      "format": 0,
+      "archive_size": 1855679,
+      "original_size": 1855679
+    },
+    {
+      "file": "hd/image/tachi/ark_t18.png",
+      "format": 0,
+      "archive_size": 1733463,
+      "original_size": 1733463
+    },
+    {
+      "file": "hd/image/tachi/ark_t20.png",
+      "format": 0,
+      "archive_size": 1939626,
+      "original_size": 1939626
+    },
+    {
+      "file": "hd/image/tachi/ark_t20b.png",
+      "format": 0,
+      "archive_size": 1939161,
+      "original_size": 1939161
+    },
+    {
+      "file": "hd/image/tachi/ark_t21.png",
+      "format": 0,
+      "archive_size": 2172654,
+      "original_size": 2172654
+    },
+    {
+      "file": "hd/image/tachi/ark_t22.png",
+      "format": 0,
+      "archive_size": 1890378,
+      "original_size": 1890378
+    },
+    {
+      "file": "hd/image/tachi/ark_t23.png",
+      "format": 0,
+      "archive_size": 2005774,
+      "original_size": 2005774
+    },
+    {
+      "file": "hd/image/tachi/ark_t23b.png",
+      "format": 0,
+      "archive_size": 2005249,
+      "original_size": 2005249
+    },
+    {
+      "file": "hd/image/tachi/ark_t30.png",
+      "format": 0,
+      "archive_size": 965571,
+      "original_size": 965571
+    },
+    {
+      "file": "hd/image/tachi/ark_t31a.png",
+      "format": 0,
+      "archive_size": 1134334,
+      "original_size": 1134334
+    },
+    {
+      "file": "hd/image/tachi/ark_t31b.png",
+      "format": 0,
+      "archive_size": 1107048,
+      "original_size": 1107048
+    },
+    {
+      "file": "hd/image/tachi/cel_t01a.png",
+      "format": 0,
+      "archive_size": 1962926,
+      "original_size": 1962926
+    },
+    {
+      "file": "hd/image/tachi/cel_t01b.png",
+      "format": 0,
+      "archive_size": 1707383,
+      "original_size": 1707383
+    },
+    {
+      "file": "hd/image/tachi/cel_t01c.png",
+      "format": 0,
+      "archive_size": 1748483,
+      "original_size": 1748483
+    },
+    {
+      "file": "hd/image/tachi/cel_t02.png",
+      "format": 0,
+      "archive_size": 1982714,
+      "original_size": 1982714
+    },
+    {
+      "file": "hd/image/tachi/cel_t03.png",
+      "format": 0,
+      "archive_size": 1996006,
+      "original_size": 1996006
+    },
+    {
+      "file": "hd/image/tachi/cel_t04.png",
+      "format": 0,
+      "archive_size": 1772802,
+      "original_size": 1772802
+    },
+    {
+      "file": "hd/image/tachi/cel_t05.png",
+      "format": 0,
+      "archive_size": 1998708,
+      "original_size": 1998708
+    },
+    {
+      "file": "hd/image/tachi/cel_t06a.png",
+      "format": 0,
+      "archive_size": 1903976,
+      "original_size": 1903976
+    },
+    {
+      "file": "hd/image/tachi/cel_t06b.png",
+      "format": 0,
+      "archive_size": 1742707,
+      "original_size": 1742707
+    },
+    {
+      "file": "hd/image/tachi/cel_t06c.png",
+      "format": 0,
+      "archive_size": 1763158,
+      "original_size": 1763158
+    },
+    {
+      "file": "hd/image/tachi/cel_t07a.png",
+      "format": 0,
+      "archive_size": 2000206,
+      "original_size": 2000206
+    },
+    {
+      "file": "hd/image/tachi/cel_t07b.png",
+      "format": 0,
+      "archive_size": 1917638,
+      "original_size": 1917638
+    },
+    {
+      "file": "hd/image/tachi/cel_t07c.png",
+      "format": 0,
+      "archive_size": 1937130,
+      "original_size": 1937130
+    },
+    {
+      "file": "hd/image/tachi/cel_t07d.png",
+      "format": 0,
+      "archive_size": 1945973,
+      "original_size": 1945973
+    },
+    {
+      "file": "hd/image/tachi/cel_t08.png",
+      "format": 0,
+      "archive_size": 2348750,
+      "original_size": 2348750
+    },
+    {
+      "file": "hd/image/tachi/cel_t08b.png",
+      "format": 0,
+      "archive_size": 2405916,
+      "original_size": 2405916
+    },
+    {
+      "file": "hd/image/tachi/cel_t09.png",
+      "format": 0,
+      "archive_size": 1839331,
+      "original_size": 1839331
+    },
+    {
+      "file": "hd/image/tachi/cel_t09b.png",
+      "format": 0,
+      "archive_size": 1887015,
+      "original_size": 1887015
+    },
+    {
+      "file": "hd/image/tachi/cel_t10.png",
+      "format": 0,
+      "archive_size": 1776002,
+      "original_size": 1776002
+    },
+    {
+      "file": "hd/image/tachi/cel_t10a.png",
+      "format": 0,
+      "archive_size": 1978557,
+      "original_size": 1978557
+    },
+    {
+      "file": "hd/image/tachi/cel_t10b.png",
+      "format": 0,
+      "archive_size": 1857479,
+      "original_size": 1857479
+    },
+    {
+      "file": "hd/image/tachi/cel_t10d.png",
+      "format": 0,
+      "archive_size": 2030535,
+      "original_size": 2030535
+    },
+    {
+      "file": "hd/image/tachi/cel_t11.png",
+      "format": 0,
+      "archive_size": 1842010,
+      "original_size": 1842010
+    },
+    {
+      "file": "hd/image/tachi/cel_t12.png",
+      "format": 0,
+      "archive_size": 2331946,
+      "original_size": 2331946
+    },
+    {
+      "file": "hd/image/tachi/cel_t13.png",
+      "format": 0,
+      "archive_size": 2499838,
+      "original_size": 2499838
+    },
+    {
+      "file": "hd/image/tachi/cel_t14.png",
+      "format": 0,
+      "archive_size": 1993105,
+      "original_size": 1993105
+    },
+    {
+      "file": "hd/image/tachi/cel_t14b.png",
+      "format": 0,
+      "archive_size": 1997053,
+      "original_size": 1997053
+    },
+    {
+      "file": "hd/image/tachi/cel_t15.png",
+      "format": 0,
+      "archive_size": 2191507,
+      "original_size": 2191507
+    },
+    {
+      "file": "hd/image/tachi/cel_t16.png",
+      "format": 0,
+      "archive_size": 2465545,
+      "original_size": 2465545
+    },
+    {
+      "file": "hd/image/tachi/cel_t20.png",
+      "format": 0,
+      "archive_size": 2497192,
+      "original_size": 2497192
+    },
+    {
+      "file": "hd/image/tachi/hal_t01.png",
+      "format": 0,
+      "archive_size": 2703561,
+      "original_size": 2703561
+    },
+    {
+      "file": "hd/image/tachi/hal_t02.png",
+      "format": 0,
+      "archive_size": 2769085,
+      "original_size": 2769085
+    },
+    {
+      "file": "hd/image/tachi/hal_t03.png",
+      "format": 0,
+      "archive_size": 2600210,
+      "original_size": 2600210
+    },
+    {
+      "file": "hd/image/tachi/hal_t04.png",
+      "format": 0,
+      "archive_size": 2350527,
+      "original_size": 2350527
+    },
+    {
+      "file": "hd/image/tachi/hal_t05.png",
+      "format": 0,
+      "archive_size": 2852919,
+      "original_size": 2852919
+    },
+    {
+      "file": "hd/image/tachi/his_t01.png",
+      "format": 0,
+      "archive_size": 1938660,
+      "original_size": 1938660
+    },
+    {
+      "file": "hd/image/tachi/his_t01b.png",
+      "format": 0,
+      "archive_size": 1923827,
+      "original_size": 1923827
+    },
+    {
+      "file": "hd/image/tachi/his_t01c.png",
+      "format": 0,
+      "archive_size": 1959119,
+      "original_size": 1959119
+    },
+    {
+      "file": "hd/image/tachi/his_t02.png",
+      "format": 0,
+      "archive_size": 1943324,
+      "original_size": 1943324
+    },
+    {
+      "file": "hd/image/tachi/his_t03.png",
+      "format": 0,
+      "archive_size": 1944049,
+      "original_size": 1944049
+    },
+    {
+      "file": "hd/image/tachi/his_t04.png",
+      "format": 0,
+      "archive_size": 2039886,
+      "original_size": 2039886
+    },
+    {
+      "file": "hd/image/tachi/his_t05.png",
+      "format": 0,
+      "archive_size": 2014815,
+      "original_size": 2014815
+    },
+    {
+      "file": "hd/image/tachi/his_t07.png",
+      "format": 0,
+      "archive_size": 1884512,
+      "original_size": 1884512
+    },
+    {
+      "file": "hd/image/tachi/his_t08.png",
+      "format": 0,
+      "archive_size": 1945629,
+      "original_size": 1945629
+    },
+    {
+      "file": "hd/image/tachi/his_t09.png",
+      "format": 0,
+      "archive_size": 1675716,
+      "original_size": 1675716
+    },
+    {
+      "file": "hd/image/tachi/his_t10.png",
+      "format": 0,
+      "archive_size": 1901634,
+      "original_size": 1901634
+    },
+    {
+      "file": "hd/image/tachi/his_t11.png",
+      "format": 0,
+      "archive_size": 1936567,
+      "original_size": 1936567
+    },
+    {
+      "file": "hd/image/tachi/his_t12.png",
+      "format": 0,
+      "archive_size": 1989551,
+      "original_size": 1989551
+    },
+    {
+      "file": "hd/image/tachi/his_t13.png",
+      "format": 0,
+      "archive_size": 1994706,
+      "original_size": 1994706
+    },
+    {
+      "file": "hd/image/tachi/his_t14.png",
+      "format": 0,
+      "archive_size": 1706773,
+      "original_size": 1706773
+    },
+    {
+      "file": "hd/image/tachi/his_t15.png",
+      "format": 0,
+      "archive_size": 1712876,
+      "original_size": 1712876
+    },
+    {
+      "file": "hd/image/tachi/his_t16.png",
+      "format": 0,
+      "archive_size": 1676391,
+      "original_size": 1676391
+    },
+    {
+      "file": "hd/image/tachi/his_t16b.png",
+      "format": 0,
+      "archive_size": 1681963,
+      "original_size": 1681963
+    },
+    {
+      "file": "hd/image/tachi/his_t17.png",
+      "format": 0,
+      "archive_size": 1940355,
+      "original_size": 1940355
+    },
+    {
+      "file": "hd/image/tachi/his_t18.png",
+      "format": 0,
+      "archive_size": 1932145,
+      "original_size": 1932145
+    },
+    {
+      "file": "hd/image/tachi/his_t19.png",
+      "format": 0,
+      "archive_size": 1935593,
+      "original_size": 1935593
+    },
+    {
+      "file": "hd/image/tachi/his_t20.png",
+      "format": 0,
+      "archive_size": 2029066,
+      "original_size": 2029066
+    },
+    {
+      "file": "hd/image/tachi/his_t21.png",
+      "format": 0,
+      "archive_size": 1999044,
+      "original_size": 1999044
+    },
+    {
+      "file": "hd/image/tachi/his_t21b.png",
+      "format": 0,
+      "archive_size": 2002918,
+      "original_size": 2002918
+    },
+    {
+      "file": "hd/image/tachi/his_t22.png",
+      "format": 0,
+      "archive_size": 2026110,
+      "original_size": 2026110
+    },
+    {
+      "file": "hd/image/tachi/his_t23.png",
+      "format": 0,
+      "archive_size": 1960364,
+      "original_size": 1960364
+    },
+    {
+      "file": "hd/image/tachi/his_t24.png",
+      "format": 0,
+      "archive_size": 1977675,
+      "original_size": 1977675
+    },
+    {
+      "file": "hd/image/tachi/his_t25.png",
+      "format": 0,
+      "archive_size": 1977701,
+      "original_size": 1977701
+    },
+    {
+      "file": "hd/image/tachi/his_t26.png",
+      "format": 0,
+      "archive_size": 1946301,
+      "original_size": 1946301
+    },
+    {
+      "file": "hd/image/tachi/his_t28.png",
+      "format": 0,
+      "archive_size": 1761128,
+      "original_size": 1761128
+    },
+    {
+      "file": "hd/image/tachi/his_t29.png",
+      "format": 0,
+      "archive_size": 1972701,
+      "original_size": 1972701
+    },
+    {
+      "file": "hd/image/tachi/kemo_t01.png",
+      "format": 0,
+      "archive_size": 2813630,
+      "original_size": 2813630
+    },
+    {
+      "file": "hd/image/tachi/kemo_t02.png",
+      "format": 0,
+      "archive_size": 3888059,
+      "original_size": 3888059
+    },
+    {
+      "file": "hd/image/tachi/kemo_t03.png",
+      "format": 0,
+      "archive_size": 3287753,
+      "original_size": 3287753
+    },
+    {
+      "file": "hd/image/tachi/kemo_t04.png",
+      "format": 0,
+      "archive_size": 3929708,
+      "original_size": 3929708
+    },
+    {
+      "file": "hd/image/tachi/kemo_t05.png",
+      "format": 0,
+      "archive_size": 1982261,
+      "original_size": 1982261
+    },
+    {
+      "file": "hd/image/tachi/koha_t01a.png",
+      "format": 0,
+      "archive_size": 2128741,
+      "original_size": 2128741
+    },
+    {
+      "file": "hd/image/tachi/koha_t01b.png",
+      "format": 0,
+      "archive_size": 1714732,
+      "original_size": 1714732
+    },
+    {
+      "file": "hd/image/tachi/koha_t01c.png",
+      "format": 0,
+      "archive_size": 1790598,
+      "original_size": 1790598
+    },
+    {
+      "file": "hd/image/tachi/koha_t02.png",
+      "format": 0,
+      "archive_size": 2013663,
+      "original_size": 2013663
+    },
+    {
+      "file": "hd/image/tachi/koha_t02b.png",
+      "format": 0,
+      "archive_size": 1954089,
+      "original_size": 1954089
+    },
+    {
+      "file": "hd/image/tachi/koha_t03.png",
+      "format": 0,
+      "archive_size": 2141617,
+      "original_size": 2141617
+    },
+    {
+      "file": "hd/image/tachi/koha_t03b.png",
+      "format": 0,
+      "archive_size": 2097759,
+      "original_size": 2097759
+    },
+    {
+      "file": "hd/image/tachi/koha_t04.png",
+      "format": 0,
+      "archive_size": 2503699,
+      "original_size": 2503699
+    },
+    {
+      "file": "hd/image/tachi/koha_t04b.png",
+      "format": 0,
+      "archive_size": 2512014,
+      "original_size": 2512014
+    },
+    {
+      "file": "hd/image/tachi/koha_t05.png",
+      "format": 0,
+      "archive_size": 2219617,
+      "original_size": 2219617
+    },
+    {
+      "file": "hd/image/tachi/koha_t05b.png",
+      "format": 0,
+      "archive_size": 2163214,
+      "original_size": 2163214
+    },
+    {
+      "file": "hd/image/tachi/koha_t06.png",
+      "format": 0,
+      "archive_size": 2510211,
+      "original_size": 2510211
+    },
+    {
+      "file": "hd/image/tachi/koha_t07.png",
+      "format": 0,
+      "archive_size": 2378018,
+      "original_size": 2378018
+    },
+    {
+      "file": "hd/image/tachi/koha_t08.png",
+      "format": 0,
+      "archive_size": 2099575,
+      "original_size": 2099575
+    },
+    {
+      "file": "hd/image/tachi/koha_t09.png",
+      "format": 0,
+      "archive_size": 2157819,
+      "original_size": 2157819
+    },
+    {
+      "file": "hd/image/tachi/koha_t09b.png",
+      "format": 0,
+      "archive_size": 2097164,
+      "original_size": 2097164
+    },
+    {
+      "file": "hd/image/tachi/koha_t10.png",
+      "format": 0,
+      "archive_size": 2142938,
+      "original_size": 2142938
+    },
+    {
+      "file": "hd/image/tachi/koha_t11.png",
+      "format": 0,
+      "archive_size": 2138300,
+      "original_size": 2138300
+    },
+    {
+      "file": "hd/image/tachi/koha_t12.png",
+      "format": 0,
+      "archive_size": 2073604,
+      "original_size": 2073604
+    },
+    {
+      "file": "hd/image/tachi/koha_t13.png",
+      "format": 0,
+      "archive_size": 2246802,
+      "original_size": 2246802
+    },
+    {
+      "file": "hd/image/tachi/koha_t14.png",
+      "format": 0,
+      "archive_size": 2247858,
+      "original_size": 2247858
+    },
+    {
+      "file": "hd/image/tachi/koha_t15.png",
+      "format": 0,
+      "archive_size": 2203383,
+      "original_size": 2203383
+    },
+    {
+      "file": "hd/image/tachi/koha_t16.png",
+      "format": 0,
+      "archive_size": 2081231,
+      "original_size": 2081231
+    },
+    {
+      "file": "hd/image/tachi/koha_t17.png",
+      "format": 0,
+      "archive_size": 2088415,
+      "original_size": 2088415
+    },
+    {
+      "file": "hd/image/tachi/koha_t17b.png",
+      "format": 0,
+      "archive_size": 2085142,
+      "original_size": 2085142
+    },
+    {
+      "file": "hd/image/tachi/koha_t18.png",
+      "format": 0,
+      "archive_size": 2007307,
+      "original_size": 2007307
+    },
+    {
+      "file": "hd/image/tachi/koha_t19.png",
+      "format": 0,
+      "archive_size": 2163328,
+      "original_size": 2163328
+    },
+    {
+      "file": "hd/image/tachi/man_t01.png",
+      "format": 0,
+      "archive_size": 2757581,
+      "original_size": 2757581
+    },
+    {
+      "file": "hd/image/tachi/man_t03.png",
+      "format": 0,
+      "archive_size": 2106466,
+      "original_size": 2106466
+    },
+    {
+      "file": "hd/image/tachi/nero_t01a.png",
+      "format": 0,
+      "archive_size": 2996699,
+      "original_size": 2996699
+    },
+    {
+      "file": "hd/image/tachi/nero_t01b.png",
+      "format": 0,
+      "archive_size": 2999434,
+      "original_size": 2999434
+    },
+    {
+      "file": "hd/image/tachi/nero_t02a.png",
+      "format": 0,
+      "archive_size": 2715364,
+      "original_size": 2715364
+    },
+    {
+      "file": "hd/image/tachi/nero_t02b.png",
+      "format": 0,
+      "archive_size": 2522647,
+      "original_size": 2522647
+    },
+    {
+      "file": "hd/image/tachi/nero_t02c.png",
+      "format": 0,
+      "archive_size": 2716800,
+      "original_size": 2716800
+    },
+    {
+      "file": "hd/image/tachi/nero_t02d.png",
+      "format": 0,
+      "archive_size": 2521963,
+      "original_size": 2521963
+    },
+    {
+      "file": "hd/image/tachi/nero_t02e.png",
+      "format": 0,
+      "archive_size": 2527192,
+      "original_size": 2527192
+    },
+    {
+      "file": "hd/image/tachi/nero_t02f.png",
+      "format": 0,
+      "archive_size": 2827582,
+      "original_size": 2827582
+    },
+    {
+      "file": "hd/image/tachi/nero_t03.png",
+      "format": 0,
+      "archive_size": 2725644,
+      "original_size": 2725644
+    },
+    {
+      "file": "hd/image/tachi/nero_t04.png",
+      "format": 0,
+      "archive_size": 3270257,
+      "original_size": 3270257
+    },
+    {
+      "file": "hd/image/tachi/nero_t04b.png",
+      "format": 0,
+      "archive_size": 3103167,
+      "original_size": 3103167
+    },
+    {
+      "file": "hd/image/tachi/osiete.png",
+      "format": 0,
+      "archive_size": 4171553,
+      "original_size": 4171553
+    },
+    {
+      "file": "hd/image/tachi/roa_t01a.png",
+      "format": 0,
+      "archive_size": 2898854,
+      "original_size": 2898854
+    },
+    {
+      "file": "hd/image/tachi/roa_t02a.png",
+      "format": 0,
+      "archive_size": 2677475,
+      "original_size": 2677475
+    },
+    {
+      "file": "hd/image/tachi/roa_t03a.png",
+      "format": 0,
+      "archive_size": 2916823,
+      "original_size": 2916823
+    },
+    {
+      "file": "hd/image/tachi/roa_t03c.png",
+      "format": 0,
+      "archive_size": 3078198,
+      "original_size": 3078198
+    },
+    {
+      "file": "hd/image/tachi/roa_t04a.png",
+      "format": 0,
+      "archive_size": 2709123,
+      "original_size": 2709123
+    },
+    {
+      "file": "hd/image/tachi/roa_t04c.png",
+      "format": 0,
+      "archive_size": 2707668,
+      "original_size": 2707668
+    },
+    {
+      "file": "hd/image/tachi/roa_t05a.png",
+      "format": 0,
+      "archive_size": 2482359,
+      "original_size": 2482359
+    },
+    {
+      "file": "hd/image/tachi/roa_t05c.png",
+      "format": 0,
+      "archive_size": 2744788,
+      "original_size": 2744788
+    },
+    {
+      "file": "hd/image/tachi/roa_t07a.png",
+      "format": 0,
+      "archive_size": 2861117,
+      "original_size": 2861117
+    },
+    {
+      "file": "hd/image/tachi/roa_t07b.png",
+      "format": 0,
+      "archive_size": 2560034,
+      "original_size": 2560034
+    },
+    {
+      "file": "hd/image/tachi/roa_t07c.png",
+      "format": 0,
+      "archive_size": 2744788,
+      "original_size": 2744788
+    },
+    {
+      "file": "hd/image/tachi/siki_t01.png",
+      "format": 0,
+      "archive_size": 1936813,
+      "original_size": 1936813
+    },
+    {
+      "file": "hd/image/tachi/stk_t01.png",
+      "format": 0,
+      "archive_size": 2259590,
+      "original_size": 2259590
+    },
+    {
+      "file": "hd/image/tachi/stk_t02.png",
+      "format": 0,
+      "archive_size": 2347305,
+      "original_size": 2347305
+    },
+    {
+      "file": "hd/image/tachi/stk_t03.png",
+      "format": 0,
+      "archive_size": 2063025,
+      "original_size": 2063025
+    },
+    {
+      "file": "hd/image/tachi/stk_t04.png",
+      "format": 0,
+      "archive_size": 2233366,
+      "original_size": 2233366
+    },
+    {
+      "file": "hd/image/tachi/stk_t06.png",
+      "format": 0,
+      "archive_size": 2429164,
+      "original_size": 2429164
+    },
+    {
+      "file": "hd/image/tachi/stk_t07.png",
+      "format": 0,
+      "archive_size": 2150410,
+      "original_size": 2150410
+    },
+    {
+      "file": "hd/image/tachi/stk_t08.png",
+      "format": 0,
+      "archive_size": 2313831,
+      "original_size": 2313831
+    },
+    {
+      "file": "hd/image/tachi/stk_t09.png",
+      "format": 0,
+      "archive_size": 2318582,
+      "original_size": 2318582
+    },
+    {
+      "file": "hd/image/tachi/stk_t10.png",
+      "format": 0,
+      "archive_size": 2269719,
+      "original_size": 2269719
+    },
+    {
+      "file": "hd/image/tachi/stk_t11.png",
+      "format": 0,
+      "archive_size": 2433505,
+      "original_size": 2433505
+    },
+    {
+      "file": "hd/image/tachi/stk_t12.png",
+      "format": 0,
+      "archive_size": 2709189,
+      "original_size": 2709189
+    },
+    {
+      "file": "hd/image/tachi/stk_t13.png",
+      "format": 0,
+      "archive_size": 2255528,
+      "original_size": 2255528
+    }
+  ],
+  "hd_scale": 4,
+  "hd_counts": {
+    "tachi": 237,
+    "event": 171
+  },
+  "native_libraries": [
+    {
+      "file": "lib/arm64-v8a/libSDL2.so",
+      "size": 1458712,
+      "sha256": "e2c547d5976dbab033d5d8f12a7065ce94dfa6f2b16621a1e2ca204b6aa5009d",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/arm64-v8a/libSDL2_image.so",
+      "size": 189352,
+      "sha256": "67fffe674574aa1a57035a428e117a113c330035fcf439295e5ea2610cf4cc0f",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/arm64-v8a/libSDL2_mixer.so",
+      "size": 149048,
+      "sha256": "dfcb4a926eace00512d3c619fc8d886302a84ede56cecb12948d547b08712010",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/arm64-v8a/libSDL2_ttf.so",
+      "size": 792728,
+      "sha256": "c73be784aceb0c5eebb958d0ec6ac857a9ed1fcd19cd651b937e9b95d3042320",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/arm64-v8a/libbz2.so",
+      "size": 75512,
+      "sha256": "1228d1cd4001b61b50963aa1a12fd6fafe9374956fb1582a5ab189d8afdb974b",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/arm64-v8a/libjpeg.so",
+      "size": 305384,
+      "sha256": "bcd356bc1bff4023914be273a8876af7a309158a75abc13f15ae5d00b1976e10",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/arm64-v8a/liblua.so",
+      "size": 303312,
+      "sha256": "e4c6ed2c027d4a96c8c42d2c751d428a6461a04c378296ca981ef7b66355ea06",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/arm64-v8a/libonsyuri.so",
+      "size": 829312,
+      "sha256": "5d031f09f619dd3802e614b7abe6e5d8ac511f5032e14b5ea5aa0488ef7db99d",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/armeabi-v7a/libSDL2.so",
+      "size": 1010852,
+      "sha256": "c9b5956686a5084eac8ab71d1170c5cfef6df113fca8efd35411bfa4b5c8b0bf",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/armeabi-v7a/libSDL2_image.so",
+      "size": 143032,
+      "sha256": "d137414d3ebe6775910bd288b59065e287ffae37442e12f13a4228683ab16a9a",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/armeabi-v7a/libSDL2_mixer.so",
+      "size": 100800,
+      "sha256": "9a44157fe21560facab3cff928eb6fa8b8a82c686a027bd6f7cad1f1d3f539ac",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/armeabi-v7a/libSDL2_ttf.so",
+      "size": 548804,
+      "sha256": "5aea8ce7b5fd3ae9b6722f18c9ca2493d9352388a1a406a053d687ea73a7310e",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/armeabi-v7a/libbz2.so",
+      "size": 55764,
+      "sha256": "70867521d97a9ca0fd3cefec049ee1d499670f9eda564f4ac239147c85dab701",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/armeabi-v7a/libjpeg.so",
+      "size": 209936,
+      "sha256": "8dc2ccca239c70b66beeed5141102f16917a1c80d13bee6191061135d8b914ff",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/armeabi-v7a/liblua.so",
+      "size": 201884,
+      "sha256": "dd48c2de2632114f792cc1a8f0bf412012264881af1acf4a7f28fcbfeb34fe7e",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/armeabi-v7a/libonsyuri.so",
+      "size": 628388,
+      "sha256": "ac49ad6781846092cba44adba53929d1955b0331e91016c8a85ab9ac06d1b2ff",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/x86_64/libSDL2.so",
+      "size": 1570920,
+      "sha256": "c4c6383154899c1c2b323d0b2e6eaf84c4cd50fbb770c4a3f034c8323f0ddc9a",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/x86_64/libSDL2_image.so",
+      "size": 221296,
+      "sha256": "97414d6a40e3e01e3c09867d9a1ab16bdb007e814ec0701bb0c247e0ce02c26b",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/x86_64/libSDL2_mixer.so",
+      "size": 153920,
+      "sha256": "c2d1d4f854ae9656eb81574ecd5b55db48d6c20398dfe6c2a25cb066b7e2d250",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/x86_64/libSDL2_ttf.so",
+      "size": 872800,
+      "sha256": "7d098e961ae0d2034c56942d53ef176914f0f4e12ee7ef5db7e4ba8446f5c8cb",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/x86_64/libbz2.so",
+      "size": 85168,
+      "sha256": "4def7fe0b481b97732f59a2126a262078dc9745a46b7ee0ceada65c8f4df81df",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/x86_64/libjpeg.so",
+      "size": 321624,
+      "sha256": "acca10ea6e07ac4804631fb8460a4f99898227edae9c2eb1f761ac0edcd53731",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/x86_64/liblua.so",
+      "size": 298376,
+      "sha256": "a1c0bca842156c14d25619d37cd42f28d293829b3c86ee6dba5a8dd752820198",
+      "minimum_PT_LOAD_alignment": 16384
+    },
+    {
+      "file": "lib/x86_64/libonsyuri.so",
+      "size": 844016,
+      "sha256": "3fad8983bb605839dfa4e339db8250cc7e8986131891770eb6807bb1fae93c4c",
+      "minimum_PT_LOAD_alignment": 16384
+    }
+  ]
+}

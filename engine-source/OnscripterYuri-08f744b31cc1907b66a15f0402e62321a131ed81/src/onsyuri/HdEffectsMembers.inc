@@ -1,0 +1,23 @@
+    struct HdEffectRegion {
+        SDL_Rect src, dst;
+        bool from;
+    };
+    SDL_Texture *hd_effect_from = nullptr;
+    SDL_Texture *hd_effect_to = nullptr;
+    std::vector<HdEffectRegion> hd_effect_regions;
+    bool hd_effect_active = false;
+    int hd_effect_kind = 0;
+    int hd_effect_fade = -1;
+    int hd_effect_mosaic = -1;
+    int hd_effect_last_mosaic = -1;
+    int effect_refresh_hz = 60;
+    int effect_refresh_remainder = 0;
+    void paceEffectFrame();
+    bool snapshotHdEffect(SDL_Texture *&frame, SDL_Surface *base, bool overlay, bool upload);
+    bool bakeHdMask(SDL_Surface *mask);
+    bool uploadHdMask();
+    bool uploadHdMosaic();
+    void prepareHdEffect(int effect_no, SDL_Surface *mask);
+    void presentHdEffect();
+    void clearHdEffect();
+    void releaseHdEffects();

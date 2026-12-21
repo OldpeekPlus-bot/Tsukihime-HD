@@ -1,0 +1,65 @@
+{
+  "apk_sha256": "9249f6a186121d3022623511ebf14d7743813cd6d6fc63228a7da387470ec25c",
+  "bytes": 1812159943,
+  "changed_from_hd6_except_signature": [
+    "AndroidManifest.xml",
+    "classes.dex",
+    "lib/arm64-v8a/libonsyuri.so",
+    "lib/armeabi-v7a/libonsyuri.so",
+    "lib/x86_64/libonsyuri.so"
+  ],
+  "hd_art_by_category": {
+    "tachi": 237,
+    "event": 166,
+    "bg": 5
+  },
+  "windows_wav_byte_identical": 26,
+  "audio_directives": {
+    "mp3loop": 780,
+    "wave": 960,
+    "waveloop": 6
+  },
+  "mp3loop_by_folder": {
+    "bgm": 619,
+    "wave": 161
+  },
+  "script_reference_files": 24,
+  "duration_seconds": {
+    "bgm/01.wav": 158.76,
+    "bgm/02.wav": 177.6,
+    "bgm/03.wav": 136.05,
+    "bgm/04.wav": 173.85,
+    "bgm/05.wav": 163.4,
+    "bgm/06.wav": 129.88,
+    "bgm/07.wav": 147.65,
+    "bgm/08.wav": 192.91,
+    "bgm/09.wav": 177.72,
+    "bgm/10.wav": 108.03,
+    "wave/se_01.wav": 1.0,
+    "wave/se_02.wav": 30.55,
+    "wave/se_03.wav": 13.2,
+    "wave/se_04.wav": 0.84,
+    "wave/se_05.wav": 0.38,
+    "wave/se_06.wav": 0.36,
+    "wave/se_07.wav": 1.54,
+    "wave/se_08.wav": 1.22,
+    "wave/se_09.wav": 1.52,
+    "wave/se_09_2.wav": 1.6,
+    "wave/se_10.wav": 0.56,
+    "wave/se_11.wav": 30.0,
+    "wave/se_12.wav": 0.65,
+    "wave/se_13.wav": 0.56,
+    "wave/se_14.wav": 1.29,
+    "wave/se_15.wav": 0.87
+  },
+  "courtyard": {
+    "CG_line": 11414,
+    "music_line": 11417,
+    "music": "bgm/03.wav"
+  },
+  "min_PT_LOAD": {
+    "arm64-v8a": 16384,
+    "armeabi-v7a": 16384,
+    "x86_64": 16384
+  }
+}

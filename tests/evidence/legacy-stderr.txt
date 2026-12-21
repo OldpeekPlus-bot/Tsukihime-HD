@@ -1,0 +1,2 @@
+ *** can't find file [cursor0.bmp] ***
+ *** can't find file [cursor1.bmp] ***

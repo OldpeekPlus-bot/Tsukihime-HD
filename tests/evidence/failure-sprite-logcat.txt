@@ -1,0 +1,75 @@
+--------- beginning of main
+--------- beginning of system
+12-18 03:39:25.883  3677  3677 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:39:27.718  3677  3677 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:39:27.985  3677  3677 D AndroidRuntime: Shutting down VM
+12-18 03:39:37.066  3692  3692 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:39:38.589  3692  3692 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:39:38.805  3692  3692 D AndroidRuntime: Shutting down VM
+12-18 03:39:47.652  3703  3703 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:39:49.492  3703  3703 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:39:50.242  3703  3703 D AndroidRuntime: Shutting down VM
+12-18 03:39:55.452  3713  3713 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:39:57.302  3713  3713 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-18 03:40:00.563  3713  3713 D AndroidRuntime: Shutting down VM
+12-18 03:40:06.065  3727  3727 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:40:07.909  3727  3727 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:40:08.347  3727  3727 D AndroidRuntime: Shutting down VM
+12-18 03:40:33.286  3799  3799 V SDL     : Device: generic_x86_64
+12-18 03:40:33.286  3799  3799 V SDL     : Model: Android SDK built for x86_64
+12-18 03:40:33.286  3799  3799 V SDL     : onCreate()
+12-18 03:40:33.420  3799  3799 V SDL     : nativeSetupJNI()
+12-18 03:40:33.421  3799  3799 V SDL     : AUDIO nativeSetupJNI()
+12-18 03:40:33.422  3799  3799 V SDL     : CONTROLLER nativeSetupJNI()
+12-18 03:40:33.625  3799  3799 V SDL     : onStart()
+12-18 03:40:33.628  3799  3799 V SDL     : onResume()
+12-18 03:40:33.641  3799  3799 V SDL     : onPause()
+12-18 03:40:33.860  3799  3799 V SDL     : surfaceCreated()
+12-18 03:40:33.861  3799  3799 V SDL     : surfaceChanged()
+12-18 03:40:33.868  3799  3799 V SDL     : Window size: 2656x1220
+12-18 03:40:33.868  3799  3799 V SDL     : Device size: 2656x1220
+12-18 03:40:33.918  3799  3823 V SDL     : Running main function SDL_main from library /data/app/local.tsukihime.android.hd-jwcubaCcmHAdmJQYtUtQfw==/lib/x86_64/libonsyuri.so
+12-18 03:40:33.918  3799  3823 V SDL     : nativeRunMain()
+12-18 03:40:33.950  3799  3799 V SDL     : Device: generic_x86_64
+12-18 03:40:33.951  3799  3799 V SDL     : Model: Android SDK built for x86_64
+12-18 03:40:33.951  3799  3799 V SDL     : onCreate()
+12-18 03:40:34.011  3799  3799 V SDL     : nativeSetupJNI()
+12-18 03:40:34.012  3799  3799 V SDL     : AUDIO nativeSetupJNI()
+12-18 03:40:34.012  3799  3799 V SDL     : CONTROLLER nativeSetupJNI()
+12-18 03:40:34.114  3799  3799 V SDL     : onStart()
+12-18 03:40:34.120  3799  3799 V SDL     : onResume()
+12-18 03:40:34.888  3799  3799 V SDL     : surfaceCreated()
+12-18 03:40:34.889  3799  3799 V SDL     : surfaceChanged()
+12-18 03:40:34.890  3799  3799 V SDL     : Window size: 2656x1094
+12-18 03:40:34.890  3799  3799 V SDL     : Device size: 2656x1220
+12-18 03:40:34.942  3799  3827 V SDL     : Running main function SDL_main from library /data/app/local.tsukihime.android.hd-jwcubaCcmHAdmJQYtUtQfw==/lib/x86_64/libonsyuri.so
+12-18 03:40:34.942  3799  3827 V SDL     : nativeRunMain()
+--------- beginning of crash
+12-18 03:40:35.301  3799  3823 F libc    : Fatal signal 11 (SIGSEGV), code 1, fault addr 0x0 in tid 3823 (SDLThread), pid 3799 (SDLActivity)
+12-18 03:40:44.781  3840  3840 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:40:45.488  3840  3840 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:40:45.647  3840  3840 D AndroidRuntime: Shutting down VM
+12-18 03:40:48.789  3850  3850 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:40:49.451  3850  3850 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:40:49.614  3850  3850 D AndroidRuntime: Shutting down VM
+12-18 03:40:52.771  3860  3860 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:40:53.470  3860  3860 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:40:53.639  3860  3860 D AndroidRuntime: Shutting down VM
+12-18 03:40:56.752  3870  3870 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:40:57.492  3870  3870 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:40:57.658  3870  3870 D AndroidRuntime: Shutting down VM
+12-18 03:41:01.420  3890  3890 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:41:02.112  3890  3890 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:41:02.276  3890  3890 D AndroidRuntime: Shutting down VM
+12-18 03:41:05.988  3900  3900 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:41:06.763  3900  3900 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:41:06.936  3900  3900 D AndroidRuntime: Shutting down VM
+12-18 03:41:10.066  3910  3910 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:41:10.787  3910  3910 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:41:10.959  3910  3910 D AndroidRuntime: Shutting down VM
+12-18 03:41:14.155  3920  3920 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:41:14.805  3920  3920 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:41:14.965  3920  3920 D AndroidRuntime: Shutting down VM
+12-18 03:41:18.046  3930  3930 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 03:41:18.749  3930  3930 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 03:41:18.910  3930  3930 D AndroidRuntime: Shutting down VM

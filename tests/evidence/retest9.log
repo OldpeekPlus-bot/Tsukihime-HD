@@ -1,0 +1,172 @@
+1.0.10-HD.9
+START sprite Fri Dec 18 12:07:35 2026
+mCurrentFocus=Window{e9bdc81 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+HD pictures enabled
+
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+
+Initialize GameController
+
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/tachi/cel_t01a.png (1520 x 1920)
+mCurrentFocus=Window{e9bdc81 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+v9-sprite 4445 main entries 1
+mCurrentFocus=Window{e9bdc81 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+b'OK\r\r\n'
+tap v9-sprite 1 [2.203, 9.203]
+tap v9-sprite 2 [11.203, 19.156]
+tap v9-sprite 3 [21.156, 28.703]
+b'OK\r\r\n'
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/tachi/cel_t01a.png (1520 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+PASS sprite Fri Dec 18 12:09:21 2026
+START launcher Fri Dec 18 12:09:21 2026
+Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=local.tsukihime.android.hd/com.yuri.onscripter.PrepareActivity }
+
+Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=local.tsukihime.android.hd/com.yuri.onscripter.PrepareActivity }
+mCurrentFocus=Window{4422521 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+v9-double 4602 main entries 1
+Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=local.tsukihime.android.hd/com.yuri.onscripter.PrepareActivity }
+mCurrentFocus=Window{4422521 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+v9-triple 4602 main entries 1
+PASS launcher Fri Dec 18 12:09:47 2026
+START quake Fri Dec 18 12:09:47 2026
+mCurrentFocus=Window{83a8692 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+HD pictures enabled
+
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+
+Initialize GameController
+
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/stk_e03.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+mCurrentFocus=Window{83a8692 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+v9-quake 4669 main entries 1
+mCurrentFocus=Window{83a8692 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+b'OK\r\r\n'
+tap v9-quake 1 [2.203, 10.219]
+tap v9-quake 2 [12.219, 19.031]
+tap v9-quake 3 [21.031, 28.25]
+tap v9-quake 4 [30.25, 36.984]
+tap v9-quake 5 [38.984, 45.375]
+b'OK\r\r\n'
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/stk_e03.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+
+HD text 64 px, stroke 0, fallback 1
+PASS quake Fri Dec 18 12:11:47 2026
+START cg Fri Dec 18 12:11:47 2026
+Simulated a single-bit error in test slot 9. Backup contains the HD8 quicksave.
+mCurrentFocus=Window{4f72d9 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+HD pictures enabled
+
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+
+Initialize GameController
+
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+RECOVERED previous HD8 quicksave; slot 9 byte-identical to backup.
+mCurrentFocus=Window{4f72d9 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+v9-cg 4867 main entries 1
+mCurrentFocus=Window{4f72d9 u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+b'OK\r\r\n'
+tap v9-cg 1 [2.203, 9.031]
+tap v9-cg 2 [11.031, 17.328]
+tap v9-cg 3 [19.328, 26.625]
+tap v9-cg 4 [28.625, 35.859]
+tap v9-cg 5 [37.859, 44.843]
+b'OK\r\r\n'
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+{'frames': 599, 'energy': [267.125, 161.211, 273.117], 'max_delta': 2.136, 'text_delta': 5.886, 'dips': []}
+PASS cg Fri Dec 18 12:13:57 2026
+SLOTS UNCHANGED
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/event/cel_e01.png (2560 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+DONE

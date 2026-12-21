@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Tsukihime HD</string>
+    <style name="GameTheme" parent="android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#080D19</item>
+        <item name="android:colorAccent">#B1C9FA</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+    <style name="HistoryScroll">
+        <item name="android:scrollbarSize">3dp</item>
+        <item name="android:scrollbarThumbVertical">@drawable/history_scroll_thumb</item>
+        <item name="android:fadeScrollbars">false</item>
+    </style>
+</resources>
+

@@ -1,0 +1,2 @@
+save1.dat OK: legacy, commit, backup, failed-write rollback, truncation, restore, CRC bitflip
+save1000.dat OK: legacy, commit, backup, failed-write rollback, truncation, restore, CRC bitflip

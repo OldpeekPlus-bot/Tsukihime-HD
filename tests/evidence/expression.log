@@ -1,0 +1,44 @@
+1.0.10-HD.9
+mCurrentFocus=Window{f9e602c u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+HD pictures enabled
+
+ONScripter Yuri 0.7.7, (Jh0.8.0,Ons20181218,NSC2.96)
+
+Initialize GameController
+
+GameController found
+
+Display: 640 x 480 (32 bpp)
+
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/tachi/cel_t01a.png (1520 x 1920)
+mCurrentFocus=Window{f9e602c u0 local.tsukihime.android.hd/com.yuri.onscripter.ONScripter}
+1 HD text 64 px, stroke 0, fallback 0
+2 HD text 64 px, stroke 0, fallback 0
+3 HD text 64 px, stroke 0, fallback 0
+4 HD text 64 px, stroke 0, fallback 0
+5 HD text 64 px, stroke 0, fallback 0
+6 HD picture hd/image/tachi/cel_t09.png (1520 x 1920)
+Audio: 44100 Hz 16 bit stereo
+
+Open GameController 0
+
+HD viewport 1627 x 1220, game canvas 640 x 480
+
+HD text 51 px, stroke 0, fallback 0
+
+HD picture hd/image/tachi/cel_t01a.png (1520 x 1920)
+
+HD text 64 px, stroke 0, fallback 0
+
+HD preload hit hd/image/tachi/cel_t09.png
+
+HD picture hd/image/tachi/cel_t09.png (1520 x 1920)
+save 3 intact
