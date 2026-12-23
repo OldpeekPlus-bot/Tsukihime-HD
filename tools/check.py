@@ -1,4 +1,4 @@
-"""Verify the HD.9 reference tree, links and optional release APK."""
+"""Verify the release reference tree, links and optional release APK."""
 from pathlib import Path
 import hashlib
 import json
@@ -22,6 +22,11 @@ def digest(path):
 
 if __name__ == '__main__':
     hashes = json.loads((DIST / 'source-hashes.json').read_text('utf8'))
+    version = re.search(r"versionName='([^']+)'", (DIST / 'Tsukihime-HD-badging.txt').read_text()).group(1)
+    readme = (ROOT / 'README.md').read_text('utf8')
+    require('releases/download/v'+version+'/Tsukihime-HD.apk' in readme, 'release link')
+    require(APK_SHA in readme and APK_SHA in (DIST / 'NOTES.md').read_text('utf8'), 'release checksums')
+    require(version in (ROOT / 'CHANGELOG.md').read_text('utf8'), 'changelog')
     if sys.argv[1:] == ["--docs"]: hashes = {}
     for path, expected in hashes.items():
         require(digest(ROOT / path) == expected, path)

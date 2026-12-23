@@ -1,5 +1,12 @@
 # 版本记录
 
+## [1.0.10-HD.9.2](https://github.com/OldpeekPlus-bot/Tsukihime-HD/releases/tag/v1.0.10-HD.9.2)
+
+- 修复部分 Android 设备无法覆盖普通存档和快存的问题。取消对硬链接的依赖，校验新档与备份后再替换主档。
+- 修正空槽读取错误的判断，写入失败时不再一概提示空间不足。HD.9.1 仅用于内部测试。
+- 新增[存档专项验收](release/ACCEPTANCE.md)与[原生回归测试](tests/overwrite.py)。包名和证书不变，版本代码升至 11。
+- [与上次发布比较](https://github.com/OldpeekPlus-bot/Tsukihime-HD/compare/v1.0.10-HD.9...v1.0.10-HD.9.2)
+
 ## 1.0.10-HD.9
 
 - 修复横屏配置变化和连续点按图标引发的重复启动。前台准备页只跳转一次，游戏页复用实例。

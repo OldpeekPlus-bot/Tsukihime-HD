@@ -1,0 +1,57 @@
+#include <android/log.h>
+#include <cassert>
+#include <cerrno>
+#include <fcntl.h>
+#include <cstdio>
+#include <cstring>
+#include <string>
+#include <sys/stat.h>
+#include <unistd.h>
+#include <vector>
+#include <zlib.h>
+using Uint32 = uint32_t;
+Uint32 SDL_crc32(Uint32 crc,const void* p,size_t n){ return crc32(crc,(const Bytef*)p,n); }
+int denied(const char*,const char*) {errno=EPERM;return -1;}
+#define link denied
+// SLOT_IMPLEMENTATION
+#undef link
+int main() {
+    char root[]="/data/local/tmp/hd9-save-XXXXXX";
+    assert(mkdtemp(root) && chdir(root)==0);
+    SlotBytes a(40000), read;
+    memcpy(a.data(),"ONS\002\010",5);
+    a[a.size()-8]=1;
+    SlotBytes b=a,c=a;
+    b[b.size()-8]=2; c[c.size()-8]=3;
+    for(std::string name: {"save1.dat","save1000.dat"}) {
+        auto bak=name+".bak", pending=bak+".tmp";
+        auto save=[&](const SlotBytes& d){return commitSlot(name,d.data(),d.size());};
+        auto eq=[&](const std::string& path, const SlotBytes& d){return validSlot(path,read) && read==d;};
+        assert(save(a) && eq(name,a));
+#ifdef ORIGINAL
+        assert(!save(b) && eq(name,a));
+        printf("%s HD.9 reproduced: new OK, overwrite failed with hard links denied\n",name.c_str());
+#else
+        assert(!link(name.c_str(),pending.c_str()));
+        assert(save(b) && eq(name,b) && eq(bak,a));
+        assert(save(c) && eq(name,c) && eq(bak,b));
+        for(auto p:{pending,name+".tmp"}) {
+            assert(!mkdir(p.c_str(),0700));
+            assert(!save(a) && eq(name,c) && eq(bak,b));
+            assert(!rmdir(p.c_str()));
+        }
+        assert(!truncate(name.c_str(),17) && !validSlot(name,read));
+        assert(eq(bak,b) && save(b) && eq(name,b) && eq(bak,b));
+        FILE* f=fopen(name.c_str(),"wb");
+        assert(f && fwrite(a.data(),1,a.size(),f)==a.size() && !fclose(f));
+        assert(save(c) && eq(name,c) && validSlot(bak,read,true) && read==a);
+        assert(!save(SlotBytes(3)) && eq(name,c) && eq(bak,a));
+        for(int i=0;i<25;i++) assert(save(i%2?a:b) && eq(name,i%2?a:b) && eq(bak,i==0?c:(i%2?b:a)));
+        assert(access(pending.c_str(),F_OK) && access((name+".tmp").c_str(),F_OK));
+        printf("%s FIX PASS: repeated overwrite, stale link, backup, failed staging, recovery, legacy and 25 cycles\n",name.c_str());
+        unlink(bak.c_str());
+#endif
+        unlink(name.c_str());
+    }
+    chdir("..");assert(!rmdir(root));
+}

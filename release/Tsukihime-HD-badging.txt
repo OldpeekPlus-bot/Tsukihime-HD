@@ -1,4 +1,4 @@
-package: name='local.tsukihime.android.hd' versionCode='9' versionName='1.0.10-HD.9' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+package: name='local.tsukihime.android.hd' versionCode='11' versionName='1.0.10-HD.9.2' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
 minSdkVersion:'22'
 targetSdkVersion:'36'
 application-label:'Tsukihime HD'

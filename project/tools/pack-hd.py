@@ -34,8 +34,9 @@ def nsa_members(stream, size):
 def create_apk(args):
     original_sha256 = digest(args.base_apk)
     published = "9249f6a186121d3022623511ebf14d7743813cd6d6fc63228a7da387470ec25c"
-    if original_sha256 not in (BASE_SHA256, published):
-        raise ValueError("The resource input must be the validated 1.0.10 APK copy")
+    current = (Path(__file__).resolve().parents[2] / "release" / "Tsukihime-HD-SHA256.txt").read_text().split()[0]
+    if original_sha256 not in (BASE_SHA256, published, current):
+        raise ValueError("Use a verified base or HD release APK")
     artwork_info = json.loads(args.artwork_overlay.with_name("artwork.json").read_text(encoding="utf-8"))
     artwork_sha256 = digest(args.artwork_overlay)
     if (artwork_info["source_apk_sha256"] != original_sha256
@@ -47,7 +48,7 @@ def create_apk(args):
     with zipfile.ZipFile(args.base_apk) as base:
         entries = []
         manifest = base.read("assets/game-files.tsv").decode("utf-8")
-        if original_sha256 == published:
+        if original_sha256 in (published, current):
             manifest = "".join(line for line in manifest.splitlines(True) if not line.rstrip().endswith("\tarc1.nsa"))
         for line in manifest.splitlines():
             sha256, size, name = line.split("\t")

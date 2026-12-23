@@ -1,7 +1,7 @@
 {
   "project/app/AndroidManifest.xml": "98314a5521722c4ad6ebf324fe5d951fd7035edf4232ca05e8cb165a1e5703db",
   "project/app/java/com/yuri/onscripter/GameContent.java": "539d949eedbc334ff99f687fb8ef093cd823510f0c5d43f76b0023009eb3f605",
-  "project/app/java/com/yuri/onscripter/GamePanels.java": "66788f869fc44280735626cb5f01567cb5928cf98f0638caeb4b4f73800c4c51",
+  "project/app/java/com/yuri/onscripter/GamePanels.java": "4e06aeb52325d1f7db25cb5a0b3c854e0d8137705e279669345fbae2fd89cd7c",
   "project/app/java/com/yuri/onscripter/GameSwipeSurface.java": "f30a0a5dc1239cfb28af7976a73de5b3a13ffbe0d038bfe37aae5e10b9fbacf3",
   "project/app/java/com/yuri/onscripter/HistoryText.java": "e0e019d3d8ab2ab861e1c61492689a0ab06f7dcab408597fd057e0bb47e8a228",
   "project/app/java/com/yuri/onscripter/ONScripter.java": "b87432490d59e6b3590e77846627ff4902960bc7ab08564ece3524eadec570c2",
@@ -45,7 +45,7 @@
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/ONScripter_effect.cpp": "569afd6d28793db316d994bc1a19a5a3199417130d7600168a0ef004dec969f2",
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/ONScripter_effect_breakup.cpp": "f0a673fa7ce8fd7deabb83c8ccf4c801d797546cbf7c9cdc2c14f4bcfe6787ac",
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/ONScripter_event.cpp": "8888ad6a56329fb978d90328f5371a40f33e8742d19928e99c9c210eab526959",
-  "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/ONScripter_file.cpp": "3425d75aebc0f590c3d0c0b4fd6ada579cfd878170d4e36343915c3af7b05341",
+  "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/ONScripter_file.cpp": "6314b3c6d0c562517986f250d33c15eb982d56219c7e919b9cddd9c6fe0e2c81",
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/ONScripter_file2.cpp": "a3fd604ee1164efb14006332949144d8bee1c773baaeb771bf2c61031c82ca9a",
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/ONScripter_image.cpp": "02f5b4b07e4af135ce225922fe8b01dfa7f45e1ad6da60f86b3bc39523c03716",
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/ONScripter_lut.cpp": "b0a1a57160039e879c886a5d6f88ff7b5c9b4de77cecc8156521164d01275449",
@@ -96,6 +96,12 @@
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/tool/sarconv.cpp": "9ab00b7b1d1824ffba342b3d23e188b3163254ebc85759562d23f8b608419cba",
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/tool/sardec.cpp": "76b5159dc1f916129af0e31d161a017d0c0681634c8c6a6ecd3944eb0a9b9c29",
   "engine-source/OnscripterYuri-08f744b31cc1907b66a15f0402e62321a131ed81/src/onsyuri/renderer/shader/post_cas.h": "f7dfeab16f7d80fb4ec5f4fab0ba03073a3c06582240887190db7036c89a693d",
-  "project/build.ps1": "16404815aad76ea9abbb8c4a83dde94668a8a51d6bb3a9dc76290b8328e061f9",
-  "project/build-native.ps1": "1e160c0474f05757e59dab8cbd66199d3c3756a48d8d35e66067d4adb2f04338"
+  "project/build.ps1": "a92313a08b3993d06acef8fb44e0bca1a545f889415ee326504cea434ee51f3e",
+  "project/build-native.ps1": "1e160c0474f05757e59dab8cbd66199d3c3756a48d8d35e66067d4adb2f04338",
+  "tools/check.py": "8a64161c41289760a807643b0647d9bf5c3ecbcee8293dab09423d4e0a45d1c3",
+  "tools/prepare.py": "10a96228671a50a77d30b74f97c2833155f764dcf4a049407ab1eda27bfa3db2",
+  "project/tools/pack-hd.py": "8a4b9bd4f4b1d8431797fb95ecd02fb7d440c4f114567a9261704e721a57f99c",
+  "project/tools/pack.py": "9ebf21a6b24e47b371b1c37e6ac10d462ecf2ba4172499fdcee7caa1d60a3e1b",
+  "tests/overwrite.py": "aa98b13658438ba7e3d1d0a6d2e791862bb6cd1a98738c7c50e1c88c2092a7c7",
+  "tests/overwrite.cpp.in": "2b5f09a9e5d15fd00aa572fa8fd50e91b5a972c8953a1883761f1fef291802ab"
 }

@@ -1,4 +1,4 @@
-"""Derive build inputs from the exact signed HD.9 release."""
+"""Derive build inputs from the exact signed HD.9.2 release."""
 import json
 import shutil
 import sys
@@ -7,7 +7,7 @@ from pathlib import Path
 from check import ROOT, DIST, APK_SHA, digest, require
 
 apk = Path(sys.argv[1])
-require(digest(apk) == APK_SHA, 'HD.9 APK SHA-256')
+require(digest(apk) == APK_SHA, 'HD.9.2 APK SHA-256')
 inventory = json.loads((DIST / 'Tsukihime-HD-resources.json').read_text())
 folder = ROOT / 'inputs'
 folder.mkdir(exist_ok=True)

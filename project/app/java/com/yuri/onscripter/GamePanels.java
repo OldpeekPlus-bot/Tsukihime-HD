@@ -197,10 +197,10 @@ final class GamePanels {
             String message;
             switch (notice) {
                 case 1: message = "进度已快存"; break;
-                case 2: message = "快存失败"; break;
+                case 2: message = "快存失败，原快存未替换"; break;
                 case 5: message = "存档异常，已读取上一次的备份"; break;
                 case 6: message = "存档和备份均无法读取，已保留当前进度"; break;
-                case 7: message = "未能写入存档，请检查可用空间"; break;
+                case 7: message = "存档失败，原存档未替换"; break;
                 case 3: message = "快速存档无法读取"; break;
                 default: message = "当前画面暂时无法执行此操作"; break;
             }

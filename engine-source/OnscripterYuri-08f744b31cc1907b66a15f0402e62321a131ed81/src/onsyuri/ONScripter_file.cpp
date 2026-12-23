@@ -55,26 +55,53 @@ extern "C" void c2pstrcpy(Str255 dst, const char *src);	//#include <TextUtils.h>
 
 #if defined(ANDROID)
 #include "AndroidGameControls.h"
+#include <cerrno>
+#include <fcntl.h>
+#include <android/log.h>
 #include <vector>
 namespace {
 // New slots wrap the original payload, including optional description, in a
 // versioned envelope. Validate BEFORE the parser clears sprites or stops music.
 using SlotBytes = std::vector<unsigned char>;
-bool validSlot(const std::string &path, SlotBytes &data)
+// Slots always use absolute paths in files/saves. The engine's fopen macro
+// retries via Java on missing files and can replace ENOENT with EBADF.
+FILE *openSlot(const std::string &path, bool create)
 {
-    FILE *in = ::fopen(path.c_str(), "rb");
+    const int flags = create ? (O_WRONLY | O_CREAT | O_EXCL) : O_RDONLY;
+    const int fd = ::open(path.c_str(), flags | O_CLOEXEC, 0600);
+    if (fd < 0) return nullptr;
+    FILE *stream = ::fdopen(fd, create ? "wb" : "rb");
+    if (!stream) {
+        const int error = errno;
+        ::close(fd);
+        errno = error;
+    }
+    return stream;
+}
+
+bool validSlot(const std::string &path, SlotBytes &data, bool raw = false, bool *ioError = nullptr)
+{
+    FILE *in = openSlot(path, false);
+    if (ioError) *ioError = !in && errno != ENOENT;
     if (!in) return false;
     long length = fseek(in, 0, SEEK_END) == 0 ? ftell(in) : -1;
-    if (length < 32768 || length > 16 * 1024 * 1024) { fclose(in); return false; }
-    rewind(in);
+    if (length < 32768 || length > 16 * 1024 * 1024) {
+        if (ioError) *ioError = length < 0;
+        fclose(in);
+        return false;
+    }
     data.resize(length);
-    bool ok = fread(data.data(), 1, data.size(), in) == data.size();
-    fclose(in);
-    if (!ok) return false;
+    bool ok = fseek(in, 0, SEEK_SET) == 0 && fread(data.data(), 1, data.size(), in) == data.size();
+    if (fclose(in)) ok = false;
+    if (!ok) {
+        if (ioError) *ioError = true;
+        return false;
+    }
     if (!memcmp(data.data(), "HD08", 4)) {
         Uint32 crc;
         memcpy(&crc, data.data()+4, 4);
         if (crc != SDL_crc32(0, data.data()+8, data.size()-8)) return false;
+        if (raw) return !memcmp(data.data()+8, "ONS\002\010", 5);
         data.erase(data.begin(), data.begin()+8);
     } else {
         // Legacy 1.0.10 / HD.6 slots have no checksum. Check the script tail.
@@ -88,29 +115,51 @@ bool validSlot(const std::string &path, SlotBytes &data)
     return !memcmp(data.data(), "ONS\002\010", 5);
 }
 
+// A previous HD.9 run could leave a hard link at .bak.tmp. Never truncate it.
+bool stageSlot(const std::string &path, const unsigned char *src, size_t length, bool wrap)
+{
+    if (::unlink(path.c_str()) && errno != ENOENT) return false;
+    FILE *out = openSlot(path, true);
+    if (!out) return false;
+    bool ok = true;
+    if (wrap) {
+        Uint32 crc = SDL_crc32(0, src, length);
+        ok = fwrite("HD08", 1, 4, out)==4 && fwrite(&crc, 1, 4, out)==4;
+    }
+    ok = ok && fwrite(src, 1, length, out)==length && fflush(out)==0 && fsync(fileno(out))==0;
+    if (fclose(out)) ok = false;
+    if (!ok) return false;
+    SlotBytes check;
+    if (validSlot(path, check, !wrap) && check.size()==length && !memcmp(check.data(), src, length))
+        return true;
+    errno = EIO;
+    return false;
+}
+
 bool commitSlot(const std::string &target, const unsigned char *src, size_t length)
 {
     if (!src || length < 32768 || length > 16*1024*1024-8 || memcmp(src, "ONS\002\010", 5)) return false;
-    auto tmp = target+".tmp", backup = target+".bak";
-    FILE *out = ::fopen(tmp.c_str(), "wb");
-    if (!out) return false;
-    Uint32 crc = SDL_crc32(0, src, length);
-    bool ok = fwrite("HD08", 1, 4, out)==4 && fwrite(&crc, 1, 4, out)==4 &&
-        fwrite(src, 1, length, out)==length && fflush(out)==0 && fsync(fileno(out))==0;
-    if (fclose(out)) ok = false;
-    SlotBytes bytes;
-    ok = ok && validSlot(tmp, bytes);
-    if (ok && validSlot(target, bytes)) {
-        // Keep the old slot reachable even if power fails between renames.
-        auto pending = backup+".tmp";
-        ::remove(pending.c_str());
-        ok = ::link(target.c_str(), pending.c_str())==0 &&
-             ::rename(pending.c_str(), backup.c_str())==0;
-        ::remove(pending.c_str());
+    const auto tmp = target+".tmp", backup = target+".bak", pending = backup+".tmp";
+    auto fail = [&](const char *phase) {
+        __android_log_print(ANDROID_LOG_ERROR, "TsukiSave", "%s failed (errno=%d)", phase, errno);
+        ::unlink(tmp.c_str());
+        ::unlink(pending.c_str());
+        return false;
+    };
+    if (!stageSlot(tmp, src, length, true)) return fail("stage slot");
+    SlotBytes previous;
+    bool ioError;
+    if (validSlot(target, previous, true, &ioError)) {
+        // App UIDs may not create hard links. Copy the original bytes, even for
+        // legacy saves. Publish the backup before replacing the live slot.
+        if (!stageSlot(pending, previous.data(), previous.size(), false)) return fail("stage backup");
+        if (::rename(pending.c_str(), backup.c_str())) return fail("publish backup");
+    } else if (ioError) {
+        return fail("read previous slot");
     }
-    if (ok && ::rename(tmp.c_str(), target.c_str())==0) return true;
-    ::remove(tmp.c_str());
-    return false;
+    // Preserve any good .bak when recovering from a corrupt or missing target.
+    if (::rename(tmp.c_str(), target.c_str())) return fail("publish slot");
+    return true;
 }
 }
 #endif

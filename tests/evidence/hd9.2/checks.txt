@@ -1,0 +1,21 @@
+save1.dat HD.9 reproduced: new OK, overwrite failed with hard links denied
+save1000.dat HD.9 reproduced: new OK, overwrite failed with hard links denied
+save1.dat FIX PASS: repeated overwrite, stale link, backup, failed staging, recovery, legacy and 25 cycles
+save1000.dat FIX PASS: repeated overwrite, stale link, backup, failed staging, recovery, legacy and 25 cycles
+PASS identical new2-save1.dat final-upgrade-save1.dat
+PASS identical legacy.dat final-upgrade-save3.dat
+PASS identical blank-save2.dat second-save2.dat.bak
+PASS identical second-save2.dat page2-save2.dat.bak
+PASS updated save2.dat (10408, 0) (10414, 0)
+PASS identical qa-save1000.dat qb-save1000.dat.bak
+PASS updated save1000.dat (10408, 0) (10414, 0)
+PASS identical new2-save1.dat final1-save1.dat.bak
+PASS updated save1.dat (10408, 0) (10414, 0)
+PASS identical final1-save1.dat final2-save1.dat.bak
+PASS updated save1.dat (10414, 0) (10419, 0)
+PASS identical reopen-save1.dat final2-save1.dat
+PASS identical reopen-save1.dat.bak final1-save1.dat
+PASS identical legacy.dat reopen-save3.dat
+PASS identical reopen-save1000.dat qb-save1000.dat
+END Wed Dec 23 10:22:52 2026
+HD.9.2 all 15 payload hashes match HD.9, 408 HD entries

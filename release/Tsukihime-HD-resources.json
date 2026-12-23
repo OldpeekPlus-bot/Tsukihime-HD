@@ -1,6 +1,6 @@
 {
   "edition": "Tsukihime 1.0.10 HD art with playback toggle",
-  "source_apk_sha256": "387ccb6e96e3928b56441d5898d2131600996bee268010b5b217d3da90b857bf",
+  "source_apk_sha256": "9249f6a186121d3022623511ebf14d7743813cd6d6fc63228a7da387470ec25c",
   "engine_revision": "08f744b31cc1907b66a15f0402e62321a131ed81",
   "payload_bytes": 1836652469,
   "payload": [
@@ -7515,145 +7515,145 @@
     {
       "file": "lib/arm64-v8a/libSDL2.so",
       "size": 1458712,
-      "sha256": "e2c547d5976dbab033d5d8f12a7065ce94dfa6f2b16621a1e2ca204b6aa5009d",
+      "sha256": "6e71da04141dede2eb2e7e4f0a97bac82f1bde7b9983e9803254eb592b7c44d8",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/arm64-v8a/libSDL2_image.so",
       "size": 189352,
-      "sha256": "67fffe674574aa1a57035a428e117a113c330035fcf439295e5ea2610cf4cc0f",
+      "sha256": "1a4714ad7a906adfb8abdbab3f41d922367ecfaf8901eeafb53c3fcef13bff35",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/arm64-v8a/libSDL2_mixer.so",
       "size": 149048,
-      "sha256": "dfcb4a926eace00512d3c619fc8d886302a84ede56cecb12948d547b08712010",
+      "sha256": "16b1f02b69d65e9617a4926e2361e5c592da4724c78c7b37911ab9d135644b99",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/arm64-v8a/libSDL2_ttf.so",
       "size": 792728,
-      "sha256": "c73be784aceb0c5eebb958d0ec6ac857a9ed1fcd19cd651b937e9b95d3042320",
+      "sha256": "2921fbac23fc14d84b8697141851cb536556adf1b2033abdfc850b8b14313e01",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/arm64-v8a/libbz2.so",
       "size": 75512,
-      "sha256": "1228d1cd4001b61b50963aa1a12fd6fafe9374956fb1582a5ab189d8afdb974b",
+      "sha256": "6fa508e00f39a3835fdb8cfff7ccb63bea98acb6e7f53c0c51396476c1c868b7",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/arm64-v8a/libjpeg.so",
       "size": 305384,
-      "sha256": "bcd356bc1bff4023914be273a8876af7a309158a75abc13f15ae5d00b1976e10",
+      "sha256": "accf1aa7aded7a07e1ff292afb0f239610f1b036f9da8cbdf57a811659c581f4",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/arm64-v8a/liblua.so",
       "size": 303312,
-      "sha256": "e4c6ed2c027d4a96c8c42d2c751d428a6461a04c378296ca981ef7b66355ea06",
+      "sha256": "3b05103d8d70e2baf586f23744ce296a684e9bd85f997d4f58a639b478a21759",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/arm64-v8a/libonsyuri.so",
-      "size": 829312,
-      "sha256": "5d031f09f619dd3802e614b7abe6e5d8ac511f5032e14b5ea5aa0488ef7db99d",
+      "size": 830432,
+      "sha256": "aa74d0b943a649e570b8dc5a9a5f35a7fddabfc17cbb93ea1dba00aa9f13efc1",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/armeabi-v7a/libSDL2.so",
-      "size": 1010852,
-      "sha256": "c9b5956686a5084eac8ab71d1170c5cfef6df113fca8efd35411bfa4b5c8b0bf",
+      "size": 1010868,
+      "sha256": "1e095ffb4672f4033e02f0b180eb1ad563483d1adaf837b1355311df68c6b1cc",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/armeabi-v7a/libSDL2_image.so",
       "size": 143032,
-      "sha256": "d137414d3ebe6775910bd288b59065e287ffae37442e12f13a4228683ab16a9a",
+      "sha256": "d3e53ca7857ecd60e27e31fdc554453b6ce3dbd67c56d68ba79761392e79300e",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/armeabi-v7a/libSDL2_mixer.so",
       "size": 100800,
-      "sha256": "9a44157fe21560facab3cff928eb6fa8b8a82c686a027bd6f7cad1f1d3f539ac",
+      "sha256": "feb10752ce7bae2ca630b3b89d37fa584021440acfe688c0cc903ca6bf4271dd",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/armeabi-v7a/libSDL2_ttf.so",
       "size": 548804,
-      "sha256": "5aea8ce7b5fd3ae9b6722f18c9ca2493d9352388a1a406a053d687ea73a7310e",
+      "sha256": "6e6be088473af9aa343b1675c4e030b72f99a7c7300ea46640cec35e4c1ae772",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/armeabi-v7a/libbz2.so",
       "size": 55764,
-      "sha256": "70867521d97a9ca0fd3cefec049ee1d499670f9eda564f4ac239147c85dab701",
+      "sha256": "02b5dbdd3e3482ad447fe8f974120423a7ff3ec1565a64d8538e77fa2f3c3911",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/armeabi-v7a/libjpeg.so",
       "size": 209936,
-      "sha256": "8dc2ccca239c70b66beeed5141102f16917a1c80d13bee6191061135d8b914ff",
+      "sha256": "9ef0557ee44e488016dbcf63b3974cc449309ab5fe8603e5c05a277c27ea6eb7",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/armeabi-v7a/liblua.so",
       "size": 201884,
-      "sha256": "dd48c2de2632114f792cc1a8f0bf412012264881af1acf4a7f28fcbfeb34fe7e",
+      "sha256": "7cfc778bab5c5cd4bad109d5316171840ba1ede048af7b3a361213cb021030ea",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/armeabi-v7a/libonsyuri.so",
-      "size": 628388,
-      "sha256": "ac49ad6781846092cba44adba53929d1955b0331e91016c8a85ab9ac06d1b2ff",
+      "size": 629172,
+      "sha256": "71cc7c3f66ecb01a4044bb0324f7b8fff6ca1c8924f1bd9007730026141e6749",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/x86_64/libSDL2.so",
       "size": 1570920,
-      "sha256": "c4c6383154899c1c2b323d0b2e6eaf84c4cd50fbb770c4a3f034c8323f0ddc9a",
+      "sha256": "39e76dad458160b43f5238ad0fc475e27456233f4c30ba5c92dd81c6eb8cd820",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/x86_64/libSDL2_image.so",
       "size": 221296,
-      "sha256": "97414d6a40e3e01e3c09867d9a1ab16bdb007e814ec0701bb0c247e0ce02c26b",
+      "sha256": "43bf5ee8539b602950cddfffcd70b497a6604bf77929f6233d9dbee4e5978428",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/x86_64/libSDL2_mixer.so",
       "size": 153920,
-      "sha256": "c2d1d4f854ae9656eb81574ecd5b55db48d6c20398dfe6c2a25cb066b7e2d250",
+      "sha256": "402f5d74ce92ea9d36e3ea4a08e61941c429323fcca5157373cd2d49938836f2",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/x86_64/libSDL2_ttf.so",
       "size": 872800,
-      "sha256": "7d098e961ae0d2034c56942d53ef176914f0f4e12ee7ef5db7e4ba8446f5c8cb",
+      "sha256": "39b77d80924409f92a889735cb98a929330cad9cad877139c97795ac82b9e0b3",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/x86_64/libbz2.so",
       "size": 85168,
-      "sha256": "4def7fe0b481b97732f59a2126a262078dc9745a46b7ee0ceada65c8f4df81df",
+      "sha256": "78c7be7d863b0a73cd41012c9bc4f451e63088e6df1e77952434ce153342b4f0",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/x86_64/libjpeg.so",
       "size": 321624,
-      "sha256": "acca10ea6e07ac4804631fb8460a4f99898227edae9c2eb1f761ac0edcd53731",
+      "sha256": "63eaa290bb0c559ebc3a91e95e81ea12de6abdbdbf96cebffd10a25a9283e2d6",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/x86_64/liblua.so",
       "size": 298376,
-      "sha256": "a1c0bca842156c14d25619d37cd42f28d293829b3c86ee6dba5a8dd752820198",
+      "sha256": "24bbf7b142a042e4961a9df93df66e029a7b0dd38c77a906ff83a4f2620c07bd",
       "minimum_PT_LOAD_alignment": 16384
     },
     {
       "file": "lib/x86_64/libonsyuri.so",
-      "size": 844016,
-      "sha256": "3fad8983bb605839dfa4e339db8250cc7e8986131891770eb6807bb1fae93c4c",
+      "size": 845088,
+      "sha256": "bdea0869e9647faad0cf20c1d8fa5d2a4764de6f791c49a8735e79fa205f76af",
       "minimum_PT_LOAD_alignment": 16384
     }
   ]

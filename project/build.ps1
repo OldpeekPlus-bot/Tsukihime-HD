@@ -6,9 +6,10 @@ param(
     [Parameter(Mandatory)][string]$ArtworkOverlay,
     [Parameter(Mandatory)][string]$NativeDir,
     [string]$EngineRoot,
+    [string]$SigningDir,
     [string]$OutputDir,
-    [ValidateRange(1, 2099999999)][int]$VersionCode = 9,
-    [string]$VersionName = '1.0.10-HD.9'
+    [ValidateRange(1, 2099999999)][int]$VersionCode = 11,
+    [string]$VersionName = '1.0.10-HD.9.2'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -49,7 +50,14 @@ $classes = Join-Path $build 'classes'
 $generated = Join-Path $build 'generated'
 $dex = Join-Path $build 'dex'
 $sdlStage = Join-Path $build 'sdl-java'
-$signing = Join-Path $work 'signing'
+$signing = if ($SigningDir) {
+    foreach ($name in @('tsukihime-release.p12','tsukihime-key-password.txt')) {
+        if (-not (Test-Path -LiteralPath (Join-Path $SigningDir $name) -PathType Leaf)) {
+            throw "Missing release signing file $name"
+        }
+    }
+    (Resolve-Path -LiteralPath $SigningDir).Path
+} else { Join-Path $work 'signing' }
 New-Item -ItemType Directory -Path $classes,$generated,$dex,$sdlStage,$dest,$signing -Force | Out-Null
 
 # SDL's JNI bindings are unchanged. The app does not need AppCompat's UI.
@@ -121,6 +129,7 @@ if ((Test-Path -LiteralPath $key) -and -not (Test-Path -LiteralPath $secret)) {
     throw 'Existing release key is missing its password file. Do not generate a replacement.'
 }
 if (-not (Test-Path -LiteralPath $key)) {
+    if ($SigningDir) { throw "Release key unavailable" }
     if (Test-Path -LiteralPath $secret) {
         throw 'A signing password file exists without its keystore. Restore the associated keystore.'
     }
